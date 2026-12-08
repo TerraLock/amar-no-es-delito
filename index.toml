@@ -4072,11 +4072,6 @@ hash = "3bc6e8ec6b660e202dc7da950e131c0dee4a1997edddc8ed5e301055ee7ab553"
 metafile = true
 
 [[files]]
-file = "mods/kaleidoscope-lib.pw.toml"
-hash = "19c671d7e58c1eeaa44d1c16ce8fb0795811b7b4ac9141b8d0915466ce251e0e"
-metafile = true
-
-[[files]]
 file = "mods/kaleidoscope-nether.pw.toml"
 hash = "31137d752db74259eb89263af4b7813eda65da7d66ee589e9b925a67c6902aef"
 metafile = true
@@ -4085,6 +4080,10 @@ metafile = true
 file = "mods/kaleidoscope-world-liquor.pw.toml"
 hash = "8bdb60823e0b9bc18e9c55964908911af80cb8f358b22d9e68fa88a0e5a04525"
 metafile = true
+
+[[files]]
+file = "mods/kaleidoscope_lib-1.3.0-neoforge-mc1.21.1.jar"
+hash = "dc460589f9b06496222554794781e2159ad717cc22a7e2541e14771a49d24097"
 
 [[files]]
 file = "mods/kaleidoscopecookery-automation.pw.toml"
