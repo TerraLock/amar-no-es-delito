@@ -1,0 +1,13 @@
+name = "MMR - Moog's Mineshafts Reimagined"
+filename = "MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z25hqseO/versions/POWRJtpd/MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar"
+hash-format = "sha512"
+hash = "ad9b6b63c3cce1144c8f0f59599988ab58c06dbf0f5659a1735453c07d44ea182635e4a80d6721b402763b1b717341cf79343bee1b9db9d092e27e460fb937e2"
+
+[update]
+[update.modrinth]
+mod-id = "z25hqseO"
+version = "POWRJtpd"

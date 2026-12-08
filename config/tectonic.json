@@ -62,15 +62,15 @@
   },
   "global_terrain": {
     // Increases the effects of Vertical Scale on mountainous terrain. This will increase the scale of mountains and plateaus faster than lowlands.
-    "elevation_boost": 1.45,
+    "elevation_boost": 0.0,
     // Rare, deep underground tunnels of lava sometimes generate at the bottom of the world.
     "lava_tunnels": true,
-    "max_y": 640,
-    "min_y": -192,
+    "max_y": 320,
+    "min_y": -64,
     // Greatly smoothens out the terrain like Tectonic v2, removing staircasing artifacts at the cost of strange/broken generation in deep oceans and windswept biomes.
     "ultrasmooth": false,
     // Vertically stretches terrain above sea level. Doubling this value will double the surface's height at a given point from sea level.
-    "vertical_scale": 1.4
+    "vertical_scale": 1.125
   },
   "islands": {
     "enabled": true,
@@ -81,11 +81,11 @@
   "minor_version": 1,
   "oceans": {
     // 0 is at sea level, -0.5 is 64 blocks below sea level.
-    "deep_ocean_depth": -0.5,
+    "deep_ocean_depth": -0.45,
     // Offsets (vanilla) ocean monuments to adjust for deeper oceans.
-    "monument_offset": -40,
+    "monument_offset": -30,
     // 0 is at sea level, -0.5 is 64 blocks below sea level.
-    "ocean_depth": -0.24,
+    "ocean_depth": -0.22,
     // Removes the surface ice from Frozen Oceans, making them as navigable as Deep Frozen Oceans.
     "remove_frozen_ocean_ice": false
   }

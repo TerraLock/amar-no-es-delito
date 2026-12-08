@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "immersive_paintings:glow_graffiti",
+   "required": false
+  },
+  {
+   "id": "immersive_paintings:glow_painting",
+   "required": false
+  },
+  {
+   "id": "immersive_paintings:graffiti",
+   "required": false
+  },
+  {
+   "id": "immersive_paintings:painting",
+   "required": false
+  },
+  {
+   "id": "quark:dyed_item_frame",
+   "required": false
+  },
+  {
+   "id": "quark:glass_frame",
+   "required": false
+  },
+  {
+   "id": "xercapaint:canvas",
+   "required": false
+  }
+ ]
+}

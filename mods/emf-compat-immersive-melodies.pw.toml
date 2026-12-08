@@ -1,0 +1,13 @@
+name = "EMF Compat: Immersive Melodies"
+filename = "emf_compat_immersive_melodies_neoforge_1.21.1_1.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLUpeCri/versions/ljyNApFM/emf_compat_immersive_melodies_neoforge_1.21.1_1.2.1.jar"
+hash-format = "sha512"
+hash = "4ef21cc43af49b90ab300681a79e299e1cd59cf78a9672aac433bbfea83686e978a2260b081b509078e03dbe9957038a4849be3a3d842b427c189eb48ee2d335"
+
+[update]
+[update.modrinth]
+mod-id = "XLUpeCri"
+version = "ljyNApFM"

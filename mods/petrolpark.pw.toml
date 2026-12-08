@@ -1,13 +1,13 @@
 name = "Petrolpark's Library"
-filename = "petrolpark-1.21.1-1.5.13.jar"
+filename = "petrolpark-1.21.1-1.5.14.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ik2WZkTZ/versions/FhjTY6oq/petrolpark-1.21.1-1.5.13.jar"
+url = "https://cdn.modrinth.com/data/ik2WZkTZ/versions/lRQX0OLg/petrolpark-1.21.1-1.5.14.jar"
 hash-format = "sha512"
-hash = "0fec3681ed67effeda6b291bc9b86d9bbc81368f1981a606d83a0db2b998a7305bd6257a81337482c21736769b760e8f5a121c57890634183f7c7d6d30144923"
+hash = "19a3ed74238ae0dd123cde6f1e26d18a092f99bc8007f1af26955a79f6d8cd86aa1e42468bbd59f06834bb406b51b77ad88bd4087f185fcdc209d7d3677e7d3e"
 
 [update]
 [update.modrinth]
 mod-id = "ik2WZkTZ"
-version = "FhjTY6oq"
+version = "lRQX0OLg"

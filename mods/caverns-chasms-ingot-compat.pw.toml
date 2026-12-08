@@ -1,0 +1,13 @@
+name = "Caverns & Chasms: Ingot Compat"
+filename = "cc_compat-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/odnbR7td/versions/gGFi2s3u/cc_compat-2.0.2.jar"
+hash-format = "sha512"
+hash = "1cce7e56c1ddac70dca898e459be5c4e331c14886c7b4b580c26067f021ea3ab2b189de121bff611ff5995dabad60626a572b54626d1d803f1eb1f36a9823722"
+
+[update]
+[update.modrinth]
+mod-id = "odnbR7td"
+version = "gGFi2s3u"

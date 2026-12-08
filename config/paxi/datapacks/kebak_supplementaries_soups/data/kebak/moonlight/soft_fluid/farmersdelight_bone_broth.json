@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "farmersdelight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "supplementaries"
+  }
+ ],
+ "color": "#9b8b64",
+ "containers": [
+  {
+   "filled": [
+    "farmersdelight:bone_broth"
+   ],
+   "empty": "minecraft:bowl",
+   "capacity": "BOWL"
+  }
+ ],
+ "food": {
+  "divider": "BOWL",
+  "item": "farmersdelight:bone_broth"
+ },
+ "still_texture": "moonlight:block/soft_fluids/soup_liquid",
+ "flowing_texture": "moonlight:block/soft_fluids/potion_flow",
+ "translation_key": "item.farmersdelight.bone_broth"
+}

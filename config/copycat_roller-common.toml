@@ -1,0 +1,26 @@
+[paving]
+	#How fractional track heights are quantized to eighths.
+	#DOWN: (0, 1/8] -> 0 and (7/8, 1] -> 7.
+	#UP:   (0, 1/8] -> 1 and (7/8, 1] -> 8.
+	#Allowed Values: DOWN, UP
+	roundingDirection = "DOWN"
+	#Place only the highest Copycats+ surface cell for a track profile.
+	#When true, no full support blocks are filled below a partial surface.
+	#A level straight track whose surface ends exactly on a block boundary is skipped.
+	surfaceOnly = true
+	#Number of full block positions to fill downward, including the nearest base block.
+	#Used only when surfaceOnly is false.
+	#Create's rollerFillDepth remains an upper safety limit.
+	# Default: 1
+	# Range: 1 ~ 512
+	fillDepthBlocks = 1
+	#Maximum vertical gap, in blocks, allowed at either edge of a Slope Layer.
+	#States that cross the track surface or exceed this gap are skipped to avoid a sawtooth.
+	#0.25 is one Copycats+ slope-layer growth step.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	slopeMaxVerticalError = 0.25
+
+[diagnostics]
+	#Log blocked or rolled-back Copycat Layer placements.
+	logPlacementFailures = false

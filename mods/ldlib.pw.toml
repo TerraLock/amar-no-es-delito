@@ -1,13 +1,13 @@
 name = "LDLib"
-filename = "ldlib2-neoforge-1.21.1-2.2.47-all.jar"
+filename = "ldlib2-neoforge-1.21.1-2.2.49-all.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/B1CBVXHX/versions/vZJqd9VN/ldlib2-neoforge-1.21.1-2.2.47-all.jar"
+url = "https://cdn.modrinth.com/data/B1CBVXHX/versions/P6iLlWAD/ldlib2-neoforge-1.21.1-2.2.49-all.jar"
 hash-format = "sha512"
-hash = "fc277c4818377e7132dd79798137449d8f5e0eb88e56678e69b32ec6c6792a9765faacd165e9fdee6ed6c92064af970def75d7ac282bec9451f144d4953ca852"
+hash = "9ff9e845296b20c96626902a8d429b6c00381fb4e4ac8d83f8a4e341578bfd3a5a10cf640acc972f9389106e8a7f085b160b7a0d2181e01c69bfb1d56eee1b98"
 
 [update]
 [update.modrinth]
 mod-id = "B1CBVXHX"
-version = "vZJqd9VN"
+version = "P6iLlWAD"

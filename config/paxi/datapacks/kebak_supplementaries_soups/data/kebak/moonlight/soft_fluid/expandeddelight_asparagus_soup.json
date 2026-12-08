@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "expandeddelight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "supplementaries"
+  }
+ ],
+ "color": "#5c792b",
+ "containers": [
+  {
+   "filled": [
+    "expandeddelight:asparagus_soup"
+   ],
+   "empty": "minecraft:bowl",
+   "capacity": "BOWL"
+  }
+ ],
+ "food": {
+  "divider": "BOWL",
+  "item": "expandeddelight:asparagus_soup"
+ },
+ "still_texture": "moonlight:block/soft_fluids/soup_liquid",
+ "flowing_texture": "moonlight:block/soft_fluids/potion_flow",
+ "translation_key": "item.expandeddelight.asparagus_soup"
+}

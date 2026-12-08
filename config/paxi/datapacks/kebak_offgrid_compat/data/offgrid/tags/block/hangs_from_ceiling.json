@@ -1,0 +1,37 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "kaleidoscope_cookery:chili_ristra",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:strung_mushrooms",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_small_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_small_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_small_chandelier",
+   "required": false
+  }
+ ]
+}

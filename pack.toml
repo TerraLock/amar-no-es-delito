@@ -1,12 +1,12 @@
-name = "Kebak de Lefilla"
+name = "Amar no es delito"
 author = "TerraLock"
-version = "1.0.3"
+version = "1.0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "388f7ec516c07360ff1f92e2194383762e4061709e52e2395260951f41780b43"
+hash = "99c440c96f321768cb3e0ec9e7573253be4a689552abaddcde505d1f2caa8ef8"
 
 [versions]
 minecraft = "1.21.1"

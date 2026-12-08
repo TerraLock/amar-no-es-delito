@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "mynethersdelight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "supplementaries"
+  }
+ ],
+ "color": "#9d7657",
+ "containers": [
+  {
+   "filled": [
+    "mynethersdelight:spicy_noodle_soup"
+   ],
+   "empty": "minecraft:bowl",
+   "capacity": "BOWL"
+  }
+ ],
+ "food": {
+  "divider": "BOWL",
+  "item": "mynethersdelight:spicy_noodle_soup"
+ },
+ "still_texture": "moonlight:block/soft_fluids/soup_liquid",
+ "flowing_texture": "moonlight:block/soft_fluids/potion_flow",
+ "translation_key": "item.mynethersdelight.spicy_noodle_soup"
+}

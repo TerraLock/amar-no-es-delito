@@ -1,6 +1,8 @@
 {
   "loadOrder": [
-    "aero_depth_remap",
-    "aero_worldgen"
+    "kebak_shared",
+    "nether_air_pressure_fix.zip",
+    "kebak_supplementaries_soups",
+    "kebak_offgrid_compat"
   ]
 }

@@ -5,6 +5,10 @@ file = "config/CT_tablet_apps.json"
 hash = "2ad4414185df13191b8e9247bacfa39d0a19d7c6b10769b03dc4d7fd8a456685"
 
 [[files]]
+file = "config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+
+[[files]]
 file = "config/NoChatReports/NCR-Client.json"
 hash = "edfe78d985fe67dce28104f3d87673e94c89134144451c291ecedcd2e2c3b480"
 
@@ -43,6 +47,10 @@ hash = "62a29fd7405c56fcf77557077866e608299691a7b30c400f38a925119ce3b3a3"
 [[files]]
 file = "config/aero_cam_sync-client.toml"
 hash = "43c766c084c6919984fbc5975c47e8565297781dd7f661503f59829cd3fc00fb"
+
+[[files]]
+file = "config/aeroadditionbridge-common.toml"
+hash = "8d4010ba2ec742a45714b69def8da40d25e31db3cd670573047f541dcd96f8fe"
 
 [[files]]
 file = "config/aeroclaims-server.toml"
@@ -470,11 +478,11 @@ hash = "33fa755509da105706aa8955d9313cecf61b274e40f32023221b57bf9260eb12"
 
 [[files]]
 file = "config/amendments-client.toml"
-hash = "f12cd74387ba6cb3c3ea7664808d0d021d72e494226f9d41b21bd3251f7d2aef"
+hash = "9b898addf7eb7214f6dd1799cee2ca487d57db6b17fa841b0633f50c75009dc0"
 
 [[files]]
 file = "config/amendments-common.toml"
-hash = "aeffe67881619c193ff16388e5b034d59f9aedfc698526fb8ecb7133ec3798bc"
+hash = "c3921af57fde70ce26dc32ae286c4982095c13b480f14767f0a15e33d26555bd"
 
 [[files]]
 file = "config/appleskin-client.toml"
@@ -613,6 +621,10 @@ file = "config/bits_n_tracks-client.toml"
 hash = "eab1628f7bc2548a41c6a4a5feae39572e0f6b5502b501e63d5c57ae4549c5a5"
 
 [[files]]
+file = "config/bits_n_tracks-common.toml"
+hash = "9115fd305c3848af571dae7d77ecb6fbbe511d8e3b7ea0c93b30f1030efb4985"
+
+[[files]]
 file = "config/bits_n_tracks-server.toml"
 hash = "be06ce6ce5ca067c9bef788f1c903839128fef6ead49ad22a53c402b46220a34"
 
@@ -646,11 +658,7 @@ hash = "cf7e8f3ae75a942e0c8b62f14fa68df3963b47c9c38895c2d7ba59c2bcb079ab"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "07e31e91fd51f6c2a60d98cc116a21b55e76dd7f7e9e58c7926e9e4bcaf4b355"
-
-[[files]]
-file = "config/camber-server.toml"
-hash = "a86e3b415ccfc2bea67ee238fca67a0ebd09f5f8958ed0caea0107e725921f02"
+hash = "3cf045d19197b4ad1d32686579f61f215e73d91add496ea1b1f5d289d09c1ac7"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -658,7 +666,7 @@ hash = "c3cbcb17ade590daf230373d51457732bc8d9dd1039f7947b6bf564e38df1d9c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "8e367f5171aabc7337f94a1b70045bad620ef99ce28c6d42708806af561ad249"
+hash = "0973327758ec2460e0db514cc2648ea92653fd1f7a1f1ad6da2dbe877263cfe0"
 
 [[files]]
 file = "config/caverns_and_chasms-client.toml"
@@ -715,7 +723,7 @@ hash = "da38851bf0b590abcc6960a785442001d29bd608f02370764ea53d0bc5f48ec8"
 
 [[files]]
 file = "config/colorwheel-client.toml"
-hash = "53a5ca163195a69c27765a7cb62a510d8dd35c1e78273d60d98d487e18fc4226"
+hash = "11cc1a6138c114e6e1e93019409d55c6a232b3a2ac67a7532f379bbfe51e0808"
 
 [[files]]
 file = "config/comforts-common.toml"
@@ -739,11 +747,31 @@ hash = "acb0ac18f9a58f2f80f91fed09d01fc380c9fe3ae3e532b8812fd89414a9f88b"
 
 [[files]]
 file = "config/control_engineering-client.toml"
-hash = "71459a1fa1cff478d956eddb442a8f0c111059dfd73f1943d7cdd1729bcbcfe9"
+hash = "88e5c48373c9222fbb28149826d42faf016377fac0f2184365a5cfe30a2fedcd"
 
 [[files]]
 file = "config/control_engineering-common.toml"
 hash = "61d9251d524ead9781938810130384fe31d5ac674515b950b98e2edf632795b0"
+
+[[files]]
+file = "config/coopmoves.json"
+hash = "4dab052599f8638b920d296af9e49243d94784b4891fc66bcbf754e8c83478c4"
+
+[[files]]
+file = "config/coopmoves_blackflash_config.json"
+hash = "c60a7b56ff77e6c6e217ecfa0ae48609c851f7de98e6e526dda137623f4e029f"
+
+[[files]]
+file = "config/coopmoves_client.json"
+hash = "4b1866f2f409ec6786729d8e908c4754b84094b18577654eba44e0dd9c4b9018"
+
+[[files]]
+file = "config/coopmoves_spinyeet.properties"
+hash = "1037120a18df1c214acaa4256796fde9ac6781c89abc2385d64d051e62a851d3"
+
+[[files]]
+file = "config/copycat_roller-common.toml"
+hash = "c3afd0d1ccbb5245787774b711bf44c28736fcbfedda0dd119032545a599278a"
 
 [[files]]
 file = "config/copycats-client.toml"
@@ -840,6 +868,14 @@ hash = "5a1db58c09ee713691e456cf4b517f93dc8e74be0ce216c6fca26d014f373a51"
 [[files]]
 file = "config/create_aquatic_ambitions-server.toml"
 hash = "0253f9d40e828b0226d6efb2441cc4379e312688dfa1eef55d48871d17cf83a2"
+
+[[files]]
+file = "config/create_central_kitchen-client.toml"
+hash = "cd23ac4f2ce6a45b649d26077484476f18854d28bae7749d132dfc7d1139ca8d"
+
+[[files]]
+file = "config/create_central_kitchen-common.toml"
+hash = "9181ff82252d2e51065cc6cbfbe612bc597d1246146a579b0a6f38cc444fc4e9"
 
 [[files]]
 file = "config/create_connected-common.toml"
@@ -999,11 +1035,11 @@ hash = "a5927da0a41058e18c1318b6ea667bf300b331dbdb1896b51afbe95d907cf54a"
 
 [[files]]
 file = "config/createpropulsion-client.toml"
-hash = "df1b1e3fcfe3c707619426c1b401041372f847153fc344ba306a16a8ffa46aeb"
+hash = "8356c9f9a3a1cd352dbd9749d3b9b2f9d20b507b760db7d22bbfa4952d4bcf6b"
 
 [[files]]
 file = "config/createpropulsion-common.toml"
-hash = "bd7194849785c9704eb361f82d084f3e92e2374f518946e786c5016ce027e9e4"
+hash = "26213ecaa86cbb65ed0dfa10438959eae2e898105e8f9338a6325222c29078f2"
 
 [[files]]
 file = "config/createredstonelinkgui-client.toml"
@@ -1023,11 +1059,11 @@ hash = "6d1b60ddbbaacd59bf0dfc77b074777432c8459be13b08f246f7902d24a7ede1"
 
 [[files]]
 file = "config/createthrusters-client.toml"
-hash = "0fac7383297c652c49cc53b7d8480f6a5787622d532b6dd69ca724f3de290a51"
+hash = "94a74857648cdba596b672321417b02dd48a5d0ab86d68fa2818f420c5b0af03"
 
 [[files]]
 file = "config/createthrusters-common.toml"
-hash = "89682a7242a06c7c81388cb246da9543bf0fc9e7651be4edddb4a82be7a57800"
+hash = "9e2ba29ba857e5531eea6e0404309c54953d33e07cc924bbfa1de92ee9bbbfc3"
 
 [[files]]
 file = "config/createthrusters-fuels.json"
@@ -1040,6 +1076,10 @@ hash = "f70d94faf14757a49ed10758fa5b2a58772913864457dfd31b10969e587ce3c8"
 [[files]]
 file = "config/createthrusters-tablet-apps-server.toml"
 hash = "9682a15bf34e509182bdf2daaf51e0259f03b7518c7b0b79b6d9dbac4a58cc27"
+
+[[files]]
+file = "config/createthrusters_physics_goggles_overlays.json"
+hash = "573886f554ac11517c9a351a2c43594c28dc6a9f64f496f1bd7ec15efbb06b23"
 
 [[files]]
 file = "config/createtweakedcontrollers-client.toml"
@@ -1068,6 +1108,10 @@ hash = "799173b66094a241753f41af672ddf22921ca206cb88f1966d31960c89c3f99a"
 [[files]]
 file = "config/cristellib/built_in_packs.json5"
 hash = "1a65e1b93bd8b58909e1ef81e9a006ef27840fc3243a8190e0299cf7634168a6"
+
+[[files]]
+file = "config/crittersandcompanions-common.json5"
+hash = "6c71ae8e49bbd1da8e98d86e218db5479e62a540cf44c4df49426e4d2b690209"
 
 [[files]]
 file = "config/ctm.toml"
@@ -1106,12 +1150,24 @@ file = "config/darkerdepths-common.toml"
 hash = "41d7916c57bb2d57b6cbf07609ad744edeec0d340f4b45735b36b6d1f33bc555"
 
 [[files]]
+file = "config/dashpanels-client.toml"
+hash = "517b2c08810a864ef2b0d8645bb43475de279e8f98b6cdb391ba3436da91c1f1"
+
+[[files]]
+file = "config/dashpanelsextra-client.toml"
+hash = "8a891efaf0175789e3fd27d33fc645608e2cb68b0264f016903a9af01c643f59"
+
+[[files]]
 file = "config/defaultoptions-common.toml"
-hash = "b9dc06fef0359943bfcbe424ba167a00b2c34bf5a092ef918bfebcfa8b1109b1"
+hash = "5ae9c68e796d740ad673b6ece3c3f56b623b684eb95010251c4761ce2707212e"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "a4cd42620c4ae87a244a1616b638dbd7bacc43571b53cde0b4fdfcf8339eb8e6"
+
+[[files]]
+file = "config/deployer-client.toml"
+hash = "0dae0f3e5957a4f0179e028e3f2af8c01808e8ace38dc89cea51f9e083cea86c"
 
 [[files]]
 file = "config/deployer-server.toml"
@@ -1147,7 +1203,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
-hash = "8d0edcad69219e217683bde3437b11318db348c7cce676c7c67de99b58f0ccd5"
+hash = "146b5cd8fd0ecb3ceb58921ef23186e6f73d422411d68c418ed2e2a184f64f59"
 
 [[files]]
 file = "config/drivebywire-common.toml"
@@ -1246,6 +1302,22 @@ file = "config/etf_warnings.json"
 hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
+file = "config/everycomp-client.toml"
+hash = "dc1196cd04118e0f52cc18a2bb3640b9f45f4f202ce96d5c6e40c5ee7b83b2ff"
+
+[[files]]
+file = "config/everycomp-common.toml"
+hash = "0c9e53beefd9e8f6e081ee7f7283c66a870e0c41e5c4512cd508ae5aa01e5362"
+
+[[files]]
+file = "config/everycomp-entries.toml"
+hash = "9f9853c2cf309585bd8c8723fba385f25e0440674304fbbf50325ae7a16b5872"
+
+[[files]]
+file = "config/everycomp-hazardous.toml"
+hash = "0523dd253d4b3232ee29ffda72222e016787c5c699f4857e0eca9a01a75f71d8"
+
+[[files]]
 file = "config/expandeddelight-common.toml"
 hash = "075fa7464a4a36fa1c79f3f93c6408b99f8e0e05e66cd4dca075757c2462cb59"
 
@@ -1254,17 +1326,25 @@ file = "config/extra_gauges-server.toml"
 hash = "6967be2354a821d42b93572dc97f725ce16e704fb7fca1412f4981c12331ddd5"
 
 [[files]]
+file = "config/extradelight-common.toml"
+hash = "1e06972dae7ccb2fee65dc5fe5c8ef7275fb7f90dd94023a5b29ae6544977240"
+
+[[files]]
 file = "config/extremesoundmuffler-client.toml"
 hash = "b71525fff3ed9cb368a48b6458884cf080ff3aed98c0be8edbf6cf144412776a"
 preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "27cb89caa0fa6329669184c9998c59220d5eb139dbbf620cf385a6014b2537d7"
+hash = "7e81dbe7eb70bbd30b59fbd3bf4fad7ea9506ba9b8a4239ffae57cb4accae918"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
 hash = "661922aa09c97215d7fd7e16ad8660968db50d2306ce89b790ef9ad7fd3ecb3b"
+
+[[files]]
+file = "config/fancymenu/assets/amar_no_es_delito_title.png"
+hash = "0a37d5b379238ae35bd04e4c6e37a65a27d82c90923272b26179f189e4c0ff44"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -1276,7 +1356,7 @@ hash = "f2f315efa90197fa27952e8af6fb5e97c5d12e1d28e8a486daf8a81edcbde14b"
 
 [[files]]
 file = "config/fancymenu/customization/aero_clean_title.txt"
-hash = "8421a8776a74088d031017b1e618ef1d8f5bacf8e52c215f9b9f155b3e21a2d0"
+hash = "46b17257891b53881f5a90d75c48b4e4a546fcb89eedf12a4d602b2d8c32a852"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -1323,6 +1403,10 @@ file = "config/fancymenu/ui_themes/spooky_season.json"
 hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
 
 [[files]]
+file = "config/fancytabsections-client.toml"
+hash = "8fdc0993ce592d3a233f212c596f57a06da34c737ee655012bda33f5bab24e09"
+
+[[files]]
 file = "config/farm_and_charm-common.toml"
 hash = "ed08a52d8e15fa861dd61440c4a20d9caef0bf6de073e888d4e1cf599cb8252e"
 
@@ -1364,7 +1448,7 @@ hash = "ecd95389db85d3c10b557cb2b59714f347b0fbd819b5b6e9c933d9e9666508f7"
 
 [[files]]
 file = "config/fml.toml"
-hash = "ae54768733410adc27681c133e6879af43482b3e05dabd9ef25a13ed13ceb994"
+hash = "5fb68dd3b04b279062766d78af09c0460c53b8c65097c87b84b2baccbbd2a602"
 
 [[files]]
 file = "config/foundation-common.toml"
@@ -1399,6 +1483,14 @@ file = "config/furniture-startup.toml"
 hash = "99c4fa0db67b8ef2997543cdf971af11d4bf45341bc3d9b33d9708189713d6cb"
 
 [[files]]
+file = "config/fwa-blacklist.json"
+hash = "5f4a1861442d3ac9d55478e66614806d65f528d6a7df674917fe799290b71b22"
+
+[[files]]
+file = "config/fwa.json"
+hash = "89ad850ab9e9730ee1cd7aee2d9f4729a4cc9f321a1800dfba4aa9a45a5b134e"
+
+[[files]]
 file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
 
@@ -1412,11 +1504,19 @@ hash = "23d3a3cf02344039f18f32db8b3f917ac029fe9ea8713b278a2a8d04ba2470e1"
 
 [[files]]
 file = "config/gadgetsngizmos-lua-common.toml"
-hash = "b0b8df25ca06f2657502969e2e954512160486682e2f46f19c918498f1fcfe41"
+hash = "b38e3cee728c8d2d492208024467772eb52df159c766c7e51ee92184ef7baa91"
+
+[[files]]
+file = "config/gadgetsngizmos-overlay-client.toml"
+hash = "2b73d3db71bede37296633f23f6ae6cef8b20407a8cb761ec0b507e0bb5bb263"
 
 [[files]]
 file = "config/gadgetsngizmos-server.toml"
 hash = "8e0ab509dbf2c870256ed9de82f9091fed9bf2f764fb0c7d19ba4c2230528151"
+
+[[files]]
+file = "config/gadgetsngizmos/versioned_popups.json"
+hash = "69ef32e5461a478f7a37269356630fa5683a027e54b0a4dd111dfcc0e5ebe401"
 
 [[files]]
 file = "config/galosphere-common.toml"
@@ -1425,6 +1525,14 @@ hash = "fdcd96a6fb785bd2744c47491617fcd3783f93920d60e4472aa03fbd47a02b2e"
 [[files]]
 file = "config/gbf.json"
 hash = "eb62d32b6fd3950ce9a85e41af93f1496c150f8b74ecc2ffaa354912409f5b90"
+
+[[files]]
+file = "config/gemsrealm-common.toml"
+hash = "7030c4327882a865fff6f2cd56e7f85dfd06046ead5a29fed91d6b00b8d02710"
+
+[[files]]
+file = "config/gemsrealm-hazardous.toml"
+hash = "cc0b184d6910c82f78d57aece9b8a99e65014d376bb5b320b13e26ac550d78c3"
 
 [[files]]
 file = "config/glaidens_radio_mod-common.toml"
@@ -1447,6 +1555,22 @@ file = "config/hotstuff-common.toml"
 hash = "adaf3464e8422cec50b7d93bced54eea16aab2e08f5a4f5c60200480f5d3277f"
 
 [[files]]
+file = "config/hybrid_aquatic.json"
+hash = "d9fa98e9a8968c1d277edb2e17b62b45c66bb3f25b0fa6fa1d8f6477f2c1b545"
+
+[[files]]
+file = "config/hybrid_aquatic.json-backup"
+hash = "9215cf15449b34cbd48ec8042b5178ecbd67125de9e37f2d4a7bf13ccfd3fff9"
+
+[[files]]
+file = "config/hybrid_aquatic_starcatcher_compat-common.toml"
+hash = "546d2ef557bca679df889aecd6b268be422700d728be460175339ad1787c5cc2"
+
+[[files]]
+file = "config/icys-better-horses.json"
+hash = "78169be0d0a9d334c454ba6403b817f2bdd754350b52c822c99c93ea03625821"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
@@ -1464,7 +1588,7 @@ hash = "90b9aa91823cb9baf09ea6b91dffbcc4914a47955cb14310293f601905eb1cc3"
 
 [[files]]
 file = "config/immersive_paintings/common_config.toml"
-hash = "de0c89e949900a2ca0da10af2ccdbd3c553c96b7af519736eee61340f322fa3c"
+hash = "689c5d3f84a34df62c87c76c9d8fce661a9511d82bbb9835c69871a24fa04ed6"
 
 [[files]]
 file = "config/immersivepanoramas/config.json"
@@ -1480,7 +1604,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "df1748c96a77163f72dcd502e015eb9e445604e9b06e3f3c97740b80591ec607"
+hash = "12054e341da1810237fd929dc9db400703593d891985ea90799382b900b98b8e"
 preserve = true
 
 [[files]]
@@ -1533,7 +1657,7 @@ hash = "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "c15495df1909c73a41302702013967183548f7683adc82fd84cec9afb5caede9"
+hash = "6ee1f5eb5c8a7e8d2a914d2e9cb812c274ee9f57f6b7cb956ee499ca82b6934e"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
@@ -1617,7 +1741,7 @@ hash = "a605a2838f843537e1eabe55ba0a6f14e7e8fdedd8b72a80b4e599bb5bfe98f0"
 
 [[files]]
 file = "config/lambdynlights.toml"
-hash = "fdd6958ff17541c8d1c891bd1602088bb6888f41229e966387a07311f32ec6d9"
+hash = "46ba345b29c28b078248a023a5c8927e952ce52535e6fc561bb72541e7db334a"
 
 [[files]]
 file = "config/ldfix-common.toml"
@@ -1637,7 +1761,7 @@ hash = "e41e4f60aa1919d031ef42aa5af412ad8198390c3833cab3f617f6392aaf9cfc"
 
 [[files]]
 file = "config/let_it_walk-client.toml"
-hash = "6dcfa5dacb05f2c1172a0e25b88a4d6675e60df3c62736f9ead3f3c636694986"
+hash = "94d625c123cae74f1f007da52dbbf7f6844e62172adc5135f09d955b4bd7f517"
 
 [[files]]
 file = "config/let_it_walk-server.toml"
@@ -1652,6 +1776,10 @@ file = "config/lexiconfig.toml"
 hash = "5f89f4432eb6000f7e0e303c5a07e9e26b5061b959dcb3f4c3a38267c630f265"
 
 [[files]]
+file = "config/libtooltips-client.toml"
+hash = "f374e36022a6938fa13c3abb88e5a1bea7261140a288e178b56957aa95051315"
+
+[[files]]
 file = "config/lithium.properties"
 hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 
@@ -1661,15 +1789,23 @@ hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 
 [[files]]
 file = "config/livingwind-client.toml"
-hash = "c67c8b5892ed8f2e0195d1f6053c475197adef53f59e085bea1ab65c9694ee7d"
+hash = "8bb2f288d92091d2ac56a2cd60d6ad01fd9d4fc6e5454405fd1a4ba71b5f89fe"
 
 [[files]]
 file = "config/livingwind-common.toml"
-hash = "5f87308132adcfbebb34df5bf1bd2e307310cc0f318f01698749bd4c5ef3b64e"
+hash = "1c263a83c3bddd26dd67ace64cbf019342a733bc21d71f02bc9a7098d10aaf83"
 
 [[files]]
 file = "config/lmft.json"
 hash = "7564aee7b7bf3477b71532d3fda3223c5455182d6b516850887184c4412e8c3d"
+
+[[files]]
+file = "config/loconautics-client.toml"
+hash = "13c8ff84fccbda6383fad46fc317d7ce98b8a628dc8ea94aa1e74ab6221ac1c9"
+
+[[files]]
+file = "config/loconautics-experimental.toml"
+hash = "ead9b5e4388412ef4f15d54e301114980a5987cf821035d0d151b9e3054f3dd8"
 
 [[files]]
 file = "config/lodestone-client.toml"
@@ -1701,7 +1837,15 @@ hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "381849a761c498843803af7b0e115004c0a5345c5d36e58e8c63e801d11df403"
+hash = "105f5ae0e9c9483b28de55c1f7b847241952db842b6622139fdc2faf538a54b0"
+
+[[files]]
+file = "config/modonomicon-client.toml"
+hash = "0249260b8d14a9341be9a512be7eddacf6f2b2b8b8461fb80793cee1f09bf8b9"
+
+[[files]]
+file = "config/moogs_structures.json"
+hash = "10eced8d1ece0408a14104601cad58cc476654d54c8c490c1ff027123b0b8415"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -1768,6 +1912,14 @@ file = "config/notenoughanimations.json"
 hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 
 [[files]]
+file = "config/ntgl-client.toml"
+hash = "6d23ddf86ec4ba026c23c27573dc1de9a5756e554ed1d0fc7326127d1045acc9"
+
+[[files]]
+file = "config/ntgl-common.toml"
+hash = "a73d027f2528e359463fe69a442842eadb773af6d02952cefe843bc46232b06d"
+
+[[files]]
 file = "config/offgrid/common.toml"
 hash = "04a908889e11c9c8769d4666ed54088a7ede27c2026f15caeba1167a9cf07b6a"
 
@@ -1794,7 +1946,7 @@ hash = "9f3b2262b3f90498e90aa61240c4e7a6d03b32f2350067212fb8b969ba5d7950"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "d7439d993a15389d48290acf856d28eff638e2824dbd41b686c3b2cdaa072d11"
+hash = "667b8ee45dbfacf3be4963ece094d44e78559a95f2a9d1a7986d9fd28e955558"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -1806,1623 +1958,131 @@ hash = "a4187daa91d863f90dacfcb443e2f062fe3ddbaace98cfdcfa8b3cc558f1f250"
 
 [[files]]
 file = "config/paxi/datapack_load_order.json"
-hash = "85fcc96c4b4f3e04637d910ffbbc535fe874274feac1d7a36b252443c5bf3851"
+hash = "e82c1aeb1b730c24947a04f69af64b08d96177573a3e770e5ce46970cef3b7f1"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/betterdungeons/worldgen/structure/skeleton_dungeon.json"
-hash = "26c1111da2adee853e68180e13d0237ecf312374f6699ae10e044b2f282b6639"
+file = "config/paxi/datapacks/kebak_offgrid_compat/data/offgrid/tags/block/can_blocklog.json"
+hash = "d622efd8b08cf3c18deb1ab998e64b567609be295bc23aa32e909dcd05ce2331"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/betterdungeons/worldgen/structure/small_dungeon.json"
-hash = "72f318ac6d0d52f40e7617a1477f5f6dadbea4f7bdc3e942438849c84c35fd35"
+file = "config/paxi/datapacks/kebak_offgrid_compat/data/offgrid/tags/block/can_offset.json"
+hash = "3cda4b4d58920c7ee7fa61178f601a84fa568085bab97800948a23416d7e9759"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/betterdungeons/worldgen/structure/zombie_dungeon.json"
-hash = "69ff76b5c48a216d10996241548eeac03236e9d3de6435f122341b9c38298d3a"
+file = "config/paxi/datapacks/kebak_offgrid_compat/data/offgrid/tags/block/can_overlay.json"
+hash = "de323383ab3d2e34ccc2f73bc7937ec3a8293ccc89942c4f03d5f678bbd00880"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/betterstrongholds/worldgen/structure/stronghold.json"
-hash = "da8731682afe9c78c1bab3f479a2e3bf3fcf4fa5b15ccfdc35548e867de1f2b3"
+file = "config/paxi/datapacks/kebak_offgrid_compat/data/offgrid/tags/block/facing_attaching.json"
+hash = "657e9ba9333c0b19afbb95246638e7f48f42ea3dd57b5606bf815f706098b0fd"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/false_hope.json"
-hash = "8c88284b8d6da4616ace4f662fd66bde843c69ea676aff809afcd54665e4ec19"
+file = "config/paxi/datapacks/kebak_offgrid_compat/data/offgrid/tags/block/hangs_from_ceiling.json"
+hash = "1e1f71a297ab690b06e0522b25235700c220541f85461ccec82840157a307e62"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_fragile_stone.json"
-hash = "6334e8957c577164ae5d1e49615730ab836b0796c87d4d625f09adef2679722d"
+file = "config/paxi/datapacks/kebak_offgrid_compat/data/offgrid/tags/entity_type/surface_attaching.json"
+hash = "1aa7c49270237e5816b6e2195df35362991b2620001f0804ebf568901c9133b4"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_fragile_stone_buried.json"
-hash = "facd6250091c7ad4d62d78af971328929234e7ae2a911bf633d6a01540222569"
+file = "config/paxi/datapacks/kebak_offgrid_compat/pack.mcmeta"
+hash = "0ad6ca145865d417975985db5d50ac102093d13ab3a63a7ca61e44a3e6bf351a"
 
 [[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_gold_and_silver_lower.json"
-hash = "27af6d7b1dcd298104ade97a553c62473fdae1646cb815b7d9b6d8fcada4a351"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_rhyolite.json"
-hash = "bf90306049f6147fd8c2053c2de9a2b61766ace339d9e6c2ead3b69ba50d319d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_rocky_dirt.json"
-hash = "8d5f7e3c8c2932fecbaa83c577ef38d1551b9f43c2dfc634a142c194d5b12409"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_schist.json"
-hash = "f5e4cf4f5b4ff73cf7c1874fc896f72d3a8bd4ca8ffc43addbbc879c8aa28b83"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_silver_buried_with_gold.json"
-hash = "2b62966be1368c5658558f1aefae64def0d0f9515ba062ac9643576b3c25cc67"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_silver_extra.json"
-hash = "67b1e341c1dcd0a574243bbbfded02053f10a1f2a32c0919dadf524fec5bb258"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_spinel.json"
-hash = "e442306efe7c4cd42780cdb147f921b0eee88c6746cd54674e251cb5f3f16ad2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_spinel_buried.json"
-hash = "117be8d81aff7206c678c52f3a3de7068ca5a118e7de72f3aaa6a1b9ba01b310"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/ore_tin.json"
-hash = "6e48e5db3a1d6c5ae12801b9d7c9326de8e144bb7df48f0e84704c3319746755"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/placed_feature/patch_cave_growths_deep.json"
-hash = "c155845deeca292c475f8438bae09a03aaa1793262b57ee469b8dbf4b51ca3af"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/structure/forge.json"
-hash = "d65418ae78bfd3167420ee6a1f5f00bacf6b6df7e28262efd768359f92227746"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/caverns_and_chasms/worldgen/structure/vault.json"
-hash = "a63ae5ee1fef7e6ca9e3878d4effc25b33633b997972011e3e5292c4c4dac354"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/create/worldgen/placed_feature/striated_ores_overworld.json"
-hash = "5673524c8934c55ef22e563fdea451457b54808a89490336e9e2c56a3a835bcf"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/create/worldgen/placed_feature/zinc_ore.json"
-hash = "d21bf90dd31f662461ecd5194e6030847cb4be7e125462320b6c8769c113d139"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/create_sky_village/worldgen/structure/highwind_village.json"
-hash = "7d9d134ba63555c328a327ab1b3dacf66cc3335f5dd2f299e36a5749e02b6281"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/create_sky_village/worldgen/structure/skyvillage.json"
-hash = "4fe8b3a78f652798a3d8baa0278acc43d669ab6dc8dfa25da391c90aea4140aa"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/create_sky_village/worldgen/structure_set/highwind_village.json"
-hash = "b53399a6bfd253cc05d9b6c9094ff7855a368b2409489671b6882989235c1d8a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/create_sky_village/worldgen/structure_set/skyvillage.json"
-hash = "6b75ca58b4f25a1b9c3ecceade3437cc00e6a352aa35b0325cc4ecc5660451a6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/createpropulsion/worldgen/placed_feature/ore_platinum.json"
-hash = "890814cdcca0f55bd23d1ffb214ce57502cbc5f284f4526d6a7a4c969c00b246"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/createpropulsion/worldgen/placed_feature/ore_platinum_buried.json"
-hash = "41309941744bc2b9738d68f735183fac4ea3e6f0420751bc0cf2bdf8e8b23341"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/createpropulsion/worldgen/placed_feature/ore_platinum_large.json"
-hash = "40caac0f57114108387df7b6299b0adfffb339d1d883fd07c095cc5268bef80f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/createpropulsion/worldgen/placed_feature/ore_platinum_medium.json"
-hash = "e67086fb60c92ec38f9ea369118fca8f15aa748543261f10d0bbdec741cc32a5"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/culturaldelights/worldgen/placed_feature/salt_placed.json"
-hash = "cfd2a12dd0ec8531e5ecbfe5831f25759b2891b7be14959225076dc2bc5546ad"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/amber.json"
-hash = "49a01aba63687512f42ef71ab71916619c12164be16af76cff55412ea4e834ed"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/arid_boulder.json"
-hash = "2f1e0eeedfdf6f1719bc7a14d2715d4409ad15ddfe424cc4563dba6128e56794"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/arid_vegetation.json"
-hash = "41520c69b8b8dd76735b0171407d4ddfd677919d4a884fee7cee02bbcc3d9ba2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/catacombs_lava_lining.json"
-hash = "a8ce37b9b5b11948e333d7ae5ac079c33c093298de4cfe46068457bd3d4d0d52"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/crystal_husk_ore.json"
-hash = "d3acf19fbb8dedc119667fcdc44a0864c78e832f16ba3b08646fca8dd8cb12e3"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/darkslate_vegetation.json"
-hash = "1253f2eef853068ccce4ab0e241e794b23b509b1e07250ef4fd373872bc5027b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/glimmering_vines.json"
-hash = "55cb499347ef405e3d13edd3bf11bf7c0fb90b1f590ce2d4bfbe825e14e1ef30"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/grime_surface.json"
-hash = "f6f7f0b42434ec53e55afca6ddbf36104f470869adf68e30cd5b36cf5f8f6b68"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/huge_glowshroom.json"
-hash = "7f79fcbc19eab179731fa82c48535ea423078dfdb7b5bf94283a513ddff4a7e2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/large_molten_pillar.json"
-hash = "84466af0011959f51db8448dc784b194c45c6936221f5d6f87a3c6d107d24ed4"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/magma_disk.json"
-hash = "a9b049f74e1c36c02988ea7f778879450204cfb4cd5bdce07bbb2a87a015142c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/molten_cavern_petrified_roots.json"
-hash = "1f979cd0d4b2ab480b55399dbe8886397351b72dfea48823de2d5d42c28bf8c7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/molten_pool.json"
-hash = "0c63c5f933aa47f401a3bd2109d06c5b28bbb5832da93c45060ab50ae91aae7d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/molten_spring.json"
-hash = "746ea891716c2a1030ca4326b6053f644759f2fb58464fd2c82de8c8162aa49d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/petrified_branch.json"
-hash = "be4760405458bbc3791508792115ae0db095162bae6017135cc4665a2b4aceda"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/sandy_catacombs_petrified_roots.json"
-hash = "1f979cd0d4b2ab480b55399dbe8886397351b72dfea48823de2d5d42c28bf8c7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/scorched_remains_pile.json"
-hash = "6ce61bfdef9ffc3095ec6a998e07e6652429e94238218182b9bd5de0b58d0363"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/darkerdepths/worldgen/placed_feature/scorcher_placer.json"
-hash = "5c12e51dca8ddff93b515a4eef0465d2518878d8bca3d1cdef57fd6ff89e2a8c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/expandeddelight/worldgen/placed_feature/salt_ore.json"
-hash = "6d655b5c9164f8ceabf7c7b957daedd93a002d8fea9cf7c66edbcca22c310e9a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/allurite_ceiling_crystals.json"
-hash = "4b2cfce88ab4c9a728d28b4cb80fb65457f7eedf1f8588b817c3c708105405e0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/allurite_floor_crystals.json"
-hash = "e5ee91adbf4b9d121be41cc362c0e15909f77d99828a603ebb2382b2ab272016"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/bowl_lichen.json"
-hash = "31cd0395ae75af76f23399b679bdd2a1597cc6d47eafbcf48695a3dd6e09d08a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/gravel_patch.json"
-hash = "d35f1ad9668e8301ee129c20ecff46a411e163262301910aa22418c20b736117"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/large_ceiling_allurite_crystals.json"
-hash = "3d98aa8370c8ddd63397bf57e9208e51ab18a979770fcb47a93f14b1037a5fbf"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/large_ceiling_lumiere_crystals.json"
-hash = "6664cbdf86b152ed6f126f7d5b031f2b860ff4c20f03abb9663174bf140aac52"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/large_floor_allurite_crystals.json"
-hash = "3d98aa8370c8ddd63397bf57e9208e51ab18a979770fcb47a93f14b1037a5fbf"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/large_floor_lumiere_crystals.json"
-hash = "9d4b1edb3f14d62e3e33505e300d19b254a4f098695038df1fab1f69a414860a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/lichen_caves_vegetation.json"
-hash = "3f9ee30f0b5d0a07d71c04cab80ce2123e1e0ec16c2e40d26b9ec5513bb3e7bb"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/lichen_cordyceps_column.json"
-hash = "bac127e674130fcd00019acfc8a54e9e62b4240fe604f3610c7c515cbf0a3385"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/lumiere_ceiling_crystals.json"
-hash = "0d510cbc56052e5561a1b4d3d0169c6c265d7401c8f8d8cb0ef02620e51919c7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/lumiere_floor_crystals.json"
-hash = "71b0ddfc66b9a8990d1470c0037c2637b476f1dee6b1204ea4956f85b0c7cf67"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/oasis.json"
-hash = "049b5e361cbe35d97a1268cd72f7f129c5d5cda55ed1c29f5fbae61e2bfc8d3f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/ore_silver_large.json"
-hash = "28f8e8c80b1fb797c65dbc05c300906c59090ec514bffe802e52b45e5e208e17"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/ore_silver_small.json"
-hash = "10881401a62030798475a760c0dd4002f2bc13f71e96552f2c4858e306a68a55"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/pink_salt_noise_ceiling_patch.json"
-hash = "6ccb9b411f2ef81cdc392ef9019cab6374b55a1986832cc0a53799cef5762ba9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/pink_salt_noise_ground_patch.json"
-hash = "880bafe4778f2591f5890edc7525849b26e2dcd7c16d063e622aceb558c8933d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/pink_salt_straw_ceiling_patch.json"
-hash = "0618e627a7f50b0aa7daa11802ffe9b914afcc3f9a192686d69a738a52e72c86"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/placed_feature/pink_salt_straw_floor_patch.json"
-hash = "52a0f1f674410521acc89b747c70ee4e2d004c9cac01779455f8f54f64d92757"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/galosphere/worldgen/structure/forgotten_ruins.json"
-hash = "25e74753edcea57a7e99b5a3672b92b48f7ccffe7526c6d5032316932d464245"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/amethyst_geode.json"
-hash = "f7d87e6a56ec82594c2bf9750cba192a3b0bd99318749c8c1c5d8fde4c1ee0c2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/blue_ice.json"
-hash = "49a06c9109e9ba984b7f2d54590ac897b2523d5375d785bfe99405290af6b912"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/cave_vines.json"
-hash = "74540f3c4da6729e83e19a1e4066bc8381c76f1d0371f6320ae0506ea7dfa365"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/classic_vines_cave_feature.json"
-hash = "6beaf93219d782a3175c0298f166934fd8cf2ff7101f5ceec5960bf0618705e0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/dripstone_cluster.json"
-hash = "36ed6c9343185d830659145d0544116374f929373855381cf74bbb52a40a0143"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/fossil_lower.json"
-hash = "06deb37fbd70fd7e6829a00a1d23db9bd93ace5b7bb4a53764a4a358270f0aeb"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/fossil_upper.json"
-hash = "ee84b77f0299eec6af16ae0f2d6c5ab785ab37f72e7512f77e26577f167412c7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/glow_lichen.json"
-hash = "d71c30273cb70c410b2f5a2a25f2e8dd01d530721084f274e716823eed75c172"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/lake_lava_underground.json"
-hash = "7b74abf8e460d50f750339c6a90fd5d2b4b1fd3461a0c9cfdce3a8a02d581e5e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/large_dripstone.json"
-hash = "ecd718104299a92979480c70f66eb394829df34a1e2a65c436fe28d62c2973ea"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/lush_caves_ceiling_vegetation.json"
-hash = "2cd2bd1df9d8bcac1d16ab4df1ef3099957b4fdc490744d0aa12cc53f3269d37"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/lush_caves_clay.json"
-hash = "d93bf69c526fc47b92300cccb3c3ea014f3f15478859875aa6847fd656080772"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/lush_caves_vegetation.json"
-hash = "a9ebb8f70ce6802d522bda0d690f41aff619a4073568f81f098dbbc368704393"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/monster_room.json"
-hash = "152cd172f1c75ed07a49d324943e8d0134cd15aac86bd96369e292d98b175a69"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/monster_room_deep.json"
-hash = "43a7c1156b76950150c945ecadf5e35dc779d09b511f679c571829408e470183"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_clay.json"
-hash = "cc6f5f16731fb8b05caf027f13d234edc2618fef3d8f65120db2b243dfb5d863"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_coal_lower.json"
-hash = "2e016ea7d51f24d2c9bdeee4d1f2fbaf1958837be27443624b3497109f69e434"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_copper.json"
-hash = "c774bc3e24be764bd30cad11feda320bf8e2d87113c0415c1e48e0ad205cf35d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_copper_large.json"
-hash = "61cb47bf84f3c629f5415faa6a3845c7c19d961d745dece7c305ed672137063f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_diamond.json"
-hash = "b3bd0b5afafd8599e98f17086fb5255cc3264a540a1b0043852338a2bbc99ba0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_diamond_buried.json"
-hash = "3596d7ea589d591c08e1bb5a203de6f74203c4b15be4b6aa2d4b3d0e7cc5258a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_diamond_large.json"
-hash = "cd8fff1596fa25609ef76ffd86b150cdc560628c7f1b07185e6c88dbe9b55d03"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_diamond_medium.json"
-hash = "9fce214e7bfd2b7acd51c123b5e218cb73f3653aea8fe415660a768709482a3c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_dirt.json"
-hash = "4406df770bd932f50b11a39edf48a3dc188954099c3a46939728b12b7fe82669"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_emerald.json"
-hash = "ae250037e17148220f92bc2017f494a6f18d84f1cb5cebfdab5dd60003f29a16"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_gold.json"
-hash = "ae6e8fe0bd7a6fdde3a1c636a891306bb7ce48d37d3d0b621aa4cd42c03afcfe"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_gold_extra.json"
-hash = "d00b60e368ecc5adce984800d34c6c6b72e9bf94bed9c0323b55ccc46cb8f446"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_gold_lower.json"
-hash = "e128d732f4365d062461d9576c265b33fed4046b544554121b13b1cd4afc9139"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_gravel.json"
-hash = "405b2b9c77e7aebc2adb85ef2947cfbf6cad4e7f5bd08b84160048bf3714046e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_infested.json"
-hash = "86cf7e5bc6d3663c2641bd037c1edbbc22e3f6ffaff09e450d98e9f54fd4eddb"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_iron_middle.json"
-hash = "6e0db5f877f890045c1f9082bec9d25ab3855befd9a19bd5c7c1d54c412cfaff"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_iron_small.json"
-hash = "3c493491489a5f394484de32ab81f02470d6eb3154f63bdac230b1baf8876003"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_lapis.json"
-hash = "37388c734829bffbda6bd9a231e632c26ec8267d96f840fb2fc2b4721c8954bc"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_lapis_buried.json"
-hash = "113c307c7c2304f72dd0b54f06db19f93b3a6d576960a9c0d59538005e37003e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_redstone.json"
-hash = "fe5f7cdfca5072ad24fe12472a1a471acd1ac67a71794c204f41743dc40f4e02"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_redstone_lower.json"
-hash = "58992561b480c92a73970da47a961eafc146da844e284f56537b6d6ad327ad3e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/ore_tuff.json"
-hash = "1e97dd71e04501317e7defdd8317e0344be6e019f4d3f561dc252496dc96a16c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/pointed_dripstone.json"
-hash = "0ac72649cdc6b33e1862dfd3e5f929665489d397493fd744ec1a19df9f8f4e7e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/rooted_azalea_tree.json"
-hash = "92018e8ca574c50d3efe40c644e3bc5fb530a601a0a5f840820bab0adb3b9ce6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/sculk_patch_deep_dark.json"
-hash = "7a207f76433896924e2f9ab8d9c655f8f011c28ab76581e5ab5432097e649024"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/sculk_vein.json"
-hash = "66e3d746d69881f9617440c3dae96c03ecc9bc0e08b45363a6534e4f765f6264"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/spore_blossom.json"
-hash = "4f3cbade32ba01bf20ced181e5d7f87ade102613a12fc4c97835344b4a2347ea"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/spring_lava.json"
-hash = "8ec9923a4c6cf94c79406b0ed64c03b57e3b87659752d121b54a34f8447c839b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/spring_water.json"
-hash = "7535fe1f5741888c2ecebbb0357bab9c4072f81c992fb0ae7c664f69de82a500"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/placed_feature/underwater_magma.json"
-hash = "25b14624cd0f482d6d553a2d65adad667d56d39874ea128788bca1ef34562233"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/structure/ancient_city.json"
-hash = "71857de7e3cd891a0a09f30845bec5168fc0d8e725e80a2ab2135c1801683f21"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/minecraft/worldgen/structure/trial_chambers.json"
-hash = "24202196c5746d4ae00e23ddd4a66bd098556e07072ddb4ed191ecbe19adf06a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/quark/worldgen/placed_feature/glow_shrooms.json"
-hash = "c1d796cfd1ddccd62fd09217b4df75e863e5eb1da3aefc83d37bfd9fe114c880"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/quark/worldgen/placed_feature/glow_shrooms_extras.json"
-hash = "729245973e16132e66b09fa8c3f8d8c04292b7bf25cb5c84855f2938fb2be196"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/quark/worldgen/placed_feature/ore_lapis_extra.json"
-hash = "f036e5ed1d169149001d19f5670364fbbf760f076652e191555adbe734bd75d5"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/supplementaries/worldgen/placed_feature/cave_urns.json"
-hash = "6c7f04c7b6986adc1289391d50c094f6e87475a8dd787cf821902db1be3c6255"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/supplementaries/worldgen/placed_feature/shore_barnacles.json"
-hash = "30512ace5b8201e218768785c1a12745f7da403d7a4aaf3d3ff89146702f4776"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/supplementaries/worldgen/placed_feature/wild_flax.json"
-hash = "c053b404ca31b530c720d560b0633ca9b635ce59a99e029511bbfc01f3975890"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/alpha/clay_patch.json"
-hash = "ec2e65840556a0d1464f0d9b9cc7bc979d93c03f8ba854b1d09c1307b4eacee6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/alpha/sand_beaches.json"
-hash = "e9d1d98caa82d6e0b8ca24afc11a30f7c6880c9fcecae48987ce8e39d19514f1"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/canyon/sandstone/sandstone.json"
-hash = "4cbc8c4b479c6b28f0e798d1d5be6b122257d689813f0a79a06fab5349f8f3ab"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/frostfire/columns.json"
-hash = "2d41dac7d816c7c1d789b604e89a73e9440a1cc6e03ecc556b4c60f00803605c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/frostfire/frostfire_ceiling.json"
-hash = "6c1102164413ebeb3b16b5f0acccc435c5267a68493d0c3e96ad6252585462d0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/frostfire/frostfire_patch.json"
-hash = "6e2534a16437c98b16feb8ba1b9ea550bda5d311c5852c35039dbf857ff9fef3"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/frostfire/lava_remover.json"
-hash = "ffc379ae602968aaf84534192c18057641f56e498dd31e6df3312e121f62a97a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/frostfire/replacer.json"
-hash = "0bfa2aee680b4ff6c7645715790d97dc4259496296466cf7442fc1cd2e18da7a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/frostfire/sculk_patch.json"
-hash = "701cfd621f97b036d3a998ce860a925e5ac5c7dab9f59da311e86fc64d6be63a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/andesite.json"
-hash = "2f10f334e48b0a2b0bd210bfb963bd7261f8086dbdaee8e085858a9df740f615"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/blackstone.json"
-hash = "6c9b914b19ed633d94c50ae08cc3fc528d571e82537c257bb5e1570596da5f84"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/diorite.json"
-hash = "aeb3054985cb8bb38ac89280cda820e44d8ae167d98bd755cf5d2929e34488df"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/granite.json"
-hash = "dd84c025973334243f7dea3e86b54dca9f84023763ca172d15146272168761d2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/split/andesite.json"
-hash = "15d5a7b999ef6f030c62ec8d73049d48bad5d395799432e0e5bcf76fb621ef41"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/split/diorite.json"
-hash = "1b2a463afece0ad9768efa9923b0f787a8052a5ba50b186e7d60694d59cfd28c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/split/granite.json"
-hash = "c55599b5127851ff946f31979936000d95d4b51cbb28391a169592efb3ba440f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fuck_art_just_need_performance/tuff.json"
-hash = "310a8e9a0bad74dffdbc5f566013ada9bdfc03bf3caf84d7837221ad61dc9e79"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fungal/ceiling.json"
-hash = "d1d5ec6259751e292d833c02b1ab325b09f71a203128732cdfb5d9186937391c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fungal/floor.json"
-hash = "3725f26748d456aee992095a621181f1bae080c8074f94830f9a0c49e7fc5bc2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fungal/hanging_roots_cluster.json"
-hash = "5931b384b4b74c5b6c0b3f31f2a38ac0399e477e19e60a7ff2d787dbee5016a2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fungal/hanging_roots_single.json"
-hash = "7ded189c1464c6298d7995919372c498367616d0eab62d924728ce92053b2672"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fungal/lichen_patch.json"
-hash = "ae4643779caf7d25acc39304f2e972f7e6e1d0b2895d07a3bf498bcfab7d8ab9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fungal/ore_coal_extra.json"
-hash = "d29f0a02dfd5d590d6c630d5eb5e44f775116c1afba6f38f9a662f95bac8329c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/fungal/vines.json"
-hash = "e42bb99fc12758576ebf6fb8c1ef3f328c20db56e844a50f92036d0c2fabe1c2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/generic/ds_reducer.json"
-hash = "06f00e9a2f28ce9a418ca813b25c9f560653ff645e59f861ebe9decaf27b1156"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/generic/ds_reducer_small.json"
-hash = "c2c0122754864eee3512d1352dcc76e6dd09bde75a98b16522152d899bfee61d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/generic/noise_reducer.json"
-hash = "93850609eda664baeeb6308a13d273a78d83998b1a176b728e68d4130edf613f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/generic/noise_reducer_small.json"
-hash = "c2365bbaac9d247a0923ad21f42c3df40bbea8ff61fe3b7f13c47a2bbdcec0b2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/infested/cobble_vein.json"
-hash = "725a2ef0cb7d12a24b0d0770217cf862c38faefac1f15df9c7b85a77bbb02c38"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/infested/dungeon_extra.json"
-hash = "a050fb059ed9b8da53c295041be355f5357c1ab962864111bf3ccc0b5c9c5e44"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/infested/hanging_cobwebs.json"
-hash = "49b5518f937417c76c44840530fc8ecf61af13d86689a00321dfad8ce151dd19"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/jungle/ceiling_moss.json"
-hash = "6219835142c91472e0d6d7ac9827c884a43e042e91b7006784aee43f466b44a7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/jungle/mud_water.json"
-hash = "e37b27944e618b75bf3170f3ee6e269ba06356f5da31a9f212592cf346161719"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/mantle/basalt_strip.json"
-hash = "5fe9966cfc3e5dec03972c88afd32a1a9028598dc59b16391d22fc5fb0d8da34"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/mantle/lava_drip.json"
-hash = "b45a285337ac0e143fe31012e46fd409779ad2cab92889bfc8ca953bf09b1da8"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/mantle/magma_strip.json"
-hash = "1c728ad73fc14d6a84db2dbd0672d1fcb61d7d6cb23cda9e68ae085c43358f58"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/stone/andesite_boulders.json"
-hash = "3755bea65e25d5f52f00c2bccc0417e8cd8e12bbb9f830215559285ad1945eee"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/stone/diorite_clearing.json"
-hash = "feb10021bba886074a9fc2ba3c686caadcdd2ea2057014de7816cea9e199d5ea"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/stone/granite_roots.json"
-hash = "c6392c20d6e2cca1cd20fffc3135b041bf85909b7b7bfa8e7f53ee63555841f7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/thermal/surface/ceiling.json"
-hash = "d9f51649ce3ba4c365ef0b2cb7f0a3e6b3d989c04745c97c814f13e5fee14334"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/thermal/surface/ceiling_low.json"
-hash = "76072bd86003ed29f760f8bd530335c41d1ac5677259a5e75fff8492ac9c27a0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cave/thermal/underwater_magma.json"
-hash = "76705e92a4faec7afe68e786a01285b31c02701d58e96c26a2013f8d3dac5e54"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cliffs/basalt/basaltifier.json"
-hash = "82bb4654565ac0cdc122447c12e5ceb5fc4e1d7aeeb9960f2087e3d33acc2c07"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cliffs/frozen/blue_ice.json"
-hash = "210410e786523d9c9aae496c8933df81f3090d7f99071282cfb354f5564cd8d5"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cliffs/frozen/icicle.json"
-hash = "e9e4ce71e765ac88098eab06b2675a9342a75474c7538fabd70bdac253bdd3d4"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cliffs/frozen/puddle.json"
-hash = "54f90b633c6d2b4422268d252b35d35f993b8a4a13d83f29385a0fd9f7e1aef7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cliffs/granite/granitifier.json"
-hash = "ca82ae52a2536300319193e369204cd0099bfaadb2f7692b43919c47dcc0fd49"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/cliffs/white/calcitifier.json"
-hash = "277308e95b7984ba282a821e3ba73b3dc2c53b62e472d600974a34801d9e86da"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/dark/disk_podzol.json"
-hash = "c62e9ccbd7aed3105b5890e7fce48587ad3f490bd63a677ab3419b55f2f890f4"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/dark/lichen_log.json"
-hash = "3c1919b2f399e15a55411339456afd765763a00b92a075d9da2d1c768183d3c1"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/desert/sandstone.json"
-hash = "ba8694ec826ba7ddea5165a166ab51027dd1d04697bc54e84401c7ac51dad1e0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/flower/blue/blue_disk.json"
-hash = "210c79068446d580e8f3217aa5a1335bf40994c9a2112c0cf1e2d3162d50e806"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/flower/blue/nylium_disk.json"
-hash = "dafb309b3fbd1577d68a8d8c965923d143d5b782674a54be0c23011e4f43df8e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/forest/flower/beaches.json"
-hash = "08a930a4e03014e685bc941dfdf6a6725b48ea69164b96d902ac4a64c2fa68bb"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/sakura/clay_beaches.json"
-hash = "3cb6001f5a61a831d1ca491af1289277b5b374b6bb1f6d20025a42fe84b969c3"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/shrubland/disk_podzol.json"
-hash = "daafb45a51d2d3b6caae09b07ff8e786d2ce35c0c0849e0c0ac42a0714108b3b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/skylands/spring_water.json"
-hash = "1057c44a19548674ce0c06b90b47b365ce7b56e64e77976ebf41008e3739e0b6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/swamp/orchid/dripleaf.json"
-hash = "db1b8c5549afa4ee9461ff315419450c33f1cf45a520b7bc2840dfbfc338e7a5"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/swamp/vanilla/water_decor.json"
-hash = "c6ea7c694c06f91dbf4fcd510c6431fa45ecfc8f8b9accb5a935cb413e67cd7a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/yellowstone/acid_basalt.json"
-hash = "45781a1600e274faf628d4af63243b5bb961a9e287715064409f52a89b97bf0a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/yellowstone/acid_black.json"
-hash = "05e97939009cec35b02c880bfb85a005a725c6129eb3392c9fbb5790a5d7d49f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/yellowstone/acid_gravel.json"
-hash = "5f1250151e00af2b8f7baf5165190809e0bae9e0a1e8e20383ac6efa3a59cd04"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/yellowstone/acid_orange.json"
-hash = "9df454002152976915a200ad880d71ec66304fd40a3a2b95596359a2e6e71e52"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/placed_feature/yellowstone/acid_yellow.json"
-hash = "bdaea9992f0f3c8334b0fdf762cfcf137f86a927f7ad5cc05a2bcc2f39051401"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/structure/underground/frosted_dungeon.json"
-hash = "d0abfea992ef1db4faca116f04a06b926642134109188cfb893ef71a09079d6f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/structure/underground/giant_bee_hive.json"
-hash = "c1aba4d666360ec5c0cc8628d327f898776669e063c5fbc9abaca4aae0ebafe4"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/structure/underground/mining_outpost.json"
-hash = "ce024abd814eeb52081b1e87d9cd03a8fd23fad348b1288042e4bd5c068a983a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/structure/underground/oak_cabin.json"
-hash = "7c1e107c0e8a7a46a7b8ce8291a56e130b1f95f4b14ca9a314a10952e82c3326"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/structure/underground/old_refinery.json"
-hash = "4f9ad9e3a319c6bac0b516d4d26c7188dc8011eadea9502aa9378f966c9eecea"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/structure/underground/sunken_tower.json"
-hash = "85da31d59406d396ff35a2a8ac7f210cbd79f6fd585eb259e55418d1324624e7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/terralith/worldgen/structure/underground_cabin.json"
-hash = "06447c081ed3d467e5aad50873227c98d01e93730be23d842103a0567f3b920d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/tfmg/worldgen/placed_feature/bauxite.json"
-hash = "b0401fb624a18ee4bfb03a19afb99596cf178ebea8e9dc9849c204ea8b0c4ffa"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/tfmg/worldgen/placed_feature/fireclay.json"
-hash = "3137dac061ef049ed4dfca126a19cafffb3a291e7308c05af5dfb526dbe90d47"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/tfmg/worldgen/placed_feature/galena.json"
-hash = "acae01064c4d3420dfbd7dbc879d00af5b7d902d84bbb34a7cff62fe0a0317fa"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/tfmg/worldgen/placed_feature/lead_ore.json"
-hash = "1812e8e979fdd59f81f5a1c0938f746525a5cd29728cb4ec21c14b6d861aef4a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/tfmg/worldgen/placed_feature/lignite.json"
-hash = "74a992a0732fe8150466ddc30c5a1872ee46156c2b0a218185a25ff562249c47"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/tfmg/worldgen/placed_feature/lithium_ore.json"
-hash = "07d8336c9a3225d8ff6cffc4293329f476bbf4d488733130d75391d77908c0c9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/tfmg/worldgen/placed_feature/nickel_ore.json"
-hash = "1a8f134f81e848f3fb29c9d3c1cf501aa57f9ec2666ebd1b5c8b37d96a148100"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/upgrade_aquatic/worldgen/placed_feature/ore_ammonite.json"
-hash = "5fcfa01baed7f910de216afdd893ca39220e1cbd5a2bd08dd3234ff1c43cb73a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/frost_lily.json"
-hash = "2bf36e1f805c7794b3d3a66215638fb887b15497d4eb3b5b4ac983b4ee76195d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/ice_patch.json"
-hash = "8d18da8c3c307dc72a2579af2c0bb6dec79ea700852bbb4575724988cc7171bc"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/ice_patch_ceiling.json"
-hash = "98e8cf67498cc97c4d429a712e478d4694fc13e6e11ef995a50d055ea4b1eba6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/ice_sheet_replace.json"
-hash = "e834faa1c54f4c5b065bb6842efc91eee9a3b647fb8182fa4f9336c2085df802"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/ice_sheet_replace_2.json"
-hash = "e834faa1c54f4c5b065bb6842efc91eee9a3b647fb8182fa4f9336c2085df802"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/icicles.json"
-hash = "9f138c89d5f64f3f3332bb6cb4715209fbe464cfc8f7fb754e2f2fc6999b3cf6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/large_icicle.json"
-hash = "b55bebf4800ad22db8faf6452bdb2058f93ad89f3ee3e94d2b0cf7cee7981503"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/large_icicle_tilted.json"
-hash = "31d019a6465fa381793a8deeaee0f78314a3836786258419613943b3609e975e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/small_icicle.json"
-hash = "b781a51302886ce292dacd3b8e5485e9b1091e8a35bed4f123fcaac2a462c731"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/water_surface_ice_fragment.json"
-hash = "c05faba357192b718a036a718dd48905170ebcbaf3d1396f0f5c9ae16ea6ed4f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/frosted_caves/water_surface_ice_fragment_2.json"
-hash = "c05faba357192b718a036a718dd48905170ebcbaf3d1396f0f5c9ae16ea6ed4f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/brittle_sandstone_ceiling_patch.json"
-hash = "8b35fe8bec49b4745ef7557036130be45f7fa3f2978b4874870628cdf79aa299"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/cactus_patch.json"
-hash = "de526d64fa5e87fcf530d0ccabc97dc8174cc08e53083c793c67e83de2d2dae7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/dead_bush_spread.json"
-hash = "9e0a4430e0b46c7996efeb9b9095c753afad35b81a10c966bc5164b829dd285f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/layered_sandstone_pillar.json"
-hash = "e5dd5437d6bc2847df3f1f067b171be74c05e84ee0685a9b296096e807e49c81"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/lost_caves_surface_replace.json"
-hash = "f879841ba927727112992c0d20c39ea1a093d0690df7f1d68d29ce855d218b04"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/lost_caves_surface_replace_2.json"
-hash = "f879841ba927727112992c0d20c39ea1a093d0690df7f1d68d29ce855d218b04"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/prickly_peach_cactus_patch.json"
-hash = "fbf7ed07e1e8701b4d8f4bec68e1ff791a766cbc4c8947532940bb0033db5695"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/prickly_vines.json"
-hash = "f5ca4deb8c0d6bda3a52ec6b3aad5a750772f12c37805203f0ec94815d37d549"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/data/yungscavebiomes/worldgen/placed_feature/lost_caves/sandstone_glow_lichen.json"
-hash = "dc27d9a8101bc89d79379e6f5dec0484b7db7f79c66f96c75ad473495611cc84"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/pack.mcmeta"
-hash = "c5ab66b696dce64f6cad6bc7b34002980b4c1367c8c662c47e303f27f7f9e652"
-
-[[files]]
-file = "config/paxi/datapacks/aero_depth_remap/remap_report.txt"
-hash = "948efc3656aeeb0467bb0113c43bfbf1c36f1161d42912c66f3aacec2f42692f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/dimension_physics/the_end.json"
+file = "config/paxi/datapacks/kebak_shared/data/aero/dimension_physics/the_end.json"
 hash = "b20ecdb3b435ef82aebd877d5e305f28881cb8e3f3a17080959076248a4191b1"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/dimension_physics/the_nether.json"
+file = "config/paxi/datapacks/kebak_shared/data/aero/dimension_physics/the_nether.json"
 hash = "82bef38ac401f7987c20db4807cace09964e9fbab96c316bd219eb73b99b7152"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_crystal_202.json"
-hash = "ff2f2b79563f68edc00e840c07dd05737e626d2f0898e83a6345737dda5745bf"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_crystal_204.json"
-hash = "c4c5584546eaaafe49596ade2b78a2818eb953c73b96ccef85c418e7c9a849cd"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_deepdark_203.json"
-hash = "31448b5b7bab659aaf858110e57aa3089b11d2b00e6d767c7f34278d86fb996a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_frostfire_205.json"
-hash = "4348bdec086a81892f23259b67dde3c4637194fd44b61c6119a93059545c345b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_frostfire_207.json"
-hash = "b1a8b04caf8000059823f96aa4b3fba90e09de90e011f85fb525230d86a47ef1"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_molten_206.json"
-hash = "59b2d26b5197d07515f42afd6ce467c91f490bbe632157fab03ba4d7b0f9c4e7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_molten_208.json"
-hash = "7622171371dcd5e33a82785934e0b488fac9f878092caa115b14b8498c8b2fcb"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_cold_any_tuff_201.json"
-hash = "1e5aba6d5b7861393c688546ac60f028b695ee760bf78ab3f985dd68e9afaf05"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_hot_any_catacombs_220.json"
-hash = "8368a6f8089c169c667f384bed0335eecb231a519a3b4c038c96c0b92920d870"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_hot_any_crystal_216.json"
-hash = "aafb16ec9cfddf3d8737ee00921012c59a1315b51cac02f828988eb5ca55df0c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_hot_any_deepdark_215.json"
-hash = "90fea4f4b48c29c41793eebb9ac7f9b050f9c93aab2c5492cfa9f39da1a1a655"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_hot_any_mantle_218.json"
-hash = "4409a0c13403c70da9d695d0d55ca838bb0e1ddc23f192aa1f2ab510601294fa"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_hot_any_mantle_219.json"
-hash = "7add5987328cb153b231fda6ae329dc85a836db182512384cbb876413bfd4d03"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_hot_any_molten_217.json"
-hash = "0bca0f3c2d4274d94f95b412d37cd44f487819ef710ae4b443656b9cb2548cea"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_mild_any_crystal_212.json"
-hash = "2c5c51929f3cf67f2aa5bacb80db2fa6e1082393811bab876980e4f27b9302d9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_mild_any_deepdark_214.json"
-hash = "a74c1377cd0dce5c696ae48bb60622688e24ec1451b1f3d9583226edeeef4e7b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_mild_any_frostfire_209.json"
-hash = "baf032218d2b0c9e29fac783ad8be16f7f1ad9f27e92c38acc859214d952341d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_mild_any_mantle_211.json"
-hash = "bd07b1f35161b2039bee57ccd8412d86fe61383316d0188e10622f8f7eaf8a0f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_mild_any_molten_210.json"
-hash = "450b1fbed0da0524082f2f64e4634873bcedca3922294ac5b97b8f5fc59f93c1"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deep_mild_any_molten_213.json"
-hash = "14465b19db8f3e991797cd7e93800088e5cbdd1ec6aaeb35330d935dac494040"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_dry_crystal_167.json"
-hash = "f1f6f3bb67701eacc944fa1a364822a5c082cab729f87305a70e48ac7e49b4a9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_dry_crystal_170.json"
-hash = "0b9a239504073b0215322606f91d640f1da13371a854b2cd5b0f760a3b64d3b5"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_dry_deepcaves_171.json"
-hash = "520f3b08d1d2dec4b44aa35d834bba9e7ab1b02d57da89ee6b79f0dcd5a33888"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_dry_deepdark_169.json"
-hash = "4a32726bd7f1bcd581563943a4e2123974edcf3e982b1effae51e18d7dd5bd9d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_dry_deepdark_172.json"
-hash = "c996e61a9a4749e1cc5cc049d69df1e742e01ccbc89baba7429c532f8e8bf184"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_dry_lichen_168.json"
-hash = "024235a5d275ab0e199338b73a567a062676aad3805659ef2e675bf15f405556"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_wet_crystal_176.json"
-hash = "f82a12663352e09b70a49982b101d4bea4339efac5172b15817cc038b2487269"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_wet_deepcaves_175.json"
-hash = "015d384d921206e292decbe6d6677bf7b03103ca1f4f698feca5e77ca5a668b7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_wet_deepdark_174.json"
-hash = "b9a2be1e2f65b38154c218be8bb8442f652031922cc2417c2aa0289d879a9ea2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_wet_glowshroom_177.json"
-hash = "069ffa9925e1b5d6dcdd311c3d2440e8e3f6f68654db6335feaeb8235d24a018"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_cold_wet_pinksalt_173.json"
-hash = "9643416f01dde86d6c3dbdea4b50a4e587fee461fb67b26304e2a1edb753e0bd"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_dry_catacombs_194.json"
-hash = "100f80796590457a92b9e50f712e3485c2f254bf9bc171d3579a91726f18d44e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_dry_deepcaves_190.json"
-hash = "30820d648152d0d42a909687f8d8f237b8041081d7092972ccfa77d0d2af01b7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_dry_deepcaves_193.json"
-hash = "5b457bc1e2a87a4a99ec855def6b0b934b1f89a1a4340ba697e1c1aad366d68a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_dry_deepdark_192.json"
-hash = "9ac5b0e113ec5b591e96c17f0434a4a442e86e89fe4f22d240df73fd22092e64"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_dry_deepdark_195.json"
-hash = "0b066ce37aba4799f949b2930725fe7dda9bbda90329b2a417fd39b61a2e3b16"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_dry_lichen_191.json"
-hash = "fbeae17b1872be56ad947ad2fa5166c87998b65f601fa72db89eb7763dbeaa01"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_wet_catacombs_200.json"
-hash = "86b1e950ac5b7ffe3c55786ba29f9064a187862679583281de569b2fa1e8ff7b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_wet_deepcaves_198.json"
-hash = "97924924822a06fc5a8583d7fdad7b15a2cc15238b9c38af5a66e0e0005c9a81"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_wet_deepdark_197.json"
-hash = "83f6d9233103d3d3edf76da5845d1c9dc46771ff285455db12d1293d94fd3cd4"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_wet_glowshroom_199.json"
-hash = "9b8f412da2cdd6bd998df7ea895f69d920cf3996091e8ba4d31f077057a8bcf7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_hot_wet_pinksalt_196.json"
-hash = "deb0a68bff07f40e2888f3473bc834c05bfa5e0f1825ba176c3e0b19159b43c8"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_dry_catacombs_183.json"
-hash = "b034e83953b38497b7e11df51ac06eb487b5fc55a29589b5504ed53e9b5ffb88"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_dry_crystal_179.json"
-hash = "0372eaa506b56f24e7814c4296936aa0ecbfc96d33db4d4b24da0fcf2e0a57c9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_dry_deepcaves_178.json"
-hash = "8d2fc1c146c79edaceca3a3615f0ef0e97b39d1de2e4568ecb4b146c62f7a136"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_dry_deepcaves_181.json"
-hash = "efa8c2e2b6afedc4737229f1153bd00d225b3947252bdeb5cb3fb37844c8bde0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_dry_deepdark_180.json"
-hash = "7cf7fe166a7191c14cc4bda975762335e167638a9d1b56f0510557c2b6ff5e10"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_dry_lichen_182.json"
-hash = "03c9e44308c625b8a6f0667e1d5b4766e049b4ec9536a2c3ae3c6ca6f32e573b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_wet_crystal_189.json"
-hash = "1ea076b545989b68dfcad02794ab49c9555497ea177a78b6960067f76d3f8203"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_wet_deepcaves_185.json"
-hash = "d6b80ae220ce5ca0978de0b01a264ac5ed7d853f8e5994a3990ae174665475de"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_wet_deepcaves_187.json"
-hash = "363602891c208d27c41bafce5af172a131e4e11a7ba1a24a8e3b593f3ff04800"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_wet_deepdark_186.json"
-hash = "f70ddfb2fa8df7089aaf19e7052c9fba5fc1c0f21393faf71a7339e16ea0ac88"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_wet_glowshroom_188.json"
-hash = "c85710c0e02efbdb5bd44384ad19d1d252606c0efc9b0e58bc6211e69f67ae57"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/deepslate_mild_wet_pinksalt_184.json"
-hash = "cb881afa0230e127defb66b502af6314c4f266a9ca74f8591622970795dad560"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_diorite_104.json"
-hash = "2a8f9408a75c5d0321f655d2bd311dcb07871a23e2448f9a7b845e1bbbcd2654"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_dripstone_107.json"
-hash = "e52d7e0deb8561f7ed68a98c7fbe939378333179030c8c26c2c484eab3d59d6f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_frosted_101.json"
-hash = "23d37e6775abaa4e0847632faf64686df6e81e81831307f3eef568f5591e058c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_frosted_102.json"
-hash = "3f05d571a77370d442b905689b4b5b2a2021d24e9bd4a00b3537f8fb7e649b98"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_frosted_103.json"
-hash = "1958e7559a75855e49eacb18f20f6a80cbc57d9fc3c5652400649fc65e56728b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_frosted_105.json"
-hash = "ac1465890b86672f2ec8bbe07baeb42fbd89b6eaecfe7266fa5a438921968c43"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_lichen_106.json"
-hash = "4c27a3f0ee26dfabadcd9d163fff7b1f7d467104bef12e0a344d1633c7b98c18"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_dry_thermal_100.json"
-hash = "1fec4afaccec4243c6df10dfd18f3338f1dbad4e0442221728723bc9b2ad0a48"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_crystal_119.json"
-hash = "bc8704711b0301e242615da6f91ea4972a8d6e373b376900dab73467a167ab0b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_diorite_109.json"
-hash = "7c98f50faabe0f4335948ad9ed087a2809000c81268fe4dc8359d31606d00116"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_diorite_110.json"
-hash = "8aef2af0350aabd50beef11e2b5cf75a0417f248f7f2146289f6e19eb3f183ef"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_diorite_114.json"
-hash = "f335c305e3967b20aa638b3e4cdcaa90a29338087601dbde9811bc4c93619bc3"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_diorite_116.json"
-hash = "fdaddeb1ded3e949dc21b7c6830ede593c3c081180f3870d2ea2062b67ee0138"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_dripstone_115.json"
-hash = "c974117c4b44f39db4bf7c34b083089336556393d6fd6706875b45d2e7b340e5"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_frosted_112.json"
-hash = "93c281083f7528049989ec4d4610bea48e660946063eb1229de17ba369bbbf2d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_frosted_113.json"
-hash = "f547652ffd9b5b474f9eb88ed0dfef5de1573eead542d4ed1985b1c0c3fcc9eb"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_frosted_117.json"
-hash = "71171a40075e7811413617daf45fb484607c9b0ac7add19c048fba214d35ef39"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_frosted_121.json"
-hash = "207ceb00b45febc03224bab6dc471a984eabaa222e71f3c212424891c7ad760f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_lush_118.json"
-hash = "897f9002b466e1273959b87770f3d13cceef3e667f3d11a10772d57ce6d1edf0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_lush_120.json"
-hash = "ea2e230a50f0c4011fbc32b5403299e711008e3e30bf4370cf93c4547508f074"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_pinksalt_108.json"
-hash = "c99bf3daa0982c5fbf47c029e830c7dd45875696bbd7b44b17a15a999fe18839"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_cold_wet_thermal_111.json"
-hash = "46a3be40b997771525f7397768e0bed6ff1a1fe343f3194add5b4a04227e8729"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_dripstone_152.json"
-hash = "e400542584e2589857397967475ff4575e3ee64c55c92509a403b655d746743a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_fungal_153.json"
-hash = "65fed07de9b5163604a1995e034766ecabc5eef84cc4e0a6e5a65f4dbab38282"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_granite_150.json"
-hash = "4b066c2db771bbdb8a1db1dfb8aafead66d89ba5e149d00074fb4fc8d450e3ec"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_lichen_147.json"
-hash = "245d76d849ce28ea375c6e88844b15b1df2d7d17ed218235d0f06908dfe44dca"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_lichen_149.json"
-hash = "ed4ab5093667ca465cf28f8effa8ea18084fecf670a575c1463e3fca8f8001c1"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_lost_148.json"
-hash = "9e3931e9d07a4439d5dd453acf7d38e48f12343c3d24f369b1cc673dc40c57b6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_lost_151.json"
-hash = "b499b5c0a15b498c48989d15dd16decd37c4829662a9b3bb7c347361e452d10d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_dry_thermal_146.json"
-hash = "8b34fd951142cc4fb28bb3f97f7475d042886704d34163426ca1c120f1cd4725"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_dripstone_165.json"
-hash = "747774be98605217f3629a4b16a31738365f9789525e0117fb54364beca3934c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_glowshroom_159.json"
-hash = "8d80f8d423cfe8b54f99e9d6f7721e06ece5c78b6714103b77225aa807ab7a84"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_glowshroom_161.json"
-hash = "027f4ca8e6ca7f21638a20d8c02e2c4e8b755fc2cd17106e4c004d484df892ca"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_glowshroom_164.json"
-hash = "d02c4c7b7b719ba042382f61873d32899a054edc94a8fa3eb185dc506ab460c8"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_granite_155.json"
-hash = "55e41fa985b45882fa02990fbb5dad6fc3e7c9671bef789e3ed687e31f2bcfba"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_granite_158.json"
-hash = "88b455fab853acdaef036a217663ccf6fbf4d2398629bced64594174d00f30dd"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_granite_160.json"
-hash = "af84ce4fb953cea916fc67f4e06c28cd40076c4ea823bf4ef375b825c0c05166"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_granite_162.json"
-hash = "1d5cf6b7f5251ca8e776adbe6f93440ac86ac4e9b123d39185a7a343b25c0eb9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_jungle_156.json"
-hash = "44a206b2826b11508faf5c22a227a406299c2149dd065c3f45181046c92c6a1e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_jungle_163.json"
-hash = "f8d98c6e13b76edb8fb40f23cce5a0749a88a1508693e23f2d616cda47251b1a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_lush_166.json"
-hash = "3d6915d68cf9b2ba4d51c665bc8fbf0e56134c9cdb29783a35fc619177beb010"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_pinksalt_154.json"
-hash = "b5395cd082c3709e6ad478fe1e7d2a4db4216cb1d4ea16195345363097feaab1"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_hot_wet_thermal_157.json"
-hash = "d9b3b4ca6183ae959af072e3a1a78eed1481be513f4801d5ab8e4a408b37e046"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_andesite_130.json"
-hash = "d88a9a7397c3d551627bb06021859868e30c3b48e062f052e32722af43700ebd"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_crystal_128.json"
-hash = "109d50c9e57765f4c6e3a9d43b98a31eebd737039778a95c129cebabafe8d7f8"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_dripstone_132.json"
-hash = "2e15d67d4baee75e0326e1831c2bb788a89503b17439db1ff0d147192c66c559"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_fungal_126.json"
-hash = "547148cde550284f5b3dfc82d3e2771819d2fba9662af54add7ed228a9f16c47"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_fungal_129.json"
-hash = "1c684316d4291e98ea78912449ffcfa1e7229e0a73c07ca20cdcc0270b130184"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_infested_125.json"
-hash = "749cfce59a95ef0f4584f723f2586a4a1eff5c741f63198d0c044f82044b8264"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_lichen_123.json"
-hash = "8196a263c6aa47ce1edb90fab40c4cd86600ba4015f8555aefa6d1c2c5093bad"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_lichen_124.json"
-hash = "31a045c6dd13c116d08a3c405bffa15ecc07f2e83ba75c28b76632a098e8b750"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_lichen_127.json"
-hash = "76460aa5d3d2e7683b47bf5bafc0c6ed73e0d7df73652d5e19665a1ae7684477"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_lichen_131.json"
-hash = "bbeed4b475432c869843a52349b0403fb320a780b7e08ae1ab66c7dca94986ce"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_lichen_133.json"
-hash = "8530579dd1d015e48a5f7b45c526e60e4c5b3396dbabba0a56c9fae3baf2c9d9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_dry_thermal_122.json"
-hash = "232930c7fe4bb278e23cd31008de5f2fc617368af44fd0fb8d95ca1d0c238b6e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_andesite_142.json"
-hash = "199c51d22ef9635fe178dea933dd6244cb3b81af7d7d03d4b528a92c0b7976ab"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_diorite_140.json"
-hash = "c812628b597476dc222459bf83e7123894c6cd6aed20cb126ef1540fe966d6ae"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_dripstone_144.json"
-hash = "ad33b29c2dfd8dbe36adcdfb94ae7a0ec85ab9b2380b851f4facb1bfea8d3ada"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_glowshroom_138.json"
-hash = "706701d9d86abd7e1910247edd66859eb08279e3369bbfd84a8b157d159e3817"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_glowshroom_141.json"
-hash = "3cc47f7ec7cb401de2e70a90cb25177a222a80ae9849346ae9482f34b3aac839"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_lush_135.json"
-hash = "23efc2cded9d8172ce6e035426a7f623eda4a0b64cd1a1fd94a08000dc1c9f6e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_lush_136.json"
-hash = "e40ade508e823d5dedd72772c1b4f43c447450f0e55aeaa43210365a1e02cae9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_lush_139.json"
-hash = "365862d4f175e81cb27f4eae2beda5ddf4131b1e21bb12ecd6e98c7ce6a20e04"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_lush_143.json"
-hash = "eacd53a600de632c7e0835711991023a739a7ada9ab9f6f2d32083ace856b1e0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_lush_145.json"
-hash = "bcb38d5d08cb091d4a5509726c224fa8f5ec7ad469f9339c55c8b732aaca8d1f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_pinksalt_134.json"
-hash = "fcaf41238156d353a0e433f57f8b32c6955aeabb6dddb898189ae2425fa95fa6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/biome_injector/stone_mild_wet_thermal_137.json"
-hash = "2da514621c7d1a8f53097aab64cc9de0868968dffc1683b55f7d0b86031dcbae"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/darkerdepths_surface.json"
-hash = "083b5485c47d7c89477c98de74e21d001ccee359fab1e64bbe03b0139b09a3f4"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/deep_caves.json"
-hash = "402ebec907653c40b37cd3a5a83c3fc6dfc53e9dde31c84c13c09021bfe026bd"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/deep_ocean_variation.json"
-hash = "d78007b7b623106336aeee898851c3cba860990427ef9221d08a22e872f3b0a6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/deepslate_shift.json"
-hash = "1f8039ad68c14f631002298f21a6981a0520c746af49a2538e3481718d06921a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/layered_biome_depth.json"
-hash = "ffbe3bd2d24db6834f95103ea8cb9993ec35dbf3df0573459b7abbaa89c53d85"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/mountain_shape.json"
-hash = "1e560a8ad77b7e23b25351993bc5cd74fb3d199cde48c9fc76f74aae0a5cfb24"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/mountain_vertical_scale.json"
-hash = "fba2981b46e776c11cb521c787f8cde5e63309869c1224378d6ec2bd4f8217de"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/ocean_trenches.json"
-hash = "1e9473a602c6ca25c8a2689dd8aa01ef67a76307fdd6b3b086080992898c46e9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/lithostitched/worldgen_modifier/open_sea_basins.json"
-hash = "ba6dc8603f22556d32f9242d81cffa4d0313206e645a47614b57a9fc4aa59abc"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/neoforge/biome_modifier/deep_layer_ores.json"
-hash = "bb429352f967552e06bf5ba5b7635e8e5c1fe6550364198d4af2da0f94c049b9"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/neoforge/biome_modifier/deep_layer_silver_caverns_and_chasms.json"
-hash = "c603abf4a46b49619df922f8a9f2985a910baa696cba47c18c48c4269d531551"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/neoforge/biome_modifier/deep_layer_silver_galosphere.json"
-hash = "b538d1bff7bd4a646935a2bfcb569cb0d8256c1affef37edc5acf38474a82f56"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/cave_biome/selector_a.json"
-hash = "4e96aef51f711e71f1e1a8e62cbcb8b927d980b7c13496cc3745ecb302378d4a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/cave_biome/selector_b.json"
-hash = "f18dcad46e491a93b2527179889f65dc9a2bc05fa16b8d0755d2fe45dd18b163"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/caves/chasms.json"
-hash = "81761ca6f11af685d32cf03613c9fb9461e29e76ec8ad652007ce049ec41ff33"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/caves/depth_curve.json"
-hash = "57632de17955914a42e11676dadaeed7da3ca2adf98b868a8013280a96a14598"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/caves/depth_factor.json"
-hash = "00b5402b9f56f78da7d2e31c835472d1682c1cf4af37eefa61ad558bfa482aa0"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/caves/openness_bias.json"
-hash = "4560d3398f3ab1937d21b0d39fd590cd80b453273976a4691ed3edf25a7d216a"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/caves/surface_guard.json"
-hash = "1690d08bcff1840fe3bc273e6a963a6c4562d59a9fcc83ee17c186fca447f009"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/caves/vertical_caverns.json"
-hash = "803db7dd0fa5c464957db5333e64df4b35bbd777b7e68c6ff91f4a5ed81338f1"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/layered_depth.json"
-hash = "5a12f4ac4106f4c263ac38f52f2efe04721a13e869db6541ee8b29bd562598f4"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/deep_ocean_variation.json"
-hash = "7d087609efcd49b4081676841d0441a8dbe88ae703b80395c686e56d4ee48df7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/elevation_boost.json"
-hash = "5163e6b72c4e8d187e9520832650026253f1eca89a18b53b34fd37a38e1a2a69"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/giant_regions.json"
-hash = "829c3cd56d49016314f30836af0d829e0aef8e3c22b173c7326678ceb7f5f27c"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/mountain_mask.json"
-hash = "40223e1e46bae0b1b3570901799c4524a290d8e66f07287afca3155e0e6151d2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/open_sea_basins.json"
-hash = "b1977d6dd8d08d2ca559f04ac922df77683a2c16ef0716bf0888065dcdfb212d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/plateau_amount.json"
-hash = "13551a9d8d8f93c82ec80d4bcfb58cd2dc22be8f79f09b4c2559e3c526fcff79"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/plateau_roughness.json"
-hash = "995e73afd24398840adf29a50713a8cb9ce8a4f01dd7b31f2a01150d7f5a6bba"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/ridge_relief.json"
-hash = "0ecef026ef18214cd644efbb52ef20e059000d1fc0ae979d1019ccb650c34019"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/trench_open_ocean_gate.json"
-hash = "737fbb952ce59d54601c49a2f85686e08ac28fe3d200ee54ee4515361766442f"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/trench_profile.json"
-hash = "f31ca7e8020133333e484513b5afbb0916992908442cd5e70677eee99bb2a52e"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/trench_rarity.json"
-hash = "f1127af0d9501a3e69f47c11bef66880d376b4f697602d2035a932e6278d28cf"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/density_function/tuning/vertical_scale.json"
-hash = "d7fc9f9956655b7c24fbab1ee7122cfa231805919895d66089b4e008289c6166"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/cave_biome/sel_a8.json"
-hash = "d4cae95425cdf99e8558226ee9f23d7e25e4cfec8f17b0ba88ace3f4e2a8088d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/cave_biome/sel_b8.json"
-hash = "d4cae95425cdf99e8558226ee9f23d7e25e4cfec8f17b0ba88ace3f4e2a8088d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/caves/chasm.json"
-hash = "2d6ea50d7ae7cb1cb639e63bf540d86236a3b82cbe6c98eb12a9b8137bf3e8bd"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/caves/chasm_region.json"
-hash = "e6e57f0c79c60e7994bcbcd93bfde83a7630d79950dffdf9056edc4f78a3ae38"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/caves/vertical_caverns.json"
-hash = "b4d4274e40d7b90605ea680fe6e07412f6c528ad04472f55ce8a068c844181ac"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/deep_ocean_variation.json"
-hash = "1acdceb29432e3b46a2bef17f70945766ebef6cc48546391b462b820d996b770"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/giant_mountains.json"
-hash = "1cc64b833ac87cf5b730b848b7871e1d0d0c628e7a6e8cc1cc548f6a626fb02b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/sea_regions.json"
-hash = "1c4867e2c23858a1e7395bf45f2bb1593fb3a4a43777b70d8d2e33666cc197a2"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/trench_line.json"
-hash = "cc9ec5cfb04de59616e069da73e3b5dd20bcb8f4a55771baca9dd7da67ebc0f8"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/noise/trench_region.json"
-hash = "dfe6f1af2c249509bec9e19a5a091fcd62f41e1440052558deefdcc4601434cd"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/placed_feature/deep/diamond.json"
-hash = "bd88c5930b312e64b937065dc88d6656066834d866b8e3d4972e00a1528b7714"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/placed_feature/deep/gold.json"
-hash = "edb04f53f28ee1fcfe94e76d9e7bfae7ae5166a12880dfa62f31e3ec4b2184b6"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/placed_feature/deep/silver_caverns_and_chasms.json"
-hash = "2cabbaca3155febd8d0999cf4d0890a89d7ab8908ac22f1240d5d32a9fc28d7d"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/aero/worldgen/placed_feature/deep/silver_galosphere.json"
-hash = "b839d3895ba98f4ed3f8a8cfd36d6a3f8b985977dfcb077a72a049184682b4d5"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/betteroceanmonuments/worldgen/structure/ocean_monument.json"
-hash = "d1b60173623b91b1c7600e9623c3b2bf84f2693324babf09c29ac63b79266aae"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/darkerdepths/worldgen/structure/catacombs.json"
-hash = "cf6132b61d175399f39f5065c709c3c04c7cbd40b8e6d22b14021283467b930b"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/galosphere/worldgen/structure/pink_salt_shrine.json"
-hash = "0bd9300abb82b0cf377aec924c56182a4ef91ab31dc2e0fb86d894e7467a78c7"
-
-[[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/quark/tags/worldgen/biome/has_fallen_acacia.json"
+file = "config/paxi/datapacks/kebak_shared/data/quark/tags/worldgen/biome/has_fallen_acacia.json"
 hash = "dd576d5370f8ff2f3ec3f45ec1d671a885f9bd4c0e0dc9a9c1b39b9c47576793"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/quark/tags/worldgen/biome/has_fallen_birch.json"
+file = "config/paxi/datapacks/kebak_shared/data/quark/tags/worldgen/biome/has_fallen_birch.json"
 hash = "48890f06f0c6b41523bd434ffb3fcdbc6e6d20a3fabf96cb6b869a3d3c1b580f"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/quark/tags/worldgen/biome/has_fallen_cherry.json"
+file = "config/paxi/datapacks/kebak_shared/data/quark/tags/worldgen/biome/has_fallen_cherry.json"
 hash = "d71cdfd9e66553e907ea36c58451732c38410ec9c3c97b441efde8443c47afcd"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/quark/tags/worldgen/biome/has_fallen_jungle.json"
+file = "config/paxi/datapacks/kebak_shared/data/quark/tags/worldgen/biome/has_fallen_jungle.json"
 hash = "25e8e8f798ca6b8db9bdc28e4084aba7a77e3698632a50bacc6fdd6747273b79"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/quark/tags/worldgen/biome/has_fallen_oak.json"
+file = "config/paxi/datapacks/kebak_shared/data/quark/tags/worldgen/biome/has_fallen_oak.json"
 hash = "81712a4fa040325b22c5ead28f1271d1b39b2763d09e65c24b7005842f3b46f8"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/quark/tags/worldgen/biome/has_fallen_spruce.json"
+file = "config/paxi/datapacks/kebak_shared/data/quark/tags/worldgen/biome/has_fallen_spruce.json"
 hash = "583cf7e0f16eef3c5dd073c3d3bf919e2d47d541a392be39b6eac4598e9ad379"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/data/quark/tags/worldgen/biome/has_lower_fallen_tree_density.json"
+file = "config/paxi/datapacks/kebak_shared/data/quark/tags/worldgen/biome/has_lower_fallen_tree_density.json"
 hash = "aa1dfbb3e5289266a8c28fa764492090191a7297b0322c752259a4135cd26c63"
 
 [[files]]
-file = "config/paxi/datapacks/aero_worldgen/pack.mcmeta"
-hash = "cfddfd70b2c505b0004544be3a7be07a72e91d48cd28008acbbf3c92714d7119"
+file = "config/paxi/datapacks/kebak_shared/pack.mcmeta"
+hash = "caa4f9e797df7b4e459ab91146dedc3c6769408a20ac6f6c155d830c673e23aa"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/alexsdelight_acacia_blossom_soup.json"
+hash = "42689292bbe3f1d3179c41e8c317a9cafbe0c3dee89ed8d3a76ba96fd6b05199"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/alexsdelight_kangaroo_stew.json"
+hash = "9a8d391c0a5f37d54320ac7e2aff64ad7651bc9ce964c7fbd68490b045ba5c62"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/alexsmobs_mosquito_repellent_stew.json"
+hash = "634a8bf35aebb80bd8a3f79fb5f9d4a0fcda58b29be391093abd1f36e58a9744"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/expandeddelight_asparagus_soup.json"
+hash = "4c7c6cbd988891da15bfd68641d980423628634acc4b80a27a6c5aa4bda8d05f"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/expandeddelight_asparagus_soup_creamy.json"
+hash = "897cb9fdddc700fa9ac019ab162b22fa56bf26483cbad0ccaf54b9dcf3565b38"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/farmersdelight_bone_broth.json"
+hash = "b444c3bfc857a27cbf322e279ee043ef16968a38158ab2c1f774ea244b862c3c"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/farmersdelight_noodle_soup.json"
+hash = "98e3f730ba4beca36b78ffc5f120579aeefb7b05875d2b0f5734d4f40295fe15"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/mynethersdelight_rock_soup.json"
+hash = "1b30dc8406c06bdded19f4f066368bdecc8cfbac3afafe64cf8b10145476a2dc"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/mynethersdelight_spicy_hoglin_stew.json"
+hash = "bca39713e564cb3fc507e206a5eea2ea5961862600844f0655ea91a4fb7e5f0b"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/mynethersdelight_spicy_noodle_soup.json"
+hash = "c22b6a1ac9ebfe9cd58a2e456237eb3362ef58ceab1f8049f22378cf2454037d"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/mynethersdelight_strider_stew.json"
+hash = "2a8e3438d357b80b5877fdbc7053fc356a3e58c500560e508c6f76daceb77c74"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/data/kebak/moonlight/soft_fluid/oceansdelight_bowl_of_guardian_soup.json"
+hash = "ba6bc939721599727e61bf0360b00cb807024f7bb2dbccf171ed3026e96ea3ff"
+
+[[files]]
+file = "config/paxi/datapacks/kebak_supplementaries_soups/pack.mcmeta"
+hash = "c57519eb2e5c65e08a6754a8d3659d9035f5f66058e8e19e75fef4f8765b7fd7"
+
+[[files]]
+file = "config/paxi/datapacks/nether_air_pressure_fix.zip"
+hash = "03ac984af6a65329a42c985348c48b7ce2473221fc1e5d70b2adbda593fb5e6e"
 
 [[files]]
 file = "config/paxi/resourcepack_load_order.json"
@@ -3469,14 +2129,6 @@ file = "config/ponder-client.toml"
 hash = "57fe579bf4cdbcab6c6702dc0dad2727b899f07f28fea686bca1e4b25b20bbfb"
 
 [[files]]
-file = "config/punchy/punchy_config.json"
-hash = "8b725507ccd0b2bf944b6dd3453796c409540e528a6c53d71e69b263bfb8a31d"
-
-[[files]]
-file = "config/punchy/triggerable-keybindings.json"
-hash = "9148991f4ec6e759cf2b45ea60f02650959b8a3f6ed5b16522ed5ed63cfcf3ea"
-
-[[files]]
 file = "config/punchy_moves/camera.json"
 hash = "1004d403e93008ba7b7019de3bb8c7cd79a59c6e8cbd1f3535572573cfece00c"
 
@@ -3487,6 +2139,10 @@ hash = "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f"
 [[files]]
 file = "config/quark-common.toml"
 hash = "581e4e71f3c55d9cc8becd413aa49d8cbefd2ca92aa4e346a33ef758d56eaed9"
+
+[[files]]
+file = "config/quark_ponders-client.toml"
+hash = "90c38e8b55a4bc6c711801d87f08912193349a9fc7118ecb049d3b89d563e143"
 
 [[files]]
 file = "config/quickskin-client.json"
@@ -3593,6 +2249,10 @@ hash = "2da17c793de396c579400d9a33e2d20980205741b41a86a15c1ad236a6af7c8d"
 [[files]]
 file = "config/sablejade-client.toml"
 hash = "0f067984036cb0006cc207e601436a28c29e5b55b19d3456ad70c881b5ce5c40"
+
+[[files]]
+file = "config/selling_bin-client.toml"
+hash = "cde57c7ac89e06d369a4aff23938e96e1f05f3a6eecdcf41230d0f5932b4ba9e"
 
 [[files]]
 file = "config/serilum/collective.json"
@@ -3771,12 +2431,24 @@ file = "config/spatial-gui/profiles.json5"
 hash = "23e60cc0209ffbc92aca7187a95864bb9027a389e3d2896c2c12a330469c20b5"
 
 [[files]]
+file = "config/starcatcher-client.toml"
+hash = "6f24eb8ffe6e786c1d2c24b43a8ec14ec7eafcddd4840c194210c797dbcc576a"
+
+[[files]]
 file = "config/stickywheels-common.toml"
 hash = "babdb5083193dc3a611bed58ea011db3e8ce10282477bd7f78241452da7eece6"
 
 [[files]]
 file = "config/stoneworks-common.toml"
 hash = "97377a93335391062c33a5bf2a5ff29ff0f7e789c32d507e4383d154aac17347"
+
+[[files]]
+file = "config/stonezone-common.toml"
+hash = "7030c4327882a865fff6f2cd56e7f85dfd06046ead5a29fed91d6b00b8d02710"
+
+[[files]]
+file = "config/stonezone-hazardous.toml"
+hash = "33e6f6d260fb3d33ff3c5f5a757a24ab0f484adbb56f96267cbcf2d48dd05466"
 
 [[files]]
 file = "config/streamsreflowing-client.properties"
@@ -3872,7 +2544,7 @@ hash = "5a9058652bc0b88b8810e0b94eba0e1a90cbff2472845c53a7e67442682a1579"
 
 [[files]]
 file = "config/structureessentials.json"
-hash = "47336a3829a19eff93c6a4200bbd0b551444acb62880f506c78c76926d00a8bc"
+hash = "0e280c762629195ae55807f24eb6c9654f8cf760ee7bf4f266fde2a606c2f275"
 
 [[files]]
 file = "config/structurify.json"
@@ -3880,7 +2552,7 @@ hash = "08206138751adcc41f8d72bf7a5969a48af6be26c123bf3322971fb5329cd4f3"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "4c647252230d4f6ff49ede85d3933d57aac6a1f876b98528abfb1d9ad0c95d74"
+hash = "b0a5aa108a747b0408cb8b806b89f99a1b345289a57452d26f83204aeef33afd"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -3908,7 +2580,7 @@ hash = "d1e2dd38fe71e2e621048cacba3462b620c956aaca7feaa123850763661b36a9"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "7b1a1d762cd6818f85b6232cdcdc9ea062090b966afe7c90fda91a27f853ed4e"
+hash = "51797ced37ab51f56d7fedebae9c960e9bd7ed1af0722dbc98fe5effcc48a962"
 
 [[files]]
 file = "config/terrablender.toml"
@@ -3935,6 +2607,10 @@ file = "config/tfmgtweaks-common.toml"
 hash = "81176749b097095405cd2a412065b0dbb49404d80022a0e6fa4042922d4dd26b"
 
 [[files]]
+file = "config/tinymultiblocklib-client.toml"
+hash = "0f0ad3976752093131f25193c3b3a2e52dad95a5fa443f71d4da3f4080a29196"
+
+[[files]]
 file = "config/toastcontrol-client.toml"
 hash = "85505fdddef41eb860a7382c8f4e7d7a89463ac71563246bc8d1605011d1d912"
 
@@ -3947,12 +2623,12 @@ file = "config/toms_storage-server.toml"
 hash = "651be2527df4e2cfb49c9a93789b7aa2730e146745808bc1931b37db15a6d22f"
 
 [[files]]
-file = "config/towed-server.toml"
-hash = "cae8004c5a9c3f76e53db29dca6c65a5865d75bf5cd1349486c9a5f6b484ffbe"
+file = "config/torchmaster.toml"
+hash = "1001478e2b5a5424b7e8ca66564bbf80ea209184f0ba474d6e9f2a926afd1474"
 
 [[files]]
-file = "config/tracks-server.toml"
-hash = "a4b4a544636702ca6914a9d6b9123c0b8e0d5b851e7299f2cbc08df2cc0fe63e"
+file = "config/towed-server.toml"
+hash = "cae8004c5a9c3f76e53db29dca6c65a5865d75bf5cd1349486c9a5f6b484ffbe"
 
 [[files]]
 file = "config/trade_cycling-client.toml"
@@ -4019,7 +2695,7 @@ hash = "afbd7dfd3f85c39e22f4ce6b25bba78be376bb997ee80b05fecef1386837b7d5"
 
 [[files]]
 file = "config/walk_control_addation-common.toml"
-hash = "755bbbe8cb7b2fb25e088f4f5d22d884dc4faa0ff09021db8fbc4b56cbf7e192"
+hash = "4305bf3fb1a5b3d044f85ca4e1ae4a030974cf34bbf74177db755ae20b95003a"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -4141,12 +2817,28 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/kebak/recipe/filters/hide_tag_tab.json"
+hash = "38d4503029c62bed7c238de20255fd57192ef828f0721bc328547b9d61672bdc"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/edition.png"
+hash = "4b6ff4b6802f1debf438c9ddac28251a6a449bbe0ea309bfdb39cbe894e53825"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png"
+hash = "f0898d74f25084da8e6805d4a411b086afd384222d304c36b9cebf415dbb3a00"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
+hash = "f0898d74f25084da8e6805d4a411b086afd384222d304c36b9cebf415dbb3a00"
 
 [[files]]
 file = "kubejs/client_scripts/aero_glaiden_audio.js"
@@ -4167,6 +2859,10 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "7fae64916c0c4509b48d0d6c709dbee2d6c3ae7726cbd2d1f34303654f4dcb20"
+
+[[files]]
+file = "kubejs/server_scripts/kebak_tag_fixes.js"
+hash = "15e3ed327087321345eeea68f85ada7e67afa6bd7be821f2a27be0be242f0b7e"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -4242,7 +2938,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "f07d8242b916990eb13228792d6aa7c2559b9661c754eb2a518a79864ccac503"
+hash = "c2fb51dbf87b9d684fb3ce3a09bb15d210f8d65bd113e9de0e4d72ac36bf8a11"
 metafile = true
 
 [[files]]
@@ -4261,21 +2957,6 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
-file = "mods/aquaculture-2-lava-fishing-addon.pw.toml"
-hash = "ce8c26bc5c68f5922c636e310029c6ccbdc02ce84e7cef571d55b6956c0f2bde"
-metafile = true
-
-[[files]]
-file = "mods/aquaculture-delight.pw.toml"
-hash = "aa3a2b60567657cf093c5ec9d384df99c8ba94f7907305c18d8f50c784957a90"
-metafile = true
-
-[[files]]
-file = "mods/aquaculture.pw.toml"
-hash = "6796a0cc60150693f70ffb1e27ea5e33115b369872c39dad6178cd3a79f99b29"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
@@ -4287,7 +2968,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "fc8954e0d3fa66b917d2c84ee04d07b073a9eb6f719d09e1ff85527c1d61a10e"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
@@ -4332,12 +3013,7 @@ metafile = true
 
 [[files]]
 file = "mods/bits-n-tracks-ce.pw.toml"
-hash = "7e0d875058e27536ffb0928f4c6b93fc569febf5f270290b625bc8cb64d95bfb"
-metafile = true
-
-[[files]]
-file = "mods/bl4cks-sit.pw.toml"
-hash = "2cfa9768cc635d7ec8cbc0172e62db5ad0fc79117b927344d7f2484b78ebd7b7"
+hash = "708b2f3c63849e62050b8d5eb3d26a1ece40cf67adcac9323facc5761c75a44f"
 metafile = true
 
 [[files]]
@@ -4347,7 +3023,7 @@ metafile = true
 
 [[files]]
 file = "mods/blueprint.pw.toml"
-hash = "932b1f0df544525e277b4f75fc47dc9c01d0481d773f026082f1cae5c4afdb69"
+hash = "62b4cae19a9ee5904d6ef541485d8e5eaa0b94f53c266d082566ae0fad2d1526"
 metafile = true
 
 [[files]]
@@ -4362,7 +3038,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-neoforge.pw.toml"
-hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
+hash = "3c7de73ca8cb2e2eddda71d98cc07d29af70d5f8832fb572e2c1b8d2a4ebc720"
 metafile = true
 
 [[files]]
@@ -4371,8 +3047,23 @@ hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
 metafile = true
 
 [[files]]
+file = "mods/carryon-aeronautics-compat.pw.toml"
+hash = "5dd4552f1e29c6db54ea43a7c56e298de7f8e467bd5a61a211f9c3362b5528b2"
+metafile = true
+
+[[files]]
 file = "mods/caverns-and-chasms.pw.toml"
 hash = "574149e660cbe7f90bcde3838770bc076cfb17858583996f35cef180bc6d07e4"
+metafile = true
+
+[[files]]
+file = "mods/caverns-chasms-ingot-compat.pw.toml"
+hash = "bfe1a7399a3b5b32ebcb37d31c03678a6a6c3eaba3896d09b54d3bba296a6246"
+metafile = true
+
+[[files]]
+file = "mods/cgs.pw.toml"
+hash = "dae8f38fa94bb1ce2108bf60fcce95eed3b5e9a3deb6759093a217e9b192f5ac"
 metafile = true
 
 [[files]]
@@ -4421,11 +3112,6 @@ hash = "888fbb5416e82039b1911882ae35257c038d77aef7af38138c17eeb3062d77a4"
 metafile = true
 
 [[files]]
-file = "mods/cocktails-delight.pw.toml"
-hash = "f40af75b2609a7f855997394f65f2b8d05c1e4dd253924c24fbbcf61ed2fd184"
-metafile = true
-
-[[files]]
 file = "mods/collective.pw.toml"
 hash = "3e331904b85935623be0af57b1bd308778a6568e7a0556ef6f8c644b4380d864"
 metafile = true
@@ -4437,12 +3123,17 @@ metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "c7f9286eabbfd298a73a92dc91031a27a8551a7cda8656f2173a4ba8cc0ac1a2"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
 file = "mods/comforts.pw.toml"
 hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
+metafile = true
+
+[[files]]
+file = "mods/common-network.pw.toml"
+hash = "cd8078f4d044e9fb548c2b792f2f1f1c04e1b80e1479446f67de3e8687dfbf67"
 metafile = true
 
 [[files]]
@@ -4452,12 +3143,12 @@ metafile = true
 
 [[files]]
 file = "mods/contraption-lights.pw.toml"
-hash = "43776164891cfe7206bbb2a2d67afd80c22127b649c05e9642a4ad56a097b8fc"
+hash = "04721fe7db5c7e1586325cc56cec9c25b5d713ce7062a74f95e2df0b0c88001e"
 metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
 
 [[files]]
@@ -4492,7 +3183,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-addictives.pw.toml"
-hash = "8ffa6bfe7e535e25ba86de949c10635525a7490bcb4b8f7ea9b2fdc55e542e96"
+hash = "1dc2b459d7c7842036cc78b8897e6430a7f6444a847e0de7a2cf02ce893522c6"
+metafile = true
+
+[[files]]
+file = "mods/create-additions-sable-compat.pw.toml"
+hash = "db7aed530208f0aedf516a6b616b9034941059354e93f75e5e8e1d57381f3312"
 metafile = true
 
 [[files]]
@@ -4527,7 +3223,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "3a2390ed14dae4a665beb530fb4296496ddb6c1aac090dc573974977af940ada"
+hash = "6250537704964c607af12706fb213affe686ac39f0316b880fb47f90aa20efba"
 metafile = true
 
 [[files]]
@@ -4558,6 +3254,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics-transmission-linkage.pw.toml"
 hash = "0444cab2b465f9a1ed5fff83edfe5453efe75a0b1257492e10302465897b3a93"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-x-curios-api-compat.pw.toml"
+hash = "f96d84b794bc05ebfe1fb90b9b0d30c45b482a3545b722c96772ff2c8b9bf69c"
 metafile = true
 
 [[files]]
@@ -4606,18 +3307,13 @@ hash = "4ba7412f83bdf0a653842139cc8f8a6634c78a71999f98eb600f1a3fa6ffe21e"
 metafile = true
 
 [[files]]
-file = "mods/create-camber.pw.toml"
-hash = "148f3e43c3fff092fd2732b99d912a605a63d4b7d9441a7f15786abf094bc7f5"
+file = "mods/create-central-kitchen.pw.toml"
+hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
 file = "mods/create-coasters-simulated.pw.toml"
 hash = "d5ec31a858ce86144784a0b35bd6ce390a5066aa8c3dfae986602620df5afbb4"
-metafile = true
-
-[[files]]
-file = "mods/create-cobblestone.pw.toml"
-hash = "265c47a67d9e22610bcad5418fcdf0d08fc0f051822d8a744947c97fe451ea53"
 metafile = true
 
 [[files]]
@@ -4627,12 +3323,27 @@ metafile = true
 
 [[files]]
 file = "mods/create-connected.pw.toml"
-hash = "6ac362d60bc8b13e03a5b6b9cdf9c7676f65d3e89e87c66f18514e7ee164cdb0"
+hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
+metafile = true
+
+[[files]]
+file = "mods/create-copycats-roller.pw.toml"
+hash = "5ee229429c21d5a10a74a25e294b3143a247cf2dc3719008841dd607bc7d082c"
+metafile = true
+
+[[files]]
+file = "mods/create-crafts-additions-and-aeronautics-compat.pw.toml"
+hash = "6d755d77df375d5893897d3b4a053bf919930bbdac32abc3e264b3df7634ea31"
 metafile = true
 
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
+metafile = true
+
+[[files]]
+file = "mods/create-deep-seas-lava-fix.pw.toml"
+hash = "cdee1d0e7cdd515fd5f9171ab4f553a127850d5a584685d125495712db0e94e9"
 metafile = true
 
 [[files]]
@@ -4666,6 +3377,11 @@ hash = "c308b557b01b6e6cc25ee8d6a1a7c78bca2b71be3ae645e40d10cf25259fabcd"
 metafile = true
 
 [[files]]
+file = "mods/create-emf-compat-skyhook.pw.toml"
+hash = "aef81ca45d9269f5ec626e5bb0789f87ecd40bb86fdbd22095563294b12e52f7"
+metafile = true
+
+[[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
 metafile = true
@@ -4673,6 +3389,11 @@ metafile = true
 [[files]]
 file = "mods/create-frogport-reworked.pw.toml"
 hash = "469da9fe2ba890f64b9e140c180958f8038ef2f170ac3c4ec883113c5167e642"
+metafile = true
+
+[[files]]
+file = "mods/create-integrated-farming.pw.toml"
+hash = "c9506b73dff84761324a0248757ebe255164a8c92f759360a4191e53e6228466"
 metafile = true
 
 [[files]]
@@ -4697,7 +3418,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-metalwork.pw.toml"
-hash = "b3e312f119e549ab05cc49a289c847741fa610c0c792291661452466f0408f72"
+hash = "cfe2409d2b28d1ecb76607878a2cdc0fe451e09e70e40fb7ae31c3fd897f2cb4"
 metafile = true
 
 [[files]]
@@ -4721,13 +3442,8 @@ hash = "06688ebcb4d11f3dd8e3805e5207ac6e0a78bbafa880fb0f1ab76f251cf8bbd5"
 metafile = true
 
 [[files]]
-file = "mods/create-pillager-arise.pw.toml"
-hash = "39636876dcdbd0115b27812ed33ad271bd26ce33dc93429d5cf26eab4cf82c06"
-metafile = true
-
-[[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "f82cdd570cb4f6bd9b87a6a30c5e5ecc23125dfcecc715d4950a17301de8c58a"
+hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
@@ -4756,18 +3472,18 @@ hash = "2d2083fc8d2149da8c43947c9577f69dcd0d05abbddf7347e33e7bca3ca94e64"
 metafile = true
 
 [[files]]
+file = "mods/create-simulated-additions.pw.toml"
+hash = "269fd9857766e196a16c976e9c0b37210d4508573263a8302c4f1b058bccecd3"
+metafile = true
+
+[[files]]
 file = "mods/create-sky-village.pw.toml"
 hash = "52c16e839d26fb14ae1ceff26d16fd49f42db7658296b43c1161402e545f9cb8"
 metafile = true
 
 [[files]]
 file = "mods/create-sound-of-steam.pw.toml"
-hash = "9b5fe0ca38315fe878004e1f14818c2b26a1233b03a067b292efd02a007e94ae"
-metafile = true
-
-[[files]]
-file = "mods/create-steam-n-rails-1.21.1.pw.toml"
-hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
+hash = "fec73520a52be1f88a6665d04a37295b28fc62f6b1477b479bf9fe3bb942c4db"
 metafile = true
 
 [[files]]
@@ -4791,11 +3507,6 @@ hash = "a58224d5b25135e2add5a4e13fa55c9700e358037bb2abb26a3856f7db5d5fef"
 metafile = true
 
 [[files]]
-file = "mods/create-tracks-plus.pw.toml"
-hash = "b5d7bf5c707e49e0ad5f266fc440ad6bdfeb86c2774e9b3574ea17c35d33082d"
-metafile = true
-
-[[files]]
 file = "mods/create-train-parts.pw.toml"
 hash = "2df0e06c7f4e5d93e05935ad83394b4b3cea031931ea37246c6486a29c3e5f2e"
 metafile = true
@@ -4816,6 +3527,11 @@ hash = "960645d7f385081b108208e58bbbdfc6b93288b7bd7da90e6f229a57b237234a"
 metafile = true
 
 [[files]]
+file = "mods/create-xaeros-map.pw.toml"
+hash = "34fc08837336e7f5b3e97b43fc0f8df9dfe4456f764bcae2c9736413d2454205"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
@@ -4831,18 +3547,28 @@ hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
+file = "mods/createaddoncompatibility.pw.toml"
+hash = "046a80051e21c0bab042ad1b7e27d42a7456fd36cfabf0454e9110ec345078fd"
+metafile = true
+
+[[files]]
 file = "mods/createbetterfps.pw.toml"
 hash = "b6a535a801939a78f255203f7b28319773becca20cc88348f8764f4078816300"
 metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "16d93c68a816d518f37de50ead67d7b9731b0ec8d4f83e4b26dc56f0af97f3b4"
+hash = "1eb81b032d31a3e8985cff247e8318dce7993883c32f6f2a37fe0011e16f4105"
 metafile = true
 
 [[files]]
 file = "mods/creeper-overhaul.pw.toml"
 hash = "cd4c4ec6ef26d2b61e0cb0bdd398e8d528b88ebf739fc0898bc8cb2f7a88debb"
+metafile = true
+
+[[files]]
+file = "mods/critters-and-companions.pw.toml"
+hash = "b065a8cb99a887abb2c434b84e3fa84f1e62cf500b1b9f50c86a4b48e4bdcc4f"
 metafile = true
 
 [[files]]
@@ -4876,13 +3602,23 @@ hash = "4c16ee75d3b04443e96d854eec79344293963e9f4beaaf8e7215023e8ef53b88"
 metafile = true
 
 [[files]]
-file = "mods/cyberpunk2077-mod.pw.toml"
-hash = "46bef8822ae2ac0207382f14d02d3e797580e9dfd98cfb0b1cb77ed5bffacb2c"
+file = "mods/dap-ur-homies.pw.toml"
+hash = "aaaa6bf36b409e1f078cd94cd380b2d35f1a3b97efba7c7c712fcc39f969a247"
 metafile = true
 
 [[files]]
 file = "mods/darker-depths.pw.toml"
 hash = "cf0cffe3b3eebf0302b5671e3d620c24c5b2b73a33aa19efba3eab7da5783981"
+metafile = true
+
+[[files]]
+file = "mods/dashpanels-extra.pw.toml"
+hash = "e388d9832552911550c0f80dc0ee431faf6a2e68d4262359c2101c72e249f09d"
+metafile = true
+
+[[files]]
+file = "mods/dashpanels.pw.toml"
+hash = "ddf0cd016b63954828035c8d0d104e01a90ea8cec9e7d4c45cfbdf4fcc222b69"
 metafile = true
 
 [[files]]
@@ -4892,7 +3628,12 @@ metafile = true
 
 [[files]]
 file = "mods/deployer.pw.toml"
-hash = "0e4942ab12e496d3649dc35f1734c20c9fb46e235265f7076a2465eb1b139473"
+hash = "866ac076b69a26d77b0d245bc1f280eaf14d447f4af12c8dff4018b258b9046f"
+metafile = true
+
+[[files]]
+file = "mods/design-n-decor-wheel-compat.pw.toml"
+hash = "1aaf1fcf9665668c8ce00adc359384fc4d8c0a45be5fe95efc0a30d15a667497"
 metafile = true
 
 [[files]]
@@ -4912,7 +3653,7 @@ metafile = true
 
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"
-hash = "d89b50af502aab4416e07fa8f92433a18fac11285fe1c39ebccea610dbfdd1e7"
+hash = "5b0e9216eec9e85d82fdf796629c41f74596ddd6ab94bf0296c7a53a73d761da"
 metafile = true
 
 [[files]]
@@ -4928,11 +3669,6 @@ metafile = true
 [[files]]
 file = "mods/durability-tooltip.pw.toml"
 hash = "91044869b5c597936f6841e23975c4a5082a6f7f7faf0d151a5b1a491d4ffc5f"
-metafile = true
-
-[[files]]
-file = "mods/dynamic-village.pw.toml"
-hash = "2bcb5fbe083f3ace39698e890255eb0758116e395fb211d136c8a12369b529e0"
 metafile = true
 
 [[files]]
@@ -4956,8 +3692,38 @@ hash = "320e38a0bb24767b93473c7d6c969c8ed4e3bf014d7db36a74ad646504ed16ce"
 metafile = true
 
 [[files]]
+file = "mods/emf-compat-carry-on.pw.toml"
+hash = "6399da8b0afe5fcb43d68bc1fa6e73f7c0533a319c42eb0cc7d10ace46040725"
+metafile = true
+
+[[files]]
 file = "mods/emf-compat-core.pw.toml"
 hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-gliders.pw.toml"
+hash = "bb210e2aa811609462ac4e7c0a27323169dc4620442d174efef7615cab61d548"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-immersive-melodies.pw.toml"
+hash = "505834685c37f1c9e870ce4e1ab9a3f5a51d7e79421186dd965f15d154335580"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-quark.pw.toml"
+hash = "4dacfefded3da1ba34d73340a4ac4219e88624442bde6743aae0f3e5ed51724b"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-supplementaries.pw.toml"
+hash = "527ebe16d52b7628cb074b81be394d98c062b0081ff19ea59fa15cb1e0944118"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-take-a-seat.pw.toml"
+hash = "2d433eda2ca484cb7f86b3a34ea889bdfd2ef1ae09417974ecbb3e4c7cd1f41c"
 metafile = true
 
 [[files]]
@@ -4987,7 +3753,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "c875585a3269432ba23b379665cb287bd88517c7dbc1a22d0b5df9294f0a2ba4"
+hash = "adcd983ec0c4db18922364042bc96ba9db4d2b69abdf2f46b069be775a09ee22"
 metafile = true
 
 [[files]]
@@ -4997,7 +3763,12 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "ed1b9c3018ec4e6afbaafd1544138a4f11bc211683ecf9c5d28b42553f60e8c7"
+hash = "d4d15ce3e1672fcab304cf971524023e3c099f86d67073921adffb6e2ac0d5d0"
+metafile = true
+
+[[files]]
+file = "mods/every-compat.pw.toml"
+hash = "99857db04ebd4c6fedbff4dede7032163f15ecd355699b3a496018e87bb967c5"
 metafile = true
 
 [[files]]
@@ -5012,7 +3783,12 @@ metafile = true
 
 [[files]]
 file = "mods/extra-gauges.pw.toml"
-hash = "4c05f6744be64d47634fbd906b1502ec6ba7ce9becf473cc8db882922716b620"
+hash = "0a9dd2a94da8c6577d4317536217b1276137c596cc379c70110ff748068d0278"
+metafile = true
+
+[[files]]
+file = "mods/extradelight.pw.toml"
+hash = "9251d8670f978daa8599572970fdae6ba3eebbd9b1f16d7b2febb28867cb627a"
 metafile = true
 
 [[files]]
@@ -5027,7 +3803,7 @@ metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "e645b7354a3ceb1cb1e32bebc98374308efb5f700ab3f6438d055e875e23acc8"
+hash = "afd397f0434372e5c3d4d2567f37007d4e2d2b7bdbeda9fd6b563e37934a9f97"
 metafile = true
 
 [[files]]
@@ -5066,8 +3842,8 @@ hash = "184c6768f11e0c33c22c104397ad559c5b9337c709d1d05c8e9c93891dcddaee"
 metafile = true
 
 [[files]]
-file = "mods/fruits-delight.pw.toml"
-hash = "c293050bd81b54250029d6226b041dea3c218a19bde32e9b8b6bccd5b00b95d1"
+file = "mods/fwa.pw.toml"
+hash = "a58c6cd1997cead2d14a2f70a3d9d8ebee00cd48e1f346ad7bace84efda6e319"
 metafile = true
 
 [[files]]
@@ -5082,7 +3858,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "0a933e834f0f816c326d0abeafaf1aa60310e2a5bc89bc67826cd1ffffce19c9"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
@@ -5101,13 +3877,13 @@ hash = "ce0ebd1a9073aaf124dfb1fb976378ed5fb1ce9079d2230785c660b77c130675"
 metafile = true
 
 [[files]]
-file = "mods/handcrafted.pw.toml"
-hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
+file = "mods/gliders.pw.toml"
+hash = "d8f856eb2c5f3ca239896452c4bae65f17d3dd042b3fca15b6ba65fe47cfe555"
 metafile = true
 
 [[files]]
-file = "mods/held-item-tooltips.pw.toml"
-hash = "d01e1e18bc56a20fd1b37a5716e3fa9cf78704176389865dcbac7c13d3b34770"
+file = "mods/handcrafted.pw.toml"
+hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
 metafile = true
 
 [[files]]
@@ -5121,8 +3897,33 @@ hash = "a7e9187482cf225fbdb3769e860989040d41508106c4672c49439ed4f0d94af1"
 metafile = true
 
 [[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "d9dcb694d5b425170563796de784801f1614d6be410df4ca68f64c239024c496"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic-starcatcher-compatibility.pw.toml"
+hash = "3c8141574ce5e97b70e5fff365129062743a653275d46e9f694742ce46f23421"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic.pw.toml"
+hash = "faa2f12af4407fed7f995833ac3093447a3ae8c47e83499734f0b104fff1c169"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-delights.pw.toml"
+hash = "61c1fed5f3c3ee49c74560b0f3e0a177016a273648f32c1b20cd9db84caf33e3"
+metafile = true
+
+[[files]]
 file = "mods/hypertube.pw.toml"
 hash = "f99e6cbd5e3f1838515edb52d3bce03c015fcabf4e160328a046816bebadba8e"
+metafile = true
+
+[[files]]
+file = "mods/icys-better-horses.pw.toml"
+hash = "d3047b5517cbe741111e185d8f1a6f246abd7d01f5197bb82e5c8fe693af2e0b"
 metafile = true
 
 [[files]]
@@ -5137,12 +3938,12 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-melodies.pw.toml"
-hash = "33aed5552fee0c2926ff99dc0127eeeb4f7b5ac7314977c563b21f5c6ab4cc64"
+hash = "6a8d9daa62ab01d48ba1db127e2fa9990a259965ec4bb4dd00efc01d5f21f277"
 metafile = true
 
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
-hash = "53bf2dc4b6a32f8feb4aa56b53f16ef01892a25b0acaf992366f178424d3b9e8"
+hash = "1724d65ad67f1201ecb5814c495eb4d4d69e4dd446d6ce18d9249379ee5e8581"
 metafile = true
 
 [[files]]
@@ -5156,6 +3957,16 @@ hash = "dd065ae60316b8d48d31d1a086b3bfd5ca4b858f33a70385782e87f4cd11cdeb"
 metafile = true
 
 [[files]]
+file = "mods/integrated-api.pw.toml"
+hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
+metafile = true
+
+[[files]]
+file = "mods/integrated-stronghold.pw.toml"
+hash = "5e5cabf260fff97d47049a3d4c16900d69b36955c7d0ee126392385f667e14a5"
+metafile = true
+
+[[files]]
 file = "mods/interiors.pw.toml"
 hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
@@ -5166,8 +3977,8 @@ hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
-file = "mods/itemphysic-lite.pw.toml"
-hash = "afc55c02b755806f70481e74e6b61cebb994cad701a843c6e17e253dfb445fb5"
+file = "mods/itemphysic.pw.toml"
+hash = "a970ffa9dabefee6e82a6dc10bb140ff65ee785e1575672ab985f65fb461527f"
 metafile = true
 
 [[files]]
@@ -5186,18 +3997,28 @@ hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
 metafile = true
 
 [[files]]
+file = "mods/jadens-nether-expansion-delight.pw.toml"
+hash = "1fe74f16e586aed2a2f679a295fb6b64bbb2c0981599746a27409e290555d1fe"
+metafile = true
+
+[[files]]
 file = "mods/jadens-nether-expansion.pw.toml"
 hash = "158d6b6f19d486d49b989eca3797078e24c093fc75004c13a4c71e3dbdf9d7f2"
 metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "b0c37ca9826781a6bf1373ae02a141b4202037515eb071ec2327410771de6ea5"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
 file = "mods/jeiores.pw.toml"
 hash = "1a18186e350ea084cfcf4726ad7c81456ae59e98e27414f0191c7125d1e51452"
+metafile = true
+
+[[files]]
+file = "mods/joy-of-painting.pw.toml"
+hash = "5b21ffe8e89b5b31876365b950b2e44fe6d51f8e3d6d3f8c639174ed4f9f8c9c"
 metafile = true
 
 [[files]]
@@ -5242,12 +4063,17 @@ metafile = true
 
 [[files]]
 file = "mods/kaleidoscope-end.pw.toml"
-hash = "22578da10fa42b59a11e539b33b32f0b50fe5617ad05d4e9f1def0919a2e10a9"
+hash = "64fdae2ad27bd280e72d7b4af41858579fe734f7062e86b27342a1c06e6dd962"
 metafile = true
 
 [[files]]
 file = "mods/kaleidoscope-grilling.pw.toml"
 hash = "3bc6e8ec6b660e202dc7da950e131c0dee4a1997edddc8ed5e301055ee7ab553"
+metafile = true
+
+[[files]]
+file = "mods/kaleidoscope-lib.pw.toml"
+hash = "19c671d7e58c1eeaa44d1c16ce8fb0795811b7b4ac9141b8d0915466ce251e0e"
 metafile = true
 
 [[files]]
@@ -5257,7 +4083,7 @@ metafile = true
 
 [[files]]
 file = "mods/kaleidoscope-world-liquor.pw.toml"
-hash = "8dfe76db1d7afcb08d1eb46298b193261abc272acf74f9f5e1aad329e2fbc3a0"
+hash = "8bdb60823e0b9bc18e9c55964908911af80cb8f358b22d9e68fa88a0e5a04525"
 metafile = true
 
 [[files]]
@@ -5291,28 +4117,18 @@ hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
-file = "mods/kubejs-additions.pw.toml"
-hash = "130cf40b3f297f7388c71fd628ed0e0c582f22af53b5a3c4df1f9d65be8389b9"
-metafile = true
-
-[[files]]
-file = "mods/kubejs-create.pw.toml"
-hash = "531aa276b74eabc24566c57412527767238c74ee16b9c646dff511f56dba990c"
-metafile = true
-
-[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
 file = "mods/ldlib.pw.toml"
-hash = "2efee2f011af4d83740abe0d26212a7f9c68a794926d84d016d0f4545284a6b0"
+hash = "10a80a4137ec5edc68bc01534fdab61440bf73d56c528f565d979e8d103ea9bf"
 metafile = true
 
 [[files]]
@@ -5332,7 +4148,12 @@ metafile = true
 
 [[files]]
 file = "mods/let-it-walk.pw.toml"
-hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
+hash = "70a0eb5a18960b563c4dd96c9f6f1571c545065838bc0cae0caf933bdd1967e3"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-furniture-another-furniture-handcrafted-create-sable.pw.toml"
+hash = "9025a1b7ce5b2ac80188b05ee59eacdb8694221f32ef2f4ed019567e9ea0b364"
 metafile = true
 
 [[files]]
@@ -5367,7 +4188,7 @@ metafile = true
 
 [[files]]
 file = "mods/living-wind.pw.toml"
-hash = "a9e2b0ccedaff36babb48c0fd10edc0920ddfd57e31844460e861a27696938c4"
+hash = "a7dbcccfe54c84544a749badf32a90bbf45bdc7eba6d5442be81f35bcf79952e"
 metafile = true
 
 [[files]]
@@ -5376,13 +4197,13 @@ hash = "35725a7bee95c5f0df1eeccd3ed406036c35fae26a7d7864fae1127a85957fdb"
 metafile = true
 
 [[files]]
-file = "mods/lodestonelib.pw.toml"
-hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
+file = "mods/loconautics.pw.toml"
+hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
 metafile = true
 
 [[files]]
-file = "mods/lootjs.pw.toml"
-hash = "e42581d8eb65aa947dcbe6edb71b2082e84f31936b01f131758395d88dabc919"
+file = "mods/lodestonelib.pw.toml"
+hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
 metafile = true
 
 [[files]]
@@ -5456,18 +4277,43 @@ hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
 metafile = true
 
 [[files]]
+file = "mods/mmr-moogs-mineshafts-reimagined.pw.toml"
+hash = "6401c487f40c5ac50188f19fd838a0d9e20970af27885f6942c370dffcbb782a"
+metafile = true
+
+[[files]]
 file = "mods/mobile-radars.pw.toml"
 hash = "660027df521cf2cc49b415fd3023c0e64ef88f6dbe123d83388b290a4a175b99"
 metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "ef65836e005bd42a0f40df30a94eba1ad7ee5ed3194b11eafbeadc64edb44252"
+hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
+metafile = true
+
+[[files]]
+file = "mods/moogs-structure-lib.pw.toml"
+hash = "73c5facaa95e5685d45addf7ed78929d889bc90c6754dc568a31a9ad171a7458"
 metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f1bfac09f701fe8ac07b10bfc3c811e951611c770cd62b4d8b60eb4ead939ef6"
+hash = "bb5f6ca342d78b5ca5a1c1fd0d31f0be6af40c0a9355fd5a75ee275c4b93e1c8"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
+metafile = true
+
+[[files]]
+file = "mods/mousetweaks-x-accessories-fix.pw.toml"
+hash = "e5e98cd5b63adeec29a60e22ea5699c28118daef8e69fce99dd7dbe150c48f3b"
 metafile = true
 
 [[files]]
@@ -5482,7 +4328,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist-feast.pw.toml"
-hash = "f6b2bbca5fc6f9484e9808dc62855e626a80a9dcb4b16f974c00410959a6bc0b"
+hash = "f7785f234292599ab454f6ec3a6255fd2a4f80f57a978c27acf9f13d8e27d699"
 metafile = true
 
 [[files]]
@@ -5501,13 +4347,13 @@ hash = "f4e01222594116f7ebe3bd3908ae066550172eafb9a1ef383b277be569c38e45"
 metafile = true
 
 [[files]]
-file = "mods/nether-depths-upgrade.pw.toml"
-hash = "c0390913da5f44155cc885bb81fc75b06f9bbd63766a607b338915f4c798c1d6"
+file = "mods/no-chat-reports.pw.toml"
+hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
 metafile = true
 
 [[files]]
-file = "mods/no-chat-reports.pw.toml"
-hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
+file = "mods/ntgl.pw.toml"
+hash = "7932fbacc370edc6fd2577784800fd3d8baf7ceffa7d8ef0ac927ec13a62f16a"
 metafile = true
 
 [[files]]
@@ -5567,7 +4413,7 @@ metafile = true
 
 [[files]]
 file = "mods/petrolpark.pw.toml"
-hash = "31d26f112f39ef4027b0c9bfb5aea46d502f25f550dd20251cd16c3a4570d613"
+hash = "810cdae131108d4365b10fa5cbbbc8c10486dcda28a7e0f9d1ac0441b118f7c4"
 metafile = true
 
 [[files]]
@@ -5581,8 +4427,18 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "b58d160c5d2f7405e8e334f574c79138dcfcf80144d6e2b591d2c4748118553d"
+metafile = true
+
+[[files]]
 file = "mods/polymorph.pw.toml"
 hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
+metafile = true
+
+[[files]]
+file = "mods/ponder-for-kaleidoscope-cookery.pw.toml"
+hash = "37588381351e3321df456af475ab59ec1e5db8a231f33543618db7a06a1cf9a0"
 metafile = true
 
 [[files]]
@@ -5593,11 +4449,6 @@ metafile = true
 [[files]]
 file = "mods/prone-was-pressed.pw.toml"
 hash = "a52e2c964b9fdbeb21e7586d69e87eba54e84c28a9f801a0afef26f2226210a1"
-metafile = true
-
-[[files]]
-file = "mods/punchy-fpa.pw.toml"
-hash = "8a33559da1d1dd21462ed5e31e90116473fe61befbb5cd32f4df5890b21d0c0d"
 metafile = true
 
 [[files]]
@@ -5616,8 +4467,13 @@ hash = "2b05d3abd5691664ab4c0914f420bcced2fb3097514810e709992a7b5b0f8738"
 metafile = true
 
 [[files]]
+file = "mods/quarkponders.pw.toml"
+hash = "15606a3d97ced1803b6aa5e48d247a44e608d7a5352c405df343823f47f40fd7"
+metafile = true
+
+[[files]]
 file = "mods/quick-skin.pw.toml"
-hash = "2d076074e131e233a390bd9bf447995eb0ff5812816d9c26872703d4101ba540"
+hash = "5a3ac481a6981fbb3609f7f54bff40335182740a403a10d8ef185640a499942e"
 metafile = true
 
 [[files]]
@@ -5726,11 +4582,6 @@ hash = "d51634fccfc5064d7f60f8863ba9b83c489d8e62e68f5d431f7c9fa7434a4c98"
 metafile = true
 
 [[files]]
-file = "mods/sleep-tight.pw.toml"
-hash = "665f5fdf879778405e7b3e6089625d0c484cf1a5642aed6d0577f387a80653c0"
-metafile = true
-
-[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
 metafile = true
@@ -5751,38 +4602,33 @@ hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]
-file = "mods/sophisticated-air-tank.pw.toml"
-hash = "378884ec507735110ab51a7446699d565bf1e5ac503f898e0d3c21ae04616b4b"
-metafile = true
-
-[[files]]
 file = "mods/sophisticated-backpacks-create-integration.pw.toml"
 hash = "62763719713397981d04896274e48579e8d425d23bf2f1999184072aea53e193"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
+hash = "97a4808908b00b2f4b53cd3ae7b0b591a4f5ba866889c6be456fe86ef818b03b"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "65c41d1b44beac0643b10129ec2d6b60f456e8a55c6acf1740a932d39496b973"
+hash = "fa2b7bc69a408d811767086dcb22d40fbaffba841e67749f243cd766a2db9ac4"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-inventory-interactions.pw.toml"
-hash = "b3b9f5f9165c327cbfd9f360be322493e37bf1a4daa7a8d5b1870d78820aafef"
+hash = "6619a3dc00a8ae9ebf472c6ca18d6241f3557291d6d8b455d0753a1d987abfa5"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
-hash = "46ad522d2bea5cc3ab33b826b6c0b6406e4e1e3c4ebc133d69cb0e4b6ebd3dfc"
+hash = "0b7ff223c529e66cac356205e6b389e0abe81c8da19ac7ebca0959b8fa3c389a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "9793c029df34ef518f8333563e225d1b683fc5256ca5caf0fbb2fb3bd4d2e3cb"
+hash = "6f316d52fbc40ac84d89c417675d65892c70a95818769d53668ed3b7255d3ffc"
 metafile = true
 
 [[files]]
@@ -5801,13 +4647,28 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
-file = "mods/spider-overhaul.pw.toml"
-hash = "0a3eb13dcb17341686dd5e19869d05dffb5d72faa3b411d0f6e4e2f3dc5b558f"
+file = "mods/starcatcher.pw.toml"
+hash = "58db4f5a7dbd0fe4f9b4a4ee8263b5548cb113bea8918798c6b42ee9da1a6a92"
+metafile = true
+
+[[files]]
+file = "mods/starcatchers-delight.pw.toml"
+hash = "efc4b14f73dfbb271c11822faca511777fab8eacb66e644788e190ae6c23c174"
+metafile = true
+
+[[files]]
+file = "mods/stone-zone.pw.toml"
+hash = "33a96471dc112e444ca36799108db230419293dfe5096e113d4a9afab3052cdd"
 metafile = true
 
 [[files]]
 file = "mods/stoneworks.pw.toml"
 hash = "5f34acf1abde884e2e955103bcadfbd03652e0cd1d3e224ced4c4a1e9e1664c6"
+metafile = true
+
+[[files]]
+file = "mods/storage-delight.pw.toml"
+hash = "4b559c14c6ce28a32c383587b5f8c0e30f3ffc1ed0015e880eac8e561237588f"
 metafile = true
 
 [[files]]
@@ -5817,7 +4678,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-essentials-forge-fabric.pw.toml"
-hash = "7eef3e77e4800e7d58cf79919e67b7f4ed10db8ed66e54aca64340657639168e"
+hash = "83efb8e1faff655a1dc5db68924249da62d0159ec89d1e6759102312a6919d5a"
 metafile = true
 
 [[files]]
@@ -5846,11 +4707,6 @@ hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
 metafile = true
 
 [[files]]
-file = "mods/supermartijn642s-core-lib.pw.toml"
-hash = "2c858567ef7b8f1f9cb8cb33917571d8027bc83b42e83ae38623a8f3af718e5f"
-metafile = true
-
-[[files]]
 file = "mods/supplementaries-squared.pw.toml"
 hash = "46280c9487633e3bd1dd7bb24ccc4076058b2602d7dc2906f96509527346cf24"
 metafile = true
@@ -5862,12 +4718,17 @@ metafile = true
 
 [[files]]
 file = "mods/synaxis-control-engineering.pw.toml"
-hash = "8d788658f638375c0cd21fae59a997255297a0cee421a9c24c8ceb88f37cd9f1"
+hash = "367204a820fd6487103076ea1851ca52ab2628fe8bcdc6417db89bc2f21eaa51"
 metafile = true
 
 [[files]]
 file = "mods/synaxis.pw.toml"
 hash = "b4a00c641876aeb50fd1de78c4eb3a61cc0089749ffa14a71abbd3949056c7b4"
+metafile = true
+
+[[files]]
+file = "mods/tas.pw.toml"
+hash = "3fd1f7d9ecb7404188cf4d29ca745eddd72e1711e0c8775700c8b6842d2e25ed"
 metafile = true
 
 [[files]]
@@ -5911,6 +4772,11 @@ hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
 metafile = true
 
 [[files]]
+file = "mods/torchmaster.pw.toml"
+hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
+metafile = true
+
+[[files]]
 file = "mods/touch-and-motion.pw.toml"
 hash = "861df11a57a8c81ba253e1a14953a2310f6d04ea7c3eb9fdfb3e29b02deccfaa"
 metafile = true
@@ -5931,11 +4797,6 @@ hash = "dd62bf59b749f3eb912d11ac62a6aecf167af0dfb674b3d7516d24f4cade6e49"
 metafile = true
 
 [[files]]
-file = "mods/upgrade-aquatic.pw.toml"
-hash = "09bbef89f8f99a1d499e60f4973cca3c46ccb0bf54eeb89723e7af5c739310eb"
-metafile = true
-
-[[files]]
 file = "mods/vs-hose-connectors.pw.toml"
 hash = "52c86942f80b262807611743be5991c4dfe2df66041a6503a46266d9e7ed4b96"
 metafile = true
@@ -5946,13 +4807,23 @@ hash = "4978951f6d6b263afe2db7086bae900e83f0bd1f42b8bf1766a12f1137f35505"
 metafile = true
 
 [[files]]
+file = "mods/waystones-sable.pw.toml"
+hash = "bbd6bfe1d01c35b7d689aba2eb759e5e232791f8cdcf986af6e94f881bf3813a"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
-hash = "870219130f6ab3005d0ed77ff73070074bd2780f09ef67f57d5d9a2199b40e9f"
+hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
 
 [[files]]
 file = "mods/weather-glass.pw.toml"
 hash = "7c66b48167885a9fd95d5cc5f666ad3fd301cc3f8f41642121f4ee90999253a7"
+metafile = true
+
+[[files]]
+file = "mods/wildwest-structures.pw.toml"
+hash = "d081e95de5fe39608686da44e271fa3e812637bd7fef66ca662a06eefde2cf05"
 metafile = true
 
 [[files]]
@@ -6001,11 +4872,6 @@ hash = "c2dc09f214e7c1cecca6cf434776c2616f6d36bd27c06a6b39f985da0453a4f5"
 metafile = true
 
 [[files]]
-file = "mods/yungs-better-mineshafts.pw.toml"
-hash = "e839608ebc974e9e7819adc7bf29132ea86fc41b46af540fe0fa39b2007b2439"
-metafile = true
-
-[[files]]
 file = "mods/yungs-better-nether-fortresses.pw.toml"
 hash = "50c1731148d91a4ef05cfc47f759ca8fb3dad254e15ce4ecc5732d6fbfa68637"
 metafile = true
@@ -6013,11 +4879,6 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-ocean-monuments.pw.toml"
 hash = "a2d7176026abf4a68a663b375811a603c508f36062cc7fb5b45416e1462682a8"
-metafile = true
-
-[[files]]
-file = "mods/yungs-better-strongholds.pw.toml"
-hash = "03084966c05070b5c4b17cd89234f3c0d813940a2d76b405a6699deac10a0ab8"
 metafile = true
 
 [[files]]

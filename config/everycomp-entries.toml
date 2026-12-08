@@ -1,0 +1,530 @@
+		[types.stone_type.caverns_and_chasms]
+			sugilite = true
+			cylindrite = true
+			cassiterite = true
+			rhyolite = true
+
+		[types.stone_type.create]
+			limestone = true
+			asurine = true
+			crimsite = true
+			ochrum = true
+			veridium = true
+			scoria = true
+			scorchia = true
+
+		[types.stone_type.darkerdepths]
+			aridrock = true
+			duskrock = true
+			darkslate = true
+			grimestone = true
+
+		[types.stone_type.dndecor]
+			cut_stone = true
+
+		[types.stone_type.galosphere]
+			pink_salt = true
+			rose_pink_salt = true
+			pastel_pink_salt = true
+			allurite = true
+			lumiere = true
+
+		[types.stone_type.hybrid_aquatic]
+			schist = true
+			chimneystone = true
+
+		[types.stone_type.naturalist]
+			shellstone = true
+
+		[types.stone_type.phantasm]
+			cirite = true
+
+		[types.stone_type.quark]
+			soul_sandstone = true
+			limestone = true
+			jasper = true
+			shale = true
+			myalite = true
+			permafrost = true
+
+		[types.stone_type.tfmg]
+			slag = true
+
+		[types.stone_type.unusualend]
+			gneiss = true
+			gloopstone = true
+			gloopslate = true
+			warped_stone = true
+			citrine = true
+
+		[types.stone_type.burnt]
+			sooty_stone = true
+
+		[types.cake.createaddition]
+			chocolate_cake = true
+			honey_cake = true
+
+		[types.cake.extradelight]
+			chocolate_cake = true
+
+		[types.lantern.caverns_and_chasms]
+			cupric_lantern = true
+			copper_lantern = true
+			exposed_copper_lantern = true
+			weathered_copper_lantern = true
+			oxidized_copper_lantern = true
+			waxed_copper_lantern = true
+			waxed_exposed_copper_lantern = true
+			waxed_weathered_copper_lantern = true
+			waxed_oxidized_copper_lantern = true
+
+		[types.lantern.darkerdepths]
+			glowshroom_lantern = true
+
+		[types.lantern.mcwlights]
+			striped_lantern = true
+			covered_lantern = true
+			chain_lantern = true
+			tavern_lantern = true
+			festive_lantern = true
+			cross_lantern = true
+			bell_lantern = true
+
+		[types.lantern.netherexp]
+			treacherous_lantern = true
+
+		[types.lantern.supplementaries]
+			redstone_lantern = true
+
+		[types.lantern.suppsquared]
+			copper_lantern = true
+			brass_lantern = true
+			crimson_lantern = true
+
+		[types.wood_type.caverns_and_chasms]
+			azalea = true
+
+		[types.wood_type.createdieselgenerators]
+			chip_wood = true
+
+		[types.wood_type.culturaldelights]
+			beanstalk = true
+
+		[types.wood_type.darkerdepths]
+			petrified = true
+
+		[types.wood_type.expandeddelight]
+			cinnamon = true
+
+		[types.wood_type.hybrid_aquatic]
+			driftwood = true
+
+		[types.wood_type.mynethersdelight]
+			powdery = true
+
+		[types.wood_type.netherexp]
+			claret = true
+
+		[types.wood_type.phantasm]
+			pream = true
+
+		[types.wood_type.quark]
+			azalea = true
+			blossom = true
+			ancient = true
+
+		[types.wood_type.unusualend]
+			chorus_nest = true
+
+		[types.wood_type.burnt]
+			smoldering_bamboo = true
+
+		[types.wood_type.burnt_additions]
+			smoldering_soul = true
+			soul_tempered = true
+
+		[types.wood_type.extradelight]
+			cinnamon = true
+			fruit = true
+
+		[types.leaves_type.culturaldelights]
+			avocado = true
+			fruiting_avocado = true
+			lemon = true
+			fruiting_lemon = true
+
+		[types.leaves_type.expandeddelight]
+			cinnamon = true
+
+		[types.leaves_type.galosphere]
+			opal = true
+
+		[types.leaves_type.kaleidoscope_grilling]
+			pepper = true
+
+		[types.leaves_type.phantasm]
+			pream = true
+
+		[types.leaves_type.quark]
+			ancient = true
+			blue_blossom = true
+			lavender_blossom = true
+			orange_blossom = true
+			yellow_blossom = true
+			red_blossom = true
+
+		[types.leaves_type.extradelight]
+			cinnamon = true
+
+		[entries.stone_type.bits_n_bobs]
+			tile_stairs = true
+			tile_slab = true
+			tile_wall = true
+			tiles = true
+
+		[entries.stone_type.create]
+			cut_wall = true
+			cut_brick_slab = true
+			polished_cut_slab = true
+			small_brick_wall = true
+			belt_funnel = true
+			cut = true
+			cut_stairs = true
+			small_brick_stairs = true
+			cut_bricks = true
+			encased_cogwheel = true
+			funnel = true
+			casing = true
+			table_cloth = true
+			small_bricks = true
+			scaffolding = true
+			layered = true
+			cut_brick_wall = true
+			pillar = true
+			cut_brick_stairs = true
+			alloy = true
+			encased_large_cogwheel = true
+			polished_cut_wall = true
+			cut_slab = true
+			ladder = true
+			encased_shaft = true
+			polished_cut = true
+			small_brick_slab = true
+			door = true
+			polished_cut_stairs = true
+			bars = true
+
+		[entries.stone_type.handcrafted]
+			corner_trim = true
+			pillar_trim = true
+
+		[entries.stone_type.mcwbridges]
+			mossy_bridge_pier = true
+			bridge_pier = true
+			mossy_bridge_stair = true
+			balustrade_mossy_bricks_bridge = true
+			bridge = true
+			balustrade_bricks_bridge = true
+			mossy_brick_bridge = true
+			brick_bridge_stair = true
+			brick_bridge = true
+
+		[entries.stone_type.mcwfences]
+			modern_brick_wall = true
+			railing_gate = true
+			grass_topped_wall = true
+			railing_wall = true
+			railing_brick_wall = true
+			pillar_wall = true
+			modern_wall = true
+			brick_railing_gate = true
+
+		[entries.stone_type.mcwstairs]
+			mossy_brick_railing = true
+			mossy_brick_balcony = true
+			brick_terrace_stairs = true
+			mossy_brick_loft_stairs = true
+			mossy_brick_platform = true
+			brick_railing = true
+			brick_compact_stairs = true
+			brick_balcony = true
+			brick_platform = true
+			mossy_brick_skyline_stairs = true
+			mossy_brick_compact_stairs = true
+			mossy_brick_bulk_stairs = true
+			brick_skyline_stairs = true
+			brick_bulk_stairs = true
+			brick_loft_stairs = true
+			mossy_brick_terrace_stairs = true
+
+		[entries.stone_type.mcwwindows]
+			window2 = true
+			brick_gothic = true
+			pane_window = true
+			brick_arrow_slit = true
+			four_window = true
+			window = true
+
+		[entries.stone_type.quark]
+			vertical_slab = true
+			polished_vertical_slab = true
+			pillar = true
+
+		[entries.stone_type.stoneworks]
+			plate_slab = true
+			paver_stairs = true
+			tiles = true
+			tile_slab = true
+			plate_stairs = true
+			paver_wall = true
+			shingle_stairs = true
+			shingle_slab = true
+			tile_stairs = true
+			shingles = true
+			plate_wall = true
+			tile_wall = true
+			cracked_tiles = true
+			shingle_wall = true
+			plates = true
+			pavers = true
+			pillar = true
+			paver_slab = true
+
+		[entries.stone_type.waystones]
+			waystone = true
+
+		[entries.mud_type.quark]
+			carved_bricks = true
+			pillar = true
+			brick_lattice = true
+
+		[entries.wood_type.another_furniture]
+			flower_box = true
+			shutter = true
+			drawer = true
+			shelf = true
+			bench = true
+			table = true
+			chair = true
+
+		[entries.wood_type.create]
+			window_pane = true
+			window = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.handcrafted]
+			counter = true
+			corner_trim = true
+			fancy_bed = true
+			desk = true
+			dining_bench = true
+			drawer = true
+			side_table = true
+			couch = true
+			table = true
+			chair = true
+			shelf = true
+			cupboard = true
+			bench = true
+			pillar_trim = true
+			nightstand = true
+
+		[entries.wood_type.kaleidoscope_cookery]
+			cook_stool = true
+			chair = true
+			table = true
+
+		[entries.wood_type.mcwbridges]
+			bridge_pier = true
+			rope_bridge = true
+			log_bridge_middle = true
+			rope_bridge_stair = true
+			log_bridge_stair = true
+			rail_bridge = true
+
+		[entries.wood_type.mcwdoors]
+			japanese2_door = true
+			tropical_door = true
+			barn_glass_door = true
+			four_panel_door = true
+			beach_door = true
+			waffle_door = true
+			japanese_door = true
+			stable_door = true
+			modern_door = true
+			nether_door = true
+			stable_head_door = true
+			cottage_door = true
+			western_door = true
+			paper_door = true
+			bamboo_door = true
+			swamp_door = true
+			glass_door = true
+			barn_door = true
+			mystic_door = true
+			whispering_door = true
+			bark_glass_door = true
+			classic_door = true
+
+		[entries.wood_type.mcwfences]
+			highley_gate = true
+			picket_fence = true
+			stockade_fence = true
+			wired_fence = true
+			horse_fence = true
+			pyramid_gate = true
+			curved_gate = true
+
+		[entries.wood_type.mcwfurnitures]
+			stripped_glass_table = true
+			stripped_desk = true
+			stripped_double_kitchen_cabinet = true
+			end_table = true
+			stool_chair = true
+			stripped_kitchen_sink = true
+			stripped_lower_triple_drawer = true
+			stripped_drawer_counter = true
+			bookshelf_drawer = true
+			double_drawer = true
+			stripped_coffee_table = true
+			stripped_counter = true
+			stripped_striped_chair = true
+			covered_desk = true
+			stripped_stool_chair = true
+			stripped_modern_wardrobe = true
+			cupboard_counter = true
+			stripped_covered_desk = true
+			stripped_kitchen_cabinet = true
+			coffee_table = true
+			glass_table = true
+			stripped_cupboard_counter = true
+			stripped_triple_drawer = true
+			stripped_chair = true
+			stripped_double_drawer_counter = true
+			stripped_modern_desk = true
+			stripped_bookshelf_cupboard = true
+			modern_wardrobe = true
+			lower_bookshelf_drawer = true
+			striped_chair = true
+			double_kitchen_cabinet = true
+			stripped_large_drawer = true
+			wardrobe = true
+			kitchen_sink = true
+			modern_desk = true
+			stripped_lower_bookshelf_drawer = true
+			stripped_end_table = true
+			drawer = true
+			stripped_bookshelf_drawer = true
+			stripped_glass_kitchen_cabinet = true
+			stripped_bookshelf = true
+			modern_chair = true
+			chair = true
+			stripped_table = true
+			double_drawer_counter = true
+			drawer_counter = true
+			kitchen_cabinet = true
+			counter = true
+			stripped_modern_chair = true
+			bookshelf_cupboard = true
+			table = true
+			desk = true
+			stripped_double_wardrobe = true
+			stripped_double_drawer = true
+			triple_drawer = true
+			lower_triple_drawer = true
+			glass_kitchen_cabinet = true
+			bookshelf = true
+			stripped_wardrobe = true
+			large_drawer = true
+			double_wardrobe = true
+			stripped_drawer = true
+
+		[entries.wood_type.mcwlights]
+			tiki_torch = true
+			soul_tiki_torch = true
+			ceiling_fan_light = true
+
+		[entries.wood_type.mcwstairs]
+			terrace_stairs = true
+			compact_stairs = true
+			balcony = true
+			loft_stairs = true
+			railing = true
+			platform = true
+			skyline_stairs = true
+			bulk_stairs = true
+
+		[entries.wood_type.mcwtrpdoors]
+			ranch_trapdoor = true
+			beach_trapdoor = true
+			swamp_trapdoor = true
+			glass_trapdoor = true
+			whispering_trapdoor = true
+			blossom_trapdoor = true
+			tropical_trapdoor = true
+			cottage_trapdoor = true
+			paper_trapdoor = true
+			bark_trapdoor = true
+			classic_trapdoor = true
+			bamboo_trapdoor = true
+			barn_trapdoor = true
+			four_panel_trapdoor = true
+			barred_trapdoor = true
+			mystic_trapdoor = true
+			barrel_trapdoor = true
+
+		[entries.wood_type.mcwwindows]
+			louvered_shutter = true
+			plank_pane_window = true
+			curtain_rod = true
+			plank_four_window = true
+			stripped_log_window2 = true
+			log_parapet = true
+			window2 = true
+			stripped_log_four_window = true
+			stripped_log_window = true
+			plank_window = true
+			plank_window2 = true
+			pane_window = true
+			stripped_pane_window = true
+			four_window = true
+			plank_parapet = true
+			blinds = true
+			window = true
+			shutter = true
+
+		[entries.wood_type.quark]
+			vertical_planks = true
+			ladder = true
+			post = true
+			trapped_chest = true
+			vertical_slab = true
+			chest = true
+			hollow_log = true
+			bookshelf = true
+			stripped_post = true
+
+		[entries.wood_type.storagedelight]
+			cabinet_with_polished_tuff_countertop = true
+			cabinet_with_polished_diorite_countertop = true
+			cabinet_with_polished_deepslate_countertop = true
+			glass_cabinet = true
+			drawer_with_books = true
+			cabinet_with_stone_bricks_countertop = true
+			cabinet_with_polished_andesite_countertop = true
+			drawer = true
+			cabinet_with_polished_blackstone_countertop = true
+			small_drawers = true
+			single_door_cabinet = true
+			cabinet_with_glass_doors = true
+			bookshelf_with_door = true
+			drawer_with_door = true
+
+		[entries.leaves_type.mcwfences]
+			hedge = true
+
+		[entries.leaves_type.quark]
+			hedge = true
+			leaf_carpet = true

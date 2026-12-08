@@ -1,13 +1,13 @@
 name = "Create: Addictives"
-filename = "addictives-4.0.5-neoforge.jar"
+filename = "addictives-4.0.7-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3a3bac3f1c4b54b8416b032f7dc32d7f838229ba"
+hash = "2956c45aaa0428038433ec5445c71728f621da79"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9565338
+file-id = 9958751
 project-id = 1474436

@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "farmersdelight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "supplementaries"
+  }
+ ],
+ "color": "#a7995d",
+ "containers": [
+  {
+   "filled": [
+    "farmersdelight:noodle_soup"
+   ],
+   "empty": "minecraft:bowl",
+   "capacity": "BOWL"
+  }
+ ],
+ "food": {
+  "divider": "BOWL",
+  "item": "farmersdelight:noodle_soup"
+ },
+ "still_texture": "moonlight:block/soft_fluids/soup_liquid",
+ "flowing_texture": "moonlight:block/soft_fluids/potion_flow",
+ "translation_key": "item.farmersdelight.noodle_soup"
+}

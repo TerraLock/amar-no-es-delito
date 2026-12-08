@@ -1,13 +1,13 @@
 name = "Kaleidoscope World Liquor"
-filename = "kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1.jar"
+filename = "kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ePVLCraM/versions/zotnLCuH/kaleidoscope_world_liquor-1.2.0-neoforge%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/ePVLCraM/versions/aUPIRrev/kaleidoscope_world_liquor-1.2.0-neoforge%2B1.21.1-fix.jar"
 hash-format = "sha512"
-hash = "6510074f101f602db0cf7da0322d565b966dc0e4d56dc057ad71b3d243df022ba191ad701b55a00535cc8cd02630c08494f3c67e72d8e3f1c0c175fe622c2f94"
+hash = "91bbd8707ce0f0822fc6baf40ef683e1556cdf6df1174519bc02d2a03a2c6e23f837f2ca26fed3cc06d0f3d9a7b3f0a005708f9bb474b70831f33d5958609938"
 
 [update]
 [update.modrinth]
 mod-id = "ePVLCraM"
-version = "zotnLCuH"
+version = "aUPIRrev"

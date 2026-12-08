@@ -1,11 +1,51 @@
-[rendering]
-	#Afterburner Compatibility Mode (enabled by default): use a compatible renderer to address shader-pack color or occlusion problems.
-	#Only affects afterburner flames on this client. Saved changes apply on the next frame; no restart is required.
-	#加力尾焰兼容模式（默认开启）：解决部分光影下加力尾焰变色或遮挡异常的问题。
-	#仅影响本机加力尾焰显示，保存后下一帧生效，无需重启。
-	afterburnerCompatibilityMode = true
-	#Nozzle Compatibility Mode (disabled by default): use a compatible renderer to address shader-pack problems with dynamic nozzle colors or emission.
-	#Only affects dynamic nozzle surfaces on this client. Saved changes apply on the next frame; no restart is required.
-	#喷口兼容模式（默认关闭）：解决部分光影下喷口动态染色表面的颜色或发光异常。
-	#仅影响本机喷口动态染色部分，保存后下一帧生效，无需重启。
-	nozzleCompatibilityMode = false
+[thrustCoreAudio]
+	enabled = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	volume = 1.0
+	#Maximum audible distance in world blocks, subject to client chunk tracking.
+	# Default: 1024.0
+	# Range: 16.0 ~ 2048.0
+	range = 1024.0
+	#Distance in blocks at which the inverse-square-shaped gain is half.
+	# Default: 288.675
+	# Range: 1.0 ~ 4096.0
+	attenuationScale = 288.675
+	doppler = true
+	#Blocks per second used to calculate Doppler pitch.
+	# Default: 343.0
+	# Range: 50.0 ~ 3000.0
+	speedOfSound = 343.0
+	#Maximum number of audible thrust cores on this client.
+	# Default: 8
+	# Range: 1 ~ 16
+	maxSources = 8
+	#Extra newtons beyond the core's afterburner point to reach full afterburner sound.
+	# Default: 500.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	afterburnerRamp = 500.0
+	# Default: 80.0
+	# Range: 0.0 ~ 2048.0
+	midStart = 80.0
+	# Default: 220.0
+	# Range: 0.0 ~ 2048.0
+	midEnd = 220.0
+	# Default: 300.0
+	# Range: 0.0 ~ 2048.0
+	farStart = 300.0
+	# Default: 520.0
+	# Range: 0.0 ~ 2048.0
+	farEnd = 520.0
+	# Default: 1.3
+	# Range: 0.0 ~ 2.0
+	midVolume = 1.3
+	# Default: 1.4
+	# Range: 0.0 ~ 2.0
+	farVolume = 1.4
+	# Default: 0.8
+	# Range: 0.0 ~ 8.0
+	afterburnerVolume = 0.8
+	#Gain above 1 requires the OpenAL Soft gain clamp extension.
+	# Default: 3.0
+	# Range: 0.0 ~ 8.0
+	afterburnerStartVolume = 3.0

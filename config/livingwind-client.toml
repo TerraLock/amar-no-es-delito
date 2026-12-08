@@ -223,7 +223,7 @@
 		#Allowed Values: LIVING_WIND, PARTICULAR, BOTH
 		fallingLeavesSource = "LIVING_WIND"
 		#When Particular leaves are selected, scale their spawn density with Living Wind strength.
-		#Weak air sheds fewer leaves, while strong wind and gusts shed substantially more.
+		#Weak air sheds fewer leaves, while strong wind and gusts shed substantially more. Requires Affect Existing Particles to be enabled.
 		#This is inert when Particular is not installed.
 		particularFallingLeavesWind = true
 		#Particular falling-leaf spawn multiplier at near-calm wind.
@@ -253,6 +253,12 @@
 		# Default: 1.0
 		# Range: 0.0 ~ 3.0
 		wavingMultiplier = 1.0
+		#Drive supported Complementary cloud movement using Living Wind. Experimental; disable to restore native cloud movement.
+		cloudWind = true
+		#Cloud drift speed multiplier applied to the shared cloud phase. Matching values keep players aligned; changing this value may shift the phase. 0 freezes Living Wind-driven translation.
+		# Default: 1.0
+		# Range: 0.0 ~ 3.0
+		cloudWindMultiplier = 1.0
 
 	#Fancy World Animations wind-responsive chains and lanterns.
 	[compatibility.fancyWorldAnimations]
@@ -399,13 +405,19 @@
 	shelterLowCost = false
 	#Account for moving Sable/Aeronautics roofs and walls when fading wind audio around the player. Only checks nearby sub-levels every five active client ticks; requires Sable.
 	sableSublevelShelter = true
+	#Reverse Living Wind bird vane visuals to point downwind instead of toward the wind source. Does not change redstone output or third-party vanes.
+	windVanePointsDownwind = false
+	#Choose whether Living Wind windmill heads face into the wind or downwind. Visual only; redstone strength is unchanged.
+	windmillPointsDownwind = false
+	#Client-side shelter overrides: modid:block=BLOCKING or PERMEABLE. Empty uses automatic collision detection. Affects visual wind, audio and client-local shelter sampling.
+	shelterBlockOverrides = []
 
 #Developer/testing readouts.
 [debug]
 	#Legacy debug HUD toggle for existing configuration files. Use hudMode instead.
 	showHud = false
-	#OFF: no overlay; SIMPLE: wind strength, direction and gust status; ALL: full diagnostic overlay.
-	#Allowed Values: OFF, SIMPLE, ALL
+	#OFF: no overlay; SIMPLE: basic wind and daily profile; ALL: detailed wind simulation; PARTICLES: particle diagnostics; AUDIO: sound diagnostics.
+	#Allowed Values: OFF, SIMPLE, ALL, PARTICLES, AUDIO
 	hudMode = "OFF"
 	#Diagnostic audio isolation for Living Wind only. NORMAL: regular stereo and directional mix; STEREO_ONLY: stereo wind beds, without extra accents; DIRECTIONAL_ONLY: spatial mono wind and gusts only.
 	#Reset to NORMAL after testing. This does not affect other ambience mods.
