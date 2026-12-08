@@ -666,7 +666,7 @@ hash = "c3cbcb17ade590daf230373d51457732bc8d9dd1039f7947b6bf564e38df1d9c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "0973327758ec2460e0db514cc2648ea92653fd1f7a1f1ad6da2dbe877263cfe0"
+hash = "d8e04698377fb32efc6a5f8fff7c3400cabab71360daef450ad4eebfa90fa77c"
 
 [[files]]
 file = "config/caverns_and_chasms-client.toml"
@@ -3047,11 +3047,6 @@ hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
 metafile = true
 
 [[files]]
-file = "mods/carryon-aeronautics-compat.pw.toml"
-hash = "5dd4552f1e29c6db54ea43a7c56e298de7f8e467bd5a61a211f9c3362b5528b2"
-metafile = true
-
-[[files]]
 file = "mods/caverns-and-chasms.pw.toml"
 hash = "574149e660cbe7f90bcde3838770bc076cfb17858583996f35cef180bc6d07e4"
 metafile = true
@@ -3758,7 +3753,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
@@ -3793,7 +3788,7 @@ metafile = true
 
 [[files]]
 file = "mods/extreme_sound_muffler.pw.toml"
-hash = "00d50bf8d60a909b2b33e163e959c36bf18ba5b98e1c4db65fa75987eae66694"
+hash = "af6996093687193c2b801ce38528fd0a7f495e8e59b6ec7be61ad5e499759a74"
 metafile = true
 
 [[files]]
@@ -3948,7 +3943,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-panoramas.pw.toml"
-hash = "9c7793ded3157ed2ae94d0fda42744dd33f524ae9e3a1a89d577f4cb411df735"
+hash = "8ced2c0831778daeb94dfc1ee555378473efee1d9b4e067d17bb8c66f83692d9"
 metafile = true
 
 [[files]]
@@ -3993,7 +3988,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
 metafile = true
 
 [[files]]
@@ -4452,7 +4447,7 @@ metafile = true
 
 [[files]]
 file = "mods/punchymoves.pw.toml"
-hash = "bcc5ff6119634786bf64fb36fa1866ba4a5e49236741c65e568299ce528354b1"
+hash = "6937e1c0699c1baab3355ed566abb30f7adb2d40ab58b648d0f90e02a1973d0e"
 metafile = true
 
 [[files]]
