@@ -2861,6 +2861,10 @@ file = "kubejs/config/web_server.json"
 hash = "7fae64916c0c4509b48d0d6c709dbee2d6c3ae7726cbd2d1f34303654f4dcb20"
 
 [[files]]
+file = "kubejs/server_scripts/kebak_no_mob_ragdolls.js"
+hash = "b4c46574245ab07d39ccac4cc5eeb5e4c619d5d91b3c38a577ba1bb27fd7e360"
+
+[[files]]
 file = "kubejs/server_scripts/kebak_tag_fixes.js"
 hash = "15e3ed327087321345eeea68f85ada7e67afa6bd7be821f2a27be0be242f0b7e"
 

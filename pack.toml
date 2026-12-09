@@ -1,12 +1,12 @@
 name = "Amar no es delito"
 author = "TerraLock"
-version = "1.0.6"
+version = "1.0.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "44a61ac7ed988d04841db13a160ac1bfc987764de48cec2efd798e5dff0bf221"
+hash = "ee2201dda765eea8b7124afebdec483fcad4b1bd64585cce77e127f51911741e"
 
 [versions]
 minecraft = "1.21.1"
