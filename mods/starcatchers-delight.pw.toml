@@ -1,13 +1,13 @@
 name = "Starcatcher's Delight - Let's Do: Kaleidoscope edition"
-filename = "starcatcher_delight-3.2-NEOFORGE-1.21.1.jar"
+filename = "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NCXwQVxD/versions/xPr0G0XR/starcatcher_delight-3.2-NEOFORGE-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/NCXwQVxD/versions/OZ6csWct/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar"
 hash-format = "sha512"
-hash = "96321d31a5e507e07f48c2384bbb214e45b71eb7584a659d2b8ef96669daf9d6cc1c6a6df91b743c71b8b9cc233274cf9811ce67e9ae7ee8429a20d39243c39d"
+hash = "9e1b7100fba1fac7ecd0b41cc00578ef3d4ab22a8feb339c5cb9a94ef2b0943998ee03442d03720ec49f7aad2c4a489f1e9affc827e8ad22f1c16189dcce6b10"
 
 [update]
 [update.modrinth]
 mod-id = "NCXwQVxD"
-version = "xPr0G0XR"
+version = "OZ6csWct"

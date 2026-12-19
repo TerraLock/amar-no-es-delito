@@ -1,13 +1,13 @@
 name = "Create Aeronautics: Gadgets & Gizmos"
-filename = "gadgets-and-gizmos-bundled-2.2.0.jar"
+filename = "gadgets-and-gizmos-bundled-2.2.3d.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/GOJcxFxf/gadgets-and-gizmos-bundled-2.2.0.jar"
+url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/lIxFItja/gadgets-and-gizmos-bundled-2.2.3d.jar"
 hash-format = "sha512"
-hash = "9ceeebab12878ca7b679a2a2329ea395d0194a0d9dbfd158a0a9424ac28bdec4390504da9e845d78ec32ed0e9af124023403ddfd716e304f6cda6b202230b34d"
+hash = "5d01d6ac5fb61f19680d0e1bbd87b98803593be3b9798f63aab8456ee6ef3d32e5ce9cf80bc29e9903d8f476af3b25f266715036000dd23a380abe896165eb92"
 
 [update]
 [update.modrinth]
 mod-id = "Sza3GgEL"
-version = "GOJcxFxf"
+version = "lIxFItja"

@@ -1,0 +1,5 @@
+[oven]
+	#If true, the Oven works on its own like the Farmer's Delight Stove: it is placed lit, can be lit with
+	#Flint and Steel or a Fire Charge, and put out with a Shovel or Water Bucket.
+	#If false, the Oven only works with a heat source below it.
+	ovenWorksWithoutHeatSource = true

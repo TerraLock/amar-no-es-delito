@@ -111,14 +111,39 @@
 	# Default: 0.85
 	# Range: 0.0 ~ 1.0
 	coniferSpawnMultiplier = 0.85
-	#Radius of the lightweight foliage/plant-source sampling area in blocks.
-	# Default: 22
+	#Horizontal leaf and needle source radius in blocks.
+	# Default: 32
 	# Range: 8 ~ 48
 	radius = 22
 	#How strongly the dedicated leaf particles follow Living Wind. Independent of generic particle wind force.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
 	windResponse = 1.0
+	#Particle textures for newly spawned leaves, needles, grass and petals.
+	#Allowed Values: DEFAULT_8X8, VANILLA_6X6, ORIGINAL_16X16
+	foliageResolution = "DEFAULT_8X8"
+	#Replace flower petals with small colored pixels.
+	pixelPetals = false
+	#Size of newly spawned leaves and needles.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	leafSize = 1.0
+	#Horizontal petal source radius in blocks.
+	# Default: 22
+	# Range: 8 ~ 48
+	petalRadius = 22
+	#Size of new petals, including pixel petals. 1.0 uses the smaller default.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	petalSize = 1.0
+	#Horizontal grass blade source radius in blocks.
+	# Default: 22
+	# Range: 8 ~ 48
+	grassRadius = 22
+	#Size of newly spawned grass blades.
+	# Default: 1.0
+	# Range: 0.25 ~ 3.0
+	grassSize = 1.0
 
 #Optional integrations with other mods.
 [compatibility]
@@ -239,7 +264,7 @@
 		# Range: 0.1 ~ 3.0
 		particularLeavesFullWindStrength = 1.2
 
-	#Experimental Complementary Reimagined r5.9.3 shader bridge, with or without Euphoria 1.10.5.
+	#Complementary and Euphoria Patches wind effects.
 	[compatibility.shaderBridge]
 		#Apply compatible Complementary GLSL changes only in memory when shaders load.
 		#Never modifies original shaderpacks. Legacy v1.3.x backups are restored safely if verified.
@@ -259,6 +284,63 @@
 		# Default: 1.0
 		# Range: 0.0 ~ 3.0
 		cloudWindMultiplier = 1.0
+		#Use additional Euphoria material effects and tuning. Reload shaders after changing.
+		extendedEuphoria = true
+
+		#Euphoria effect multipliers. Reload shaders after editing. Set a value to 0 to remove that contribution.
+		[compatibility.shaderBridge.euphoriaMotion]
+			#Adjust grass and flower bending. Reload shaders to apply.
+			# Default: 1.0
+			# Range: 0.0 ~ 3.0
+			epFoliageMultiplier = 1.0
+			#Change leaf sway and the matching motion of attached vines. Reload shaders to apply.
+			# Default: 1.0
+			# Range: 0.0 ~ 3.0
+			epLeavesMultiplier = 1.0
+			#Scale vine movement relative to leaves. Keep 1.0 for matching wall vines. Reload shaders to apply.
+			# Default: 1.0
+			# Range: 0.0 ~ 3.0
+			epVinesMultiplier = 1.0
+			#Scale how far flame tips lean in the wind. Reload shaders to apply.
+			# Default: 1.0
+			# Range: 0.0 ~ 3.0
+			epFireMultiplier = 1.0
+			#Adjust vertical movement of lily pads. Reload shaders to apply.
+			# Default: 1.0
+			# Range: 0.0 ~ 3.0
+			epLiliesMultiplier = 1.0
+			#Use gentle continuous sway along stacked stalks. Set 0 to keep them still. Reload shaders to apply.
+			# Default: 1.0
+			# Range: 0.0 ~ 3.0
+			epStalksMultiplier = 1.0
+			#Nominal radius in blocks. The last 8 blocks allow for chunk alignment.
+			#Allowed Values: SHORT_16, MEDIUM_32, HIGH_48, FAR_64, ULTRA_96
+			spatialDistance = "HIGH_48"
+			#Blend distance inside the spatial coverage, in blocks.
+			# Default: 12
+			# Range: 1 ~ 32
+			spatialFade = 12
+			#Soft update budget. Complete each vertical column before yielding.
+			#Allowed Values: LOW, BALANCED, FAST
+			spatialBudget = "BALANCED"
+			#Prioritize terrain ahead and raise the section budget during fast travel.
+			spatialTravel = true
+			#Spatial wind mode. SPATIAL uses cached anchors. LEGACY and OFF skip the cache. Reload shaders after changing.
+			#Allowed Values: SPATIAL, LEGACY, OFF
+			epSpatialMode = "SPATIAL"
+			#Match ordinary vines to moving leaves. Turn off for free sway on long vines. Reload shaders.
+			epMatchWallVines = true
+			#Automatic avoids known lantern animators. Enabled overrides detection and uses 1 if the old multiplier is zero. Reload shaders.
+			#Allowed Values: AUTOMATIC, ENABLED, DISABLED
+			epLanternMode = "AUTOMATIC"
+			#Swing amount for ordinary hanging lanterns. Reload shaders to apply.
+			# Default: 1.0
+			# Range: 0.0 ~ 3.0
+			epLanternsMultiplier = 1.0
+			#Experimental. Tilt precipitation in the weather shader. Leave off if another mod moves precipitation. Reload shaders to apply.
+			# Default: 0.0
+			# Range: 0.0 ~ 3.0
+			epWeatherMultiplier = 0.0
 
 	#Fancy World Animations wind-responsive chains and lanterns.
 	[compatibility.fancyWorldAnimations]
@@ -325,6 +407,8 @@
 		# Default: 1.0
 		# Range: 0.0 ~ 5.0
 		windMultiplier = 1.0
+		#Let Living Wind steer Windblown surface waves and adjust their height and speed. Requires both Windblown Wind Integration and waves in Windblown. Underwater plants keep their own current.
+		waterWaves = true
 
 	#Interactive Foliage 2.2.0 GPU grass-sway integration.
 	[compatibility.interactiveFoliage]
@@ -353,6 +437,35 @@
 	[compatibility.supplementaries]
 		#Steer Supplementaries wind vanes using Living Wind's synchronized wind direction and local shelter. The original Supplementaries redstone behavior is unchanged.
 		windVane = true
+
+	#Weather Glass client wind integration.
+	[compatibility.weatherGlass]
+		#Use outdoor wind for rain and sand on glass. Enable Wind in Weather Glass too. Disable here to restore its own providers.
+		enabled = true
+		#Wind response multiplier for Weather Glass.
+		# Default: 1.0
+		# Range: 0.0 ~ 3.0
+		strengthMultiplier = 1.0
+
+	#Elytra Physics client wind integration.
+	[compatibility.elytraPhysics]
+		#Let exposed folded wings sway in wind. Gliding and flight speed are unchanged.
+		enabled = true
+		#Wind response multiplier for Elytra Physics.
+		# Default: 1.0
+		# Range: 0.0 ~ 3.0
+		strengthMultiplier = 1.0
+
+	#Physics Mod client wind integration.
+	[compatibility.physicsMod]
+		#Use Living Wind direction and strength for Physics Mod. Disable to restore its weather settings.
+		enabled = true
+		#Scale Physics Mod wind. Zero stops wind forces.
+		# Default: 1.0
+		# Range: 0.0 ~ 5.0
+		strengthMultiplier = 1.0
+		#Keep Physics Mod's local variations in horizontal force and vertical lift.
+		preserveTurbulence = true
 
 #Client-side wind ambience. Uses the final altitude/shelter-adjusted wind strength.
 [windAudio]
@@ -405,12 +518,16 @@
 	shelterLowCost = false
 	#Account for moving Sable/Aeronautics roofs and walls when fading wind audio around the player. Only checks nearby sub-levels every five active client ticks; requires Sable.
 	sableSublevelShelter = true
-	#Reverse Living Wind bird vane visuals to point downwind instead of toward the wind source. Does not change redstone output or third-party vanes.
+	#Point Living Wind and compatible Supplementaries vanes downwind. Redstone output stays unchanged.
 	windVanePointsDownwind = false
 	#Choose whether Living Wind windmill heads face into the wind or downwind. Visual only; redstone strength is unchanged.
 	windmillPointsDownwind = false
 	#Client-side shelter overrides: modid:block=BLOCKING or PERMEABLE. Empty uses automatic collision detection. Affects visual wind, audio and client-local shelter sampling.
 	shelterBlockOverrides = []
+	#Choose whether the Wind Pointer points into the wind or downwind.
+	windPointerPointsDownwind = false
+	#Give placed pinwheels a small stable random tilt. Wall mounts retain their upward angle.
+	pinwheelRandomTilt = true
 
 #Developer/testing readouts.
 [debug]

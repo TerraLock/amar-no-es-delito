@@ -57,9 +57,6 @@
 			warped_stone = true
 			citrine = true
 
-		[types.stone_type.burnt]
-			sooty_stone = true
-
 		[types.cake.createaddition]
 			chocolate_cake = true
 			honey_cake = true
@@ -136,16 +133,16 @@
 		[types.wood_type.unusualend]
 			chorus_nest = true
 
-		[types.wood_type.burnt]
-			smoldering_bamboo = true
-
-		[types.wood_type.burnt_additions]
-			smoldering_soul = true
-			soul_tempered = true
-
 		[types.wood_type.extradelight]
 			cinnamon = true
 			fruit = true
+
+		[types.wood_type.betterarcheology]
+			rotten = true
+
+		[types.wood_type.minecraft]
+			pale_oak = true
+			poplar = true
 
 		[types.leaves_type.culturaldelights]
 			avocado = true
@@ -175,6 +172,12 @@
 
 		[types.leaves_type.extradelight]
 			cinnamon = true
+
+		[types.leaves_type.minecraft]
+			pale_oak = true
+			red_poplar = true
+			orange_poplar = true
+			yellow_poplar = true
 
 		[entries.stone_type.bits_n_bobs]
 			tile_stairs = true
@@ -297,6 +300,11 @@
 			carved_bricks = true
 			pillar = true
 			brick_lattice = true
+
+		[entries.mud_type.betterarcheology]
+			cracked_brick_stairs = true
+			cracked_bricks = true
+			cracked_brick_slab = true
 
 		[entries.wood_type.another_furniture]
 			flower_box = true
@@ -521,6 +529,9 @@
 			cabinet_with_glass_doors = true
 			bookshelf_with_door = true
 			drawer_with_door = true
+
+		[entries.wood_type.vanillabackport]
+			shelf = true
 
 		[entries.leaves_type.mcwfences]
 			hedge = true

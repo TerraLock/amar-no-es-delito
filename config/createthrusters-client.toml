@@ -39,6 +39,10 @@
 	useThrusterPlumeV2Renderer = true
 	#Use Plume metaball rendering for the active V2 exhaust, including focused ion haze; disabled uses a smooth plume
 	usePlumeMetaballRendering = true
+	#Terrain distance in chunks for camera feeds. Remote feeds stream terrain already loaded around the camera. Higher values use more bandwidth and rendering time. Changes apply to active feeds.
+	# Default: 6
+	# Range: 2 ~ 8
+	cameraFeedRenderDistance = 6
 
 	#Seasonal visual effects
 	[client.seasonal]

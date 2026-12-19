@@ -45,17 +45,17 @@
 	oddities = true
 
 [automation]
-	"Chains Connect Blocks" = true
-	Chute = true
-	"Dispensers Place Blocks" = true
-	"Ender Watcher" = true
-	"Feeding Trough" = true
-	Gravisand = true
-	"Iron Rod" = true
-	"Metal Buttons" = true
-	"Obsidian Plate" = true
-	"Pistons Move Tile Entities" = true
-	"Redstone Randomizer" = true
+	"Chains Connect Blocks" = false
+	Chute = false
+	"Dispensers Place Blocks" = false
+	"Ender Watcher" = false
+	"Feeding Trough" = false
+	Gravisand = false
+	"Iron Rod" = false
+	"Metal Buttons" = false
+	"Obsidian Plate" = false
+	"Pistons Move Tile Entities" = false
+	"Redstone Randomizer" = false
 
 	[automation.dispensers_place_blocks]
 		Blacklist = ["minecraft:water", "minecraft:lava", "minecraft:fire"]
@@ -94,40 +94,40 @@
 		"Delayed Update List" = ["minecraft:dispenser", "minecraft:dropper"]
 
 [building]
-	"Celebratory Lamps" = true
+	"Celebratory Lamps" = false
 	"Compressed Blocks" = true
-	"Duskbound Blocks" = true
+	"Duskbound Blocks" = false
 	"Framed Glass" = true
 	"Glass Item Frame" = true
-	"Gold Bars" = true
-	Grate = true
-	Hedges = true
+	"Gold Bars" = false
+	Grate = false
+	Hedges = false
 	"Hollow Logs" = true
-	"Industrial Palette" = true
-	"Japanese Palette" = true
+	"Industrial Palette" = false
+	"Japanese Palette" = false
 	"Leaf Carpet" = true
-	Midori = true
-	"More Brick Types" = true
-	"More Mud Blocks" = true
+	Midori = false
+	"More Brick Types" = false
+	"More Mud Blocks" = false
 	"More Potted Plants" = true
 	"Nether Brick Fence Gate" = true
-	"Rainbow Lamps" = true
-	"Raw Metal Bricks" = true
-	Rope = true
+	"Rainbow Lamps" = false
+	"Raw Metal Bricks" = false
+	Rope = false
 	"Shear Vines" = true
-	Shingles = true
-	"Soul Sandstone" = true
-	Stools = true
-	"Sturdy Stone" = true
+	Shingles = false
+	"Soul Sandstone" = false
+	Stools = false
+	"Sturdy Stone" = false
 	Thatch = true
 	"Variant Bookshelves" = true
-	"Variant Chests" = true
-	"Variant Furnaces" = true
+	"Variant Chests" = false
+	"Variant Furnaces" = false
 	"Variant Ladders" = true
-	"Vertical Planks" = true
+	"Vertical Planks" = false
 	"Vertical Slabs" = false
 	"Wooden Posts" = true
-	"More Stone Variants" = true
+	"More Stone Variants" = false
 
 	[building.celebratory_lamps]
 		"Light Level" = 15
@@ -272,10 +272,10 @@
 
 [management]
 	"Automatic Tool Restock" = true
-	"Easy Transferring" = true
+	"Easy Transferring" = false
 	"Expanded Item Interactions" = true
 	"Hotbar Changer" = true
-	"Inventory Sorting" = true
+	"Inventory Sorting" = false
 	"Item Sharing" = true
 	"Quick Armor Swapping" = true
 
@@ -330,20 +330,23 @@
 
 [tools]
 	Abacus = true
-	"Ambient Discs" = true
-	"Ancient Tomes" = true
-	"Beacon Redirection" = true
-	"Bottled Cloud" = true
-	"Color Runes" = true
-	"Endermosh Music Disc" = true
-	"Parrot Eggs" = true
-	"Pathfinder Maps" = true
-	Pickarang = true
-	"Seed Pouch" = true
-	"Skull Pikes" = true
+	"Ambient Discs" = false
+	"Ancient Tomes" = false
+	"Beacon Redirection" = false
+	"Bottled Cloud" = false
+	"Color Runes" = false
+	"Endermosh Music Disc" = false
+	"Parrot Eggs" = false
+	"Pathfinder Maps" = false
+	Pickarang = false
+	"Seed Pouch" = false
+	"Skull Pikes" = false
 	"Slime In A Bucket" = true
-	"Torch Arrow" = true
-	Trowel = true
+	"Torch Arrow" = false
+	Trowel = false
+
+	[tools.abacus]
+		"Max Counting Range" = 48
 
 		[tools.abacus.highlight_color]
 			A = 0.4
@@ -509,11 +512,11 @@
 	"Coral On Cactus" = true
 	"Diamond Repair" = true
 	"Double Door Opening" = true
-	"Dragon Scales" = true
+	"Dragon Scales" = false
 	"Dyeable Item Frames" = true
 	Emotes = false
 	"Enhanced Ladders" = true
-	"Glass Shard" = true
+	"Glass Shard" = false
 	"Gold Tools Have Fortune" = true
 	"Grab Chickens" = true
 	"Hoe Harvesting" = true
@@ -524,7 +527,7 @@
 	"Map Washing" = true
 	"More Banner Layers" = true
 	"More Note Block Sounds" = true
-	"More Villagers" = true
+	"More Villagers" = false
 	"No Durability On Cosmetics" = true
 	"Pat The Dogs" = true
 	"Petals On Water" = true
@@ -537,7 +540,7 @@
 	"Shulker Packing" = true
 	"Simple Harvest" = true
 	"Slabs To Blocks" = true
-	"Slimes To Magma Cubes" = true
+	"Slimes To Magma Cubes" = false
 	"Snow Golem Player Heads" = true
 	"Utility Recipes" = true
 	"Vexes Die With Their Masters" = true
@@ -813,6 +816,8 @@
 		#Blocks that stone clusters can replace. If you want to make it so it only replaces in one dimension,
 		#do "block|dimension", as we do for netherrack and end stone by default.
 		"Blocks To Replace" = ["minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:netherrack|minecraft:the_nether", "minecraft:end_stone|minecraft:the_end", "quark:limestone", "quark:jasper", "quark:slate"]
+		#If true, generate hints for JEI based on the config that shows all possible biomes. These may not be 100% accurate if you have unusual configs
+		"Generate Hints" = true
 
 		[world.big_stone_clusters.calcite]
 			Enabled = true
@@ -1184,6 +1189,10 @@
 		#Should a chunk have spikes, how many would the generator try to place
 		"Tries Per Chunk" = 4
 		"Big Spike Spawners" = true
+		#How many blocks deep do the spikes go into the ground
+		"Spike Depth" = 5
+		#The chance for any given Obsidian block in the spike to be Crying Obsidian (1 is 100%, 0 is 0%)
+		"Crying Obsidian Chance" = 0.05
 
 		[world.nether_obsidian_spikes.dimensions]
 			"Is Blacklist" = false
@@ -1351,13 +1360,13 @@
 				"Is Blacklist" = false
 
 [mobs]
-	Crabs = true
-	Forgotten = true
-	Foxhound = true
-	Shiba = true
-	Stonelings = true
-	Toretoise = true
-	Wraith = true
+	Crabs = false
+	Forgotten = false
+	Foxhound = false
+	Shiba = false
+	Stonelings = false
+	Toretoise = false
+	Wraith = false
 
 	[mobs.crabs]
 		"Enable Brewing" = true
@@ -1545,17 +1554,17 @@
 	"Auto Walk Keybind" = true
 	"Back Button Keybind" = true
 	"Buckets Show Inhabitants" = true
-	Camera = true
-	"Chest Searching" = true
+	Camera = false
+	"Chest Searching" = false
 	"Elytra Indicator" = true
-	"Greener Grass" = true
+	"Greener Grass" = false
 	"Improved Tooltips" = true
 	"Long Range Pick Block" = true
-	"Microcrafting Helper" = true
+	"Microcrafting Helper" = false
 	"Soul Candles" = true
-	"Usage Ticker" = true
+	"Usage Ticker" = false
 	"Uses For Curses" = true
-	"Variant Animal Textures" = true
+	"Variant Animal Textures" = false
 	"Wool Shuts Up Minecarts" = true
 
 	[client.auto_walk_keybind]
@@ -1596,7 +1605,7 @@
 
 	[client.improved_tooltips]
 		"Attribute Tooltips" = true
-		"Food Tooltips" = true
+		"Food Tooltips" = false
 		"Shulker Tooltips" = true
 		"Map Tooltips" = true
 		"Enchanting Tooltips" = true
@@ -1884,12 +1893,12 @@
 
 [oddities]
 	Backpack = false
-	Crate = true
-	Magnets = true
-	"Matrix Enchanting" = true
-	Pipes = true
-	"Tiny Potato" = true
-	"Totem Of Holding" = true
+	Crate = false
+	Magnets = false
+	"Matrix Enchanting" = false
+	Pipes = false
+	"Tiny Potato" = false
+	"Totem Of Holding" = false
 
 	[oddities.backpack]
 		#Set this to true to allow the backpacks to be unequipped even with items in them

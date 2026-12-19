@@ -1,13 +1,13 @@
 name = "Living Wind"
-filename = "LivingWind-NeoForge-1.21.1-v1.4.2.jar"
+filename = "LivingWind-NeoForge-1.21.1-v1.5.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b146d92e4526d2433fbc135b077e65c156009e0b"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/gP8Rl27v/versions/CS0av63P/LivingWind-NeoForge-1.21.1-v1.5.1.jar"
+hash-format = "sha512"
+hash = "762e627ff37af7ba99cefb66e4e8d0b8fa601a97da7ddf95be13529c459df6856fe29cd23dd7a048e59bf8bd3db9119f3f042f18f80cec9a20a8f77eff31e8f5"
 
 [update]
-[update.curseforge]
-file-id = 9974590
-project-id = 1743716
+[update.modrinth]
+mod-id = "gP8Rl27v"
+version = "CS0av63P"

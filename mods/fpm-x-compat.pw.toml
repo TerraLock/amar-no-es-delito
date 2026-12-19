@@ -1,0 +1,13 @@
+name = "First Person Model Compat"
+filename = "fpm_x_compat-neoforge-1.2.1+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FQu70XYH/versions/QJKhUegk/fpm_x_compat-neoforge-1.2.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "b68b7a25a56e3159f3070628c529b9e2fda97f733157f15182f43a2938505ce7a0d04390285f4529eb31da227d748a572750c9e17c6b88cf23ad7c82a95e069d"
+
+[update]
+[update.modrinth]
+mod-id = "FQu70XYH"
+version = "QJKhUegk"

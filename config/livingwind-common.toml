@@ -337,7 +337,7 @@
 [createAtmospherics]
 	#Use Living Wind's server-authoritative direction and strength for Create: Atmospherics' wind simulation. Disable to restore its own wind system. Existing independent weather remains intact.
 	enabled = true
-	#Atmospherics wind conversion multiplier. 1.0 maps Living Wind strength 0.5 to about 6 m/s. Wind is capped at 55 m/s. Zero gives calm wind.
+	#Atmospherics wind conversion multiplier. 1.0 maps Living Wind strength 0.5 to about 1.5 m/s. Wind is capped at 13.75 m/s. Zero gives calm wind.
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
 	windMultiplier = 1.0
@@ -413,3 +413,65 @@
 	# Default: 1.0
 	# Range: 0.0 ~ 3.0
 	influence = 1.0
+
+#Optional Cold Sweat wind chill. Disabled by default; only affects exposed survival players.
+[coldSweatWind]
+	#Apply wind chill to Cold Sweat's world temperature. Shelter, water and calm wind eliminate this effect. Independent of Entity Wind.
+	enabled = false
+	#Cooling intensity: 0 disables cooling, 1 is balanced, 3 is triple intensity. Maximum reduction still applies.
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	windChillMultiplier = 1.0
+	#Maximum wind chill in degrees Celsius (temperature difference, not absolute temperature).
+	# Default: 5.0
+	# Range: 0.0 ~ 15.0
+	maxChillCelsius = 5.0
+
+#Immersive Vehicles fixed-wing aircraft.
+[immersiveVehicles]
+	#Apply headwinds and tailwinds to airborne fixed-wing aircraft.
+	enabled = true
+	#Default 1 gives 2% per wind unit. Above 5 rounds to whole steps. Maximum adjustment 30%.
+	# Default: 1.0
+	# Range: 0.0 ~ 15.0
+	windMultiplier = 1.0
+	#Log movement samples and skipped vehicles once every two seconds per vehicle.
+	debugMovement = false
+
+	[blocks.balloons]
+		#Values above 32 can reduce performance when many balloons are visible. Maximum balloons tied to one fence.
+		# Default: 12
+		# Range: 1 ~ 512
+		balloonsPerFence = 12
+		#Balloon bunch spacing. 1.0 uses the compact default.
+		# Default: 1.0
+		# Range: 0.65 ~ 2.46
+		balloonSpacing = 1.0
+		#Additional block IDs that accept balloon tethers.
+		additionalBalloonAnchors = []
+		#Values above 32 can reduce performance when many balloons are visible. Maximum balloons attached to one mob.
+		# Default: 32
+		# Range: 1 ~ 512
+		balloonsPerMob = 32
+		#Lift per balloon in blocks of mob bounding-box volume. Zero makes mob balloons decorative.
+		# Default: 0.12
+		# Range: 0.0 ~ 8.0
+		liftPerBalloon = 0.12
+		#Allow extra balloons to lift mobs off the ground.
+		allowMobAscent = true
+		#Absolute Y where free and mob-tied balloons pop. Free balloons rest against ceilings below this height.
+		# Default: 320
+		# Range: -2048 ~ 4096
+		releasedBalloonPopY = 320
+		projectilesPopBalloons = true
+		#Allow a projectile to continue past a balloon it pops.
+		projectilesPierceBalloons = true
+		#Upward force per fence-tied balloon on a Sable contraption. Zero disables uplift.
+		# Default: 1.2
+		# Range: 0.0 ~ 1000.0
+		contraptionLiftPerBalloon = 1.2
+		#Minimum projectile speed in blocks per tick.
+		# Default: 0.5
+		# Range: 0.0 ~ 32.0
+		minimumPopSpeed = 0.5
+		projectilePopBlacklist = ["minecraft:snowball", "minecraft:ender_pearl", "minecraft:wind_charge", "minecraft:breeze_wind_charge"]
