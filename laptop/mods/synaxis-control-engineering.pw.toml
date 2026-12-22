@@ -1,0 +1,13 @@
+name = "Synaxis:Control Engineering"
+filename = "control_engineering-1.6.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7580a7713cb43f358c2f811ebcccdbe4c8aeaf7d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9883647
+project-id = 1647112

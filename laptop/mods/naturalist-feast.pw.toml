@@ -1,0 +1,13 @@
+name = "Naturalist Feast"
+filename = "naturalist-feast-1.3.2-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e36bfdf04a5dc5f6014612a09ebd4ecf00051ea"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10431743
+project-id = 1778669

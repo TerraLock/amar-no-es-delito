@@ -1,0 +1,51 @@
+[thrustCoreAudio]
+	enabled = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	volume = 1.0
+	#Maximum audible distance in world blocks, subject to client chunk tracking.
+	# Default: 1024.0
+	# Range: 16.0 ~ 2048.0
+	range = 1024.0
+	#Distance in blocks at which the inverse-square-shaped gain is half.
+	# Default: 288.675
+	# Range: 1.0 ~ 4096.0
+	attenuationScale = 288.675
+	doppler = true
+	#Blocks per second used to calculate Doppler pitch.
+	# Default: 343.0
+	# Range: 50.0 ~ 3000.0
+	speedOfSound = 343.0
+	#Maximum number of audible thrust cores on this client.
+	# Default: 8
+	# Range: 1 ~ 16
+	maxSources = 8
+	#Extra newtons beyond the core's afterburner point to reach full afterburner sound.
+	# Default: 500.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	afterburnerRamp = 500.0
+	# Default: 80.0
+	# Range: 0.0 ~ 2048.0
+	midStart = 80.0
+	# Default: 220.0
+	# Range: 0.0 ~ 2048.0
+	midEnd = 220.0
+	# Default: 300.0
+	# Range: 0.0 ~ 2048.0
+	farStart = 300.0
+	# Default: 520.0
+	# Range: 0.0 ~ 2048.0
+	farEnd = 520.0
+	# Default: 1.3
+	# Range: 0.0 ~ 2.0
+	midVolume = 1.3
+	# Default: 1.4
+	# Range: 0.0 ~ 2.0
+	farVolume = 1.4
+	# Default: 0.8
+	# Range: 0.0 ~ 8.0
+	afterburnerVolume = 0.8
+	#Gain above 1 requires the OpenAL Soft gain clamp extension.
+	# Default: 3.0
+	# Range: 0.0 ~ 8.0
+	afterburnerStartVolume = 3.0

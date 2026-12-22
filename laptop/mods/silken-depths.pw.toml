@@ -1,0 +1,13 @@
+name = "Silken Depths"
+filename = "Silken Depths-v1.2.0 - 1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OCsUpxCp/versions/vPR8skF5/Silken%20Depths-v1.2.0%20-%201.21.1.jar"
+hash-format = "sha512"
+hash = "ddead87a21fdd661050551c733a72c9deedae1b0e4598a296184be6adebcca25711d9113faf66a2c404575952291be404b0f13219e19c355474aa640ff4c108c"
+
+[update]
+[update.modrinth]
+mod-id = "OCsUpxCp"
+version = "vPR8skF5"

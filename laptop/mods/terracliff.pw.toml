@@ -1,0 +1,13 @@
+name = "TerraCliff"
+filename = "terracliff-2.0.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/m8Tz7G4A/versions/RKvNZjXg/terracliff-2.0.1-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "1e95447248748494e7e29d44676631e7a489679ac69afe2a95620c0759cfc7a6f1e086e5e38b60141640fba0b51687f2048db23cfa00a3f6751b0d5a23f3c148"
+
+[update]
+[update.modrinth]
+mod-id = "m8Tz7G4A"
+version = "RKvNZjXg"

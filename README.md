@@ -17,6 +17,13 @@ updates it for you; you never need to download anything from here by hand.
 The first launch downloads the whole pack (about 750 MB), so it takes a few minutes. After that, every
 launch quickly checks for updates and installs only what changed, then starts the game.
 
+### Laptop edition
+
+Playing on a weak Linux laptop? Ask TerraLock for **`Amar no es delito (laptop).zip`** instead. It is the same
+pack with the same mods (it joins the same servers), with lighter defaults: fewer rain particles, cheaper
+sound and entity culling settings, a shorter simulation distance in singleplayer, no Streams Reflowing in new
+singleplayer worlds, and 7 GB of memory (meant for 16 GB laptops). It installs from `laptop/pack.toml`.
+
 ### Memory
 
 The instance is set to **6 GB**. Your PC should have at least 8 GB of RAM. To change it:
@@ -32,5 +39,7 @@ The instance is set to **6 GB**. Your PC should have at least 8 GB of RAM. To ch
 
 ## For the maintainer
 
-Patches are published from the Prism instance with
-`~/aero-test-server/tools/pack/publish.sh "what changed"`.
+Patches are published from the Prism instances with
+`~/aero-test-server/tools/pack/publish.sh "what changed"`: the normal edition (repo root) from
+"Amar no es delito", the laptop edition (`laptop/`) from "Amar no es delito (laptop)". Both must have the
+same mods; only client-only mods may differ.

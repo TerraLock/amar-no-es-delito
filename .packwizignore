@@ -6,3 +6,5 @@ LICENSE
 prism-instance/
 server/
 licenses/
+# the laptop edition is its own pack (laptop/pack.toml)
+laptop/

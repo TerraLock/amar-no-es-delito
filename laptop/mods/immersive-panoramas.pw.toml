@@ -1,0 +1,13 @@
+name = "Immersive Panoramas"
+filename = "immersivepanoramas-neoforge-1.2-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/U4f1Udr7/versions/1ceHyUak/immersivepanoramas-neoforge-1.2-1.21.1.jar"
+hash-format = "sha512"
+hash = "698e3c14f4f24a411c34da3141218945a592b557d0c3108ad05680f123be7b08067ccaa9558f1d0bfee4031a451e830cc256bb115cf91503c9301221c9a0da72"
+
+[update]
+[update.modrinth]
+mod-id = "U4f1Udr7"
+version = "1ceHyUak"

@@ -1,0 +1,7 @@
+#The default difficulty selected for newly created worlds.
+#Allowed Values: PEACEFUL, EASY, NORMAL, HARD
+defaultDifficulty = "NORMAL"
+#Resource pack IDs to have enabled by default on the first run.
+defaultResourcePacks = ["mod/crittersandcompanions:resourcepacks/friendlyart", "vanilla", "mod_resources", "file/Aero Sky Layers", "fabric", "moonlight:merged_pack", "netherexp:jne_retextures", "mod/culturaldelights:resourcepacks/supplementaries", "mod/sound_physics_remastered:resourcepacks/amplified_aeronautics_propellers", "mod/sound_physics_remastered:resourcepacks/create_train_long_range", "file/ImmersiveResprites-1.1.zip", "file/VARIATED BLOCK.zip", "file/Fluid & Foolish 1.0.1.zip", "mod/cullleaves:resourcepacks/smartleaves", "file/Better-Leaves-9.6.zip", "file/§6Immersive§8_§6Interfaces§8.zip", "file/§6Immersive_Interfaces_Modded.zip", "loconautics_color_variants_assets", "mod/loconautics:resourcepacks/casing_tooltip"]
+#Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?
+lockDifficulty = false

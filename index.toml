@@ -1471,11 +1471,11 @@ hash = "8a891efaf0175789e3fd27d33fc645608e2cb68b0264f016903a9af01c643f59"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "5ae9c68e796d740ad673b6ece3c3f56b623b684eb95010251c4761ce2707212e"
+hash = "b12ede2ed3cebb0016036a01083a27a5665aec856f4463f1fff474973a0f76c3"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "a4cd42620c4ae87a244a1616b638dbd7bacc43571b53cde0b4fdfcf8339eb8e6"
+hash = "3f1b6a434b82a06e217f90cbb32902e703731b691f3ccf45b68964bb32f10162"
 
 [[files]]
 file = "config/deployer-client.toml"
@@ -1656,7 +1656,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "d527c3a2204a4521dfbd6933fa99ec93f40f7c66607525f5d4a5591f677cda0e"
+hash = "a38bafb98944b876f4980b6aec3d374646c1d4aa79c186020af12e10978de28e"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1932,7 +1932,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "b09cfb72ed013199a74d8a5603dcb1a7335b2071a3f78e47cbfffa19ca28e05c"
+hash = "68abca7e8744f70af7153e5c817f0ad57004e23ea1ebf2bde4790abdbed2f983"
 preserve = true
 
 [[files]]
@@ -2040,10 +2040,6 @@ file = "config/kaleidoscope_end.jsonc"
 hash = "109e99a19e5302d66765347af6110aa0c702854c1fa3aa3c77e441f66e045a0b"
 
 [[files]]
-file = "config/kaleidoscope_grilling-common.toml"
-hash = "17fd85275b7a4b01bb711795f32f86c7e702e71061a5fd0c48b9b354cc3e5e8e"
-
-[[files]]
 file = "config/kaleidoscope_lib-client.toml"
 hash = "3a0604b98eb29f13fb4571678b6ee12294eeb27adabcb7e115694869b8aa77d2"
 
@@ -2137,7 +2133,7 @@ hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 
 [[files]]
 file = "config/livingwind-client.toml"
-hash = "8c4149ceb0ce3c43ce45e3a7c84b0cd8d082849d48e7717246a7b42a3d191de8"
+hash = "e3c1361d787dc2443681d2b773ddd766d89c589a41cc74716de055bf5ac8c6d3"
 
 [[files]]
 file = "config/livingwind-common.toml"
@@ -2268,10 +2264,6 @@ file = "config/netherexp-startup.toml"
 hash = "344fedb56e5845659677f5071114034fd13aef6dd08b940991c9bd774d4235db"
 
 [[files]]
-file = "config/notenoughanimations.json"
-hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
-
-[[files]]
 file = "config/ntgl-client.toml"
 hash = "6d23ddf86ec4ba026c23c27573dc1de9a5756e554ed1d0fc7326127d1045acc9"
 
@@ -2314,11 +2306,15 @@ hash = "9f3b2262b3f90498e90aa61240c4e7a6d03b32f2350067212fb8b969ba5d7950"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "d0477f2ff97bcb52695abf49537b545810cd79ae2b087bc32ff75a0324d4a939"
+hash = "51b61cc53a8d0649ecbafaf0a13659e69847090a0166914eb873d292deb3c12f"
 
 [[files]]
 file = "config/particlerain/config.json"
-hash = "46dc7161caf52922f533a6ca1c6ce3f48e1c473bdc1eb034a39afb4496ee0f1e"
+hash = "fa5bf8836fa93465c14a191f09c42953146caaee74d579906069aab9c1cc97bd"
+
+[[files]]
+file = "config/particlerain/particles.json"
+hash = "1eaf0b7e4caa07bd75ea609430f34169712893bfbe58116ba8fdcc05461987d3"
 
 [[files]]
 file = "config/paxi-neoforge-1_21.toml"
@@ -2577,10 +2573,6 @@ hash = "a954732e7e76d5cccb62ed88cdeee38018f22679d39c3b4727581551fa4da02b"
 [[files]]
 file = "config/recipeessentials.json"
 hash = "0367df0389916f88d18b85549718e008ae9010e809414e555378f64fd0e6fcee"
-
-[[files]]
-file = "config/relics.yaml"
-hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
 
 [[files]]
 file = "config/resourceful-config-web.json"
@@ -2872,7 +2864,7 @@ hash = "2dd8f247eb461ab94683e87e466c1bea3d2c12ebb318eb9a26252a44a874d77f"
 
 [[files]]
 file = "config/streamsreflowing.properties"
-hash = "5c24d6f9de2fe392cc43942bc5d43c7a78bbff54319a74f758d9b1bb64c8f9c1"
+hash = "74e6b47cf47654e6ce575c6e087059d2fee8dbd728edf99fc1f9171ba7c34e93"
 
 [[files]]
 file = "config/streamsreflowing/bank_features/.guide_version"
@@ -2964,7 +2956,7 @@ hash = "0e280c762629195ae55807f24eb6c9654f8cf760ee7bf4f266fde2a606c2f275"
 
 [[files]]
 file = "config/structurify.json"
-hash = "08206138751adcc41f8d72bf7a5969a48af6be26c123bf3322971fb5329cd4f3"
+hash = "cfd1b4edc78532a3818e979925403075d75e71722e601193e4a86eb22454d9a4"
 
 [[files]]
 file = "config/submarine_hull.json"
@@ -3131,7 +3123,7 @@ hash = "f27c5c8a3531e8d52110ac97dcb6eb2abce6ba6229fd5ee977e08a6ac0915628"
 
 [[files]]
 file = "config/weatherglass.properties"
-hash = "0bfe24f12932513dee14801b25fc75052b55080fa72e5acc885a4fe8261a07cb"
+hash = "d6cbbe78cdf12e531d641f8adf64cc01acc536ab32d6ee2f6c6381c51feccaac"
 
 [[files]]
 file = "config/windy-config.json"
@@ -3373,6 +3365,10 @@ hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
 metafile = true
 
 [[files]]
+file = "mods/amar_fixes-1.2.0.jar"
+hash = "4e4b20f908be023d7e795ba57770484774876cf71ad0a48bbe3cabb6db2aee6d"
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
 metafile = true
@@ -3474,7 +3470,7 @@ metafile = true
 
 [[files]]
 file = "mods/bits-n-tracks-ce.pw.toml"
-hash = "3b5c546592963989218444dd3538794d6fc4c5ae5be29cbcc948a591189b063c"
+hash = "708b2f3c63849e62050b8d5eb3d26a1ece40cf67adcac9323facc5761c75a44f"
 metafile = true
 
 [[files]]
@@ -3825,6 +3821,11 @@ metafile = true
 [[files]]
 file = "mods/create-frogport-reworked.pw.toml"
 hash = "469da9fe2ba890f64b9e140c180958f8038ef2f170ac3c4ec883113c5167e642"
+metafile = true
+
+[[files]]
+file = "mods/create-horns-n-whistles.pw.toml"
+hash = "1936fa6a51caac3b16fd9393029089cbd582a6cef5c8d33ac322b3bc71e50e72"
 metafile = true
 
 [[files]]
@@ -4498,11 +4499,6 @@ hash = "722118f0e7dc28d76355b922f5d6538fe4ed4c52c7848727c7351da9e02820b1"
 metafile = true
 
 [[files]]
-file = "mods/kaleidoscope-grilling.pw.toml"
-hash = "3bc6e8ec6b660e202dc7da950e131c0dee4a1997edddc8ed5e301055ee7ab553"
-metafile = true
-
-[[files]]
 file = "mods/kaleidoscope-nether.pw.toml"
 hash = "31137d752db74259eb89263af4b7813eda65da7d66ee589e9b925a67c6902aef"
 metafile = true
@@ -4579,16 +4575,6 @@ metafile = true
 [[files]]
 file = "mods/lexiconfig.pw.toml"
 hash = "1bdd094dd87876c1dddad59402c13294a3b9efd2362773dcec0b012682378cd9"
-metafile = true
-
-[[files]]
-file = "mods/linear-bearing.pw.toml"
-hash = "e92248ff7e47d94175ee315550946858967e9f1076653468a1d10a6aa53a4d82"
-metafile = true
-
-[[files]]
-file = "mods/linear-bearings-fix.pw.toml"
-hash = "210e07b6cd9ef4bbd7bb6327f5c1903f2075a684240cc4f7a629d4afe73fa4e6"
 metafile = true
 
 [[files]]
@@ -4802,11 +4788,6 @@ hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
 metafile = true
 
 [[files]]
-file = "mods/not-enough-animations.pw.toml"
-hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
-metafile = true
-
-[[files]]
 file = "mods/ntgl.pw.toml"
 hash = "7932fbacc370edc6fd2577784800fd3d8baf7ceffa7d8ef0ac927ec13a62f16a"
 metafile = true
@@ -4964,11 +4945,6 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
-metafile = true
-
-[[files]]
-file = "mods/relics-mod.pw.toml"
-hash = "bf76462e89d222fb81b567e3fff12a4a11f90731634b8e37f5178571e892f5fb"
 metafile = true
 
 [[files]]

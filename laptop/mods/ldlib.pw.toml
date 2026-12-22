@@ -1,0 +1,13 @@
+name = "LDLib"
+filename = "ldlib2-neoforge-1.21.1-2.2.51-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B1CBVXHX/versions/DrfVVKAZ/ldlib2-neoforge-1.21.1-2.2.51-all.jar"
+hash-format = "sha512"
+hash = "2561c1872635197914319bbf9afa1384aa8cfba862a70ad2945f689543faa697ad30308c31d7e939993698efd2315937881a39892fdd7f73b73ce55cf543df00"
+
+[update]
+[update.modrinth]
+mod-id = "B1CBVXHX"
+version = "DrfVVKAZ"

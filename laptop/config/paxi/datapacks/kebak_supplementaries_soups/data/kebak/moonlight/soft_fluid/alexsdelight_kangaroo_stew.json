@@ -1,0 +1,29 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "alexsdelight"
+  },
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "supplementaries"
+  }
+ ],
+ "color": "#95491d",
+ "containers": [
+  {
+   "filled": [
+    "alexsdelight:kangaroo_stew"
+   ],
+   "empty": "minecraft:bowl",
+   "capacity": "BOWL"
+  }
+ ],
+ "food": {
+  "divider": "BOWL",
+  "item": "alexsdelight:kangaroo_stew"
+ },
+ "still_texture": "moonlight:block/soft_fluids/soup_liquid",
+ "flowing_texture": "moonlight:block/soft_fluids/potion_flow",
+ "translation_key": "item.alexsdelight.kangaroo_stew"
+}

@@ -1,0 +1,5645 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "another_furniture:acacia_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:bamboo_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:birch_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:black_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:blue_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:brown_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:cherry_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:crimson_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:cyan_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:dark_oak_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:gray_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:green_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:jungle_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:light_blue_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:light_gray_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:lime_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:magenta_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:mangrove_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:oak_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:orange_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:pink_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:purple_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:red_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:spruce_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:warped_shutter",
+   "required": false
+  },
+  {
+   "id": "another_furniture:white_curtain",
+   "required": false
+  },
+  {
+   "id": "another_furniture:yellow_curtain",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:lightbulb",
+   "required": false
+  },
+  {
+   "id": "corn_delight:nachos_block",
+   "required": false
+  },
+  {
+   "id": "corn_delight:popcorn_box",
+   "required": false
+  },
+  {
+   "id": "createaddition:chocolate_cake",
+   "required": false
+  },
+  {
+   "id": "createaddition:honey_cake",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:butterscotch_cinnamon_pie",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:eggplant_parmesan_block",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:exotic_roll_medley",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:rustic_loaf",
+   "required": false
+  },
+  {
+   "id": "darkerdepths:glowshroom_lantern",
+   "required": false
+  },
+  {
+   "id": "darkerdepths:void_soul_torch",
+   "required": false
+  },
+  {
+   "id": "darkerdepths:wall_void_soul_torch",
+   "required": false
+  },
+  {
+   "id": "ends_delight:chorus_fruit_pie",
+   "required": false
+  },
+  {
+   "id": "ends_delight:dragon_leg_with_sauce_block",
+   "required": false
+  },
+  {
+   "id": "ends_delight:dragon_meat_stew_block",
+   "required": false
+  },
+  {
+   "id": "ends_delight:grilled_shulker_block",
+   "required": false
+  },
+  {
+   "id": "ends_delight:steamed_dragon_egg_block",
+   "required": false
+  },
+  {
+   "id": "expandeddelight:cheese_wheel",
+   "required": false
+  },
+  {
+   "id": "expandeddelight:cranberry_cobbler",
+   "required": false
+  },
+  {
+   "id": "expandeddelight:goat_cheese_wheel",
+   "required": false
+  },
+  {
+   "id": "expandeddelight:honeyed_goat_cheese_tart",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:fig_pudding",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mangosteen_cake",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pineapple_fried_rice",
+   "required": false
+  },
+  {
+   "id": "handcrafted:bear_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:berry_jam_jar",
+   "required": false
+  },
+  {
+   "id": "handcrafted:black_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blaze_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_glazed_medium_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_glazed_thick_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_glazed_thin_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_glazed_wide_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_plate",
+   "required": false
+  },
+  {
+   "id": "handcrafted:brown_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:cyan_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:fox_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:goat_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:golden_medium_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:golden_thick_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:golden_thin_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:golden_wide_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:gray_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:green_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:light_blue_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:light_gray_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:lime_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:magenta_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:orange_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:phantom_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:pink_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:pufferfish_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:purple_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:red_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:salmon_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:silverfish_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:skeleton_horse_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:spider_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:stackable_book",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_medium_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_thick_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_thin_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:terracotta_wide_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:tropical_fish_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_glazed_medium_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_glazed_thick_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_glazed_thin_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_glazed_wide_pot",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_plate",
+   "required": false
+  },
+  {
+   "id": "handcrafted:wither_skeleton_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:wolf_trophy",
+   "required": false
+  },
+  {
+   "id": "handcrafted:wood_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:wood_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:wood_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:wood_plate",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_cushion",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_plate",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:honey_glazed_hogham_block",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:lightspores_cheesecake",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:nightspores_cheesecake",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:wisp_pie",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:apple_platter",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:bamboo_tray",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:bamboo_tube_rice",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:baozi_plate",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:barley_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:berry_platter",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:biluochun",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:blaze_lamb_chop",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:braised_pork_ribs",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:brown_mushroom_pot_soup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:buddha_jumps_over_the_wall",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:butter_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_apple_skewer_side",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_apple_skewer_upright",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_caterpillar_skewer_side",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_caterpillar_skewer_upright",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_chorus_fruit_skewer_side",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_chorus_fruit_skewer_upright",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_glow_berry_skewer_side",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_glow_berry_skewer_upright",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_potato",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_sweet_berry_skewer_side",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:candied_sweet_berry_skewer_upright",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:chili_ristra",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:chopping_board",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:chorus_fried_egg",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:chorus_fruit_platter",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:clay_pot_milk_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:cold_cut_ham_slices",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:cold_roasted_meat",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:cold_style_sashimi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:crimson_fungus_pot_soup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:crystal_lamb_chop",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:dark_cuisine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:desert_style_sashimi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:dongpo_pork",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:dough_drop_soup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:empty_cup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:enamel_basin",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:end_style_sashimi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:flower_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:fondant_pie",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:fondant_spider_eye",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:four_joy_meatball_soup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:fried_caterpillar",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:fried_spring_roll",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:frost_lamb_chop",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:fruit_basket",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:golden_salad",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:mystery_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:nether_style_sashimi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:numbing_spicy_chicken",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:oil_splashed_fish",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:oolong",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:pan_seared_knight_steak",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:qingtuan_plate",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:recipe_block",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:red_lantern",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:red_mushroom_pot_soup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:sakura_fubuki",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:shengjian_mantou_plate",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:slime_ball_meal",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:spicy_blood_stew",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:spicy_chicken",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:spicy_rabbit_head",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:stargazy_pie",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:sticky_candy_plate",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:sticky_rice_cake_plate",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:strung_mushrooms",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:stuffed_tiger_skin_pepper",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:suspicious_stir_fry",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:sweet_and_sour_ender_pearls",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:teapot",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:tieguanyin",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:tomato_platter",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:tundra_style_sashimi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:warped_fungus_pot_soup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:watermelon_platter",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_cookery:zongzi_plate",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:abyss",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:abyssal_porter",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:aurora",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:beeswax_honey_wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:black_bone_lafite",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:blaze_martell",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:blazing_sun",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:blood_moon",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:bocchi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:budweiser_beer",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:cave_glowbrew",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:chorus_cognac",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:crimson_crescendo",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:dawnlight_dew",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:dead_end_spittle",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:deep_freeze",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:divinity",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:doll_001",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:doll_002",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:doll_003",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:doll_004",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:doll_005",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:draconic_blood_wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:dragons_breath_brandy",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:druids_secret_brew",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:eclipse",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:embereye",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:end_starlight",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:ethereal_noble",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:fanta",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:forgotten_margarita",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:frostvein_beastblood",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:giants_hymn",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:gingerbread_warmer",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:goblins_stash",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:gravitite_drunk",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:healing_elixir",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:honeythorn_mead",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:lunar_eclipse",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:magma_royal_salute",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:moorglow_birds_song",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:pepsi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:perennial_frost",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:phantom_dream_bubble",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:pollen_nectar",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:pop_can",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:rangers_satchel",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:royal_honey_brew",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:silent_sherry",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:snakeskin_liqueur",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:sprite",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:stagcall_monsoon",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:star_trail",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_block_bedrock",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_block_command",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_bee",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_chicken",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_black",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_blue",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_brown",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_cyan",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_gray",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_green",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_light_blue",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_light_gray",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_lime",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_magenta",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_orange",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_pink",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_purple",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_red",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_white",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_shulker_yellow",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:string_lights_entity_slime",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:sweet_crystal_honey",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:swet_fizz",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:thornheart",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:unbound_skyborn",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:wart_hennessy",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_dim_wine:wind_trace",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:custom_doll",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_0",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_1",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_10",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_100",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_101",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_102",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_103",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_104",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_105",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_106",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_107",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_108",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_109",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_11",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_110",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_111",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_112",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_113",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_114",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_115",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_116",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_117",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_118",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_119",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_12",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_120",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_121",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_122",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_123",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_124",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_125",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_126",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_127",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_128",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_129",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_13",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_130",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_131",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_132",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_133",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_134",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_135",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_136",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_137",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_138",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_139",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_14",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_140",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_141",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_142",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_143",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_144",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_145",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_146",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_147",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_148",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_149",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_15",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_150",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_151",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_152",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_153",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_154",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_155",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_156",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_157",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_158",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_159",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_16",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_160",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_161",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_162",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_163",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_164",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_165",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_166",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_167",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_168",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_169",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_17",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_170",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_171",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_172",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_173",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_174",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_175",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_176",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_177",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_178",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_179",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_18",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_180",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_181",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_182",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_183",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_184",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_185",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_186",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_187",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_188",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_189",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_19",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_190",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_191",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_192",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_193",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_194",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_195",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_196",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_197",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_198",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_199",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_2",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_20",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_200",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_201",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_202",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_203",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_204",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_205",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_206",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_207",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_208",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_209",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_21",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_210",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_211",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_212",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_213",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_214",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_215",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_216",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_217",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_218",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_219",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_22",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_220",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_221",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_222",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_223",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_224",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_225",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_226",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_227",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_228",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_229",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_23",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_230",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_231",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_232",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_233",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_234",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_235",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_236",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_237",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_238",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_239",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_24",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_240",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_241",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_242",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_243",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_244",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_245",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_246",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_247",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_248",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_249",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_25",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_250",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_251",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_252",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_253",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_254",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_255",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_256",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_257",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_258",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_259",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_26",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_260",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_261",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_262",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_263",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_264",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_265",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_266",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_267",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_268",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_269",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_27",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_270",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_271",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_272",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_273",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_274",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_275",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_276",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_277",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_278",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_279",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_28",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_280",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_281",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_282",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_283",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_284",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_285",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_286",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_287",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_288",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_289",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_29",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_290",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_291",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_292",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_293",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_294",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_295",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_296",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_297",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_298",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_299",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_3",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_30",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_300",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_301",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_302",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_303",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_304",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_305",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_306",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_307",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_308",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_309",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_31",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_310",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_311",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_312",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_313",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_314",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_315",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_316",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_317",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_318",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_319",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_32",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_320",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_321",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_322",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_323",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_324",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_325",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_326",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_327",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_328",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_329",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_33",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_330",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_331",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_332",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_333",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_334",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_335",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_336",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_337",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_338",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_339",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_34",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_340",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_341",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_342",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_343",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_344",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_345",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_346",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_347",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_348",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_349",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_35",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_350",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_351",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_352",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_353",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_354",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_355",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_356",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_357",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_358",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_359",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_36",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_360",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_361",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_362",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_363",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_364",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_365",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_366",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_367",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_368",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_369",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_37",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_370",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_371",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_372",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_373",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_374",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_375",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_376",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_377",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_378",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_379",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_38",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_380",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_381",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_382",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_383",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_384",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_385",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_386",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_387",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_388",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_389",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_39",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_390",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_391",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_392",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_393",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_394",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_395",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_396",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_397",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_398",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_399",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_4",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_40",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_400",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_401",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_402",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_403",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_404",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_405",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_406",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_407",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_408",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_409",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_41",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_410",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_411",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_412",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_413",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_414",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_415",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_416",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_417",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_418",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_419",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_42",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_420",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_421",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_422",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_423",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_424",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_425",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_426",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_427",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_428",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_429",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_43",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_430",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_431",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_432",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_433",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_434",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_435",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_436",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_437",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_438",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_439",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_44",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_440",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_441",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_442",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_443",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_444",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_445",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_446",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_447",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_448",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_449",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_45",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_450",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_451",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_452",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_453",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_454",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_455",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_456",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_457",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_458",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_459",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_46",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_460",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_461",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_462",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_463",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_464",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_465",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_466",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_467",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_468",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_469",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_47",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_470",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_471",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_472",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_473",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_474",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_475",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_476",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_477",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_478",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_479",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_48",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_480",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_481",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_482",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_483",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_484",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_485",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_486",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_487",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_488",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_489",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_49",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_490",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_491",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_492",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_493",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_494",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_495",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_496",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_497",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_498",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_499",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_5",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_50",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_500",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_501",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_502",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_503",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_504",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_505",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_506",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_507",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_508",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_509",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_51",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_510",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_511",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_512",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_513",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_514",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_515",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_516",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_517",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_518",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_519",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_52",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_520",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_521",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_522",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_523",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_524",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_525",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_526",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_527",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_528",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_529",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_53",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_530",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_531",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_532",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_533",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_534",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_535",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_536",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_537",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_538",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_539",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_54",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_540",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_541",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_542",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_543",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_544",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_545",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_546",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_547",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_548",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_549",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_55",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_550",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_551",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_552",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_553",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_554",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_555",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_556",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_557",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_558",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_559",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_56",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_560",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_561",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_562",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_563",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_564",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_565",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_566",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_567",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_568",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_569",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_57",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_570",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_571",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_572",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_573",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_574",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_575",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_576",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_577",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_578",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_579",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_58",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_580",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_581",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_582",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_583",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_584",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_585",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_586",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_587",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_588",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_589",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_59",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_590",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_591",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_592",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_593",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_594",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_595",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_596",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_597",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_598",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_599",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_6",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_60",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_600",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_601",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_602",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_603",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_604",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_605",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_606",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_607",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_608",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_609",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_61",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_610",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_611",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_612",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_613",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_614",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_615",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_616",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_617",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_618",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_619",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_62",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_620",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_621",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_622",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_623",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_624",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_625",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_626",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_627",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_628",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_629",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_63",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_630",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_631",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_632",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_633",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_634",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_635",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_636",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_637",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_638",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_639",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_64",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_640",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_641",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_642",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_643",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_644",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_645",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_646",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_647",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_648",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_649",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_65",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_650",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_651",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_652",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_653",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_654",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_655",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_656",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_657",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_658",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_659",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_66",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_660",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_661",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_662",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_663",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_664",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_665",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_666",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_667",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_668",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_669",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_67",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_670",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_671",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_672",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_673",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_674",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_675",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_676",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_677",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_678",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_679",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_68",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_680",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_681",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_682",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_683",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_684",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_685",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_686",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_687",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_688",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_689",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_69",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_690",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_691",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_692",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_693",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_694",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_695",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_696",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_697",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_698",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_699",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_7",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_70",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_700",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_701",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_702",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_703",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_704",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_705",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_706",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_707",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_708",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_709",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_71",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_710",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_711",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_712",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_713",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_714",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_715",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_716",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_717",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_718",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_719",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_72",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_720",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_721",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_722",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_73",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_74",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_75",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_76",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_77",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_78",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_79",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_8",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_80",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_81",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_82",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_83",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_84",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_85",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_86",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_87",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_88",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_89",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_9",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_90",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_91",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_92",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_93",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_94",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_95",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_96",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_97",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_98",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll:doll_99",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_doll_workshop:player_doll",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:chorus_flower_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:dark_dragon_egg_stew",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:dark_dragon_steak",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:dragon_egg_custard",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:dragon_egg_ice_cream",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:dragon_egg_shell",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:dragon_head_with_sauce",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:end_caterpillar_sashimi",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:end_salad",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:ender_dragon_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:ender_mint_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:optic_nerve_sweet_and_sour_pork",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:void_mutton_steak",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_end:void_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_grilling:skewer_plate",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_grilling:skewer_recipe",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:bmt_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:braised_lion_head",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:braised_pork_rice",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:cha_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:chen_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:corn_carrot_pork_rib_soup",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:diamond_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_0",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_1",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_10",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_11",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_12",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_2",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_3",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_4",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_5",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_6",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_7",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_8",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:doll_9",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:dream_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:rabbit_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:smile_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:soul_brandy",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:soul_lamb_chop",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:soul_lamb_chop_block",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_nether:warped_conny",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:bfxm_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:bloody_mary",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:bmt_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:brandy",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:brass_heart",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:butterfly_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:carignan",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:catnip_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:ch_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:cha_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:champagne",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:chen_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:cr019_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:david_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:depth_charge",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:dragon_breath_bottle",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:dream_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:emerald",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:empty_bottle",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:empty_glassware",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:father_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:firefly_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:ginkgo_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:girl_with_pearl_earring_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:glowflower_brew",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:godfather",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:grasshopper",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:great_wave_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:honey_bottle",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:honey_wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:ice_wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:luminous_bride",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:madame_shexiang",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:master_marisa_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:miners_star",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:mojito",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:mona_lisa_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:mondrian_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:mother_snow",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:mystery_cocktail",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:nether_special",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:pine_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:plum_wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:polaris_sweet_white",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:potion_bottle",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:qxxy_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:rabbit_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:red_queen",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:riesling_dry_white",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:rum",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:sakura_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:sakura_wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:screwdriver",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:sculk_special",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:shaker",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:sherry",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:signature_cocktail",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:snow_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:son_of_man_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:spore_incense",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:starry_night_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_black",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_blue",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_brown",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_colorless",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_cyan",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_gray",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_green",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_light_blue",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_light_gray",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_lime",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_magenta",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_orange",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_pink",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_purple",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_red",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_white",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:string_lights_yellow",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:sunset_glow",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:sweet_berry_wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:tartaric_acid_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:unknown_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:van_gogh_self_portrait_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:vodka",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:water_bottle",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:watermelon_juice",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:whiskey",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:white_lady",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:wine",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:xp_bottle",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_tavern:ysbb_painting",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:absolut_vodka",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:around_the_world",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:bacardi_carta_blanca",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:bamboo_leaf_green_liquor",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:bombay_sapphire_gin",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:cool_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:dassai",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:doll_0",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:doll_1",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:doll_2",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:doll_3",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:doll_4",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:doll_5",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:gin_tonic",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:highball",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:ice_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:jack_daniel",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:jerk",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:johnnie_walker",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:kwas_chlebowy",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:lafite_1982",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:long_island_iced_tea",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:maotai",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:pina_colada",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:pine_colada",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:shrimp_cocktail",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:skyy_vodka",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:smirnoff_red_vodka",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:sour_plum",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:spiryt_vodka",
+   "required": false
+  },
+  {
+   "id": "kaleidoscope_world_liquor:strongbow",
+   "required": false
+  },
+  {
+   "id": "mcwlights:bell_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:bell_wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:black_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:blue_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:brown_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:chain_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:chain_wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_double_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_low_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_small_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_triple_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:copper_wall_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:covered_garden_light",
+   "required": false
+  },
+  {
+   "id": "mcwlights:covered_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:covered_wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:cross_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:cross_wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:cyan_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:festive_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:festive_wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:framed_torch",
+   "required": false
+  },
+  {
+   "id": "mcwlights:garden_light",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_double_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_low_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_small_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_triple_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:golden_wall_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:gray_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:green_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_double_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_framed_torch",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_low_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_small_chandelier",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_triple_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:iron_wall_candle_holder",
+   "required": false
+  },
+  {
+   "id": "mcwlights:lava_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:light_blue_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:light_gray_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:lime_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:magenta_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:orange_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:pink_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:purple_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:red_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:reinforced_torch",
+   "required": false
+  },
+  {
+   "id": "mcwlights:round_garden_light",
+   "required": false
+  },
+  {
+   "id": "mcwlights:rustic_torch",
+   "required": false
+  },
+  {
+   "id": "mcwlights:square_wall_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:striped_garden_light",
+   "required": false
+  },
+  {
+   "id": "mcwlights:striped_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:striped_wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:tavern_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:tavern_wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:thin_garden_light",
+   "required": false
+  },
+  {
+   "id": "mcwlights:tower_garden_light",
+   "required": false
+  },
+  {
+   "id": "mcwlights:upgraded_torch",
+   "required": false
+  },
+  {
+   "id": "mcwlights:wall_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:wall_lantern",
+   "required": false
+  },
+  {
+   "id": "mcwlights:white_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwlights:yellow_paper_lamp",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:acacia_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:andesite_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:birch_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:blackstone_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:brick_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:cherry_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:cobbled_deepslate_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:cobblestone_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:crimson_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:dark_oak_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:deepslate_brick_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:diorite_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:granite_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:jungle_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:mangrove_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:mossy_cobblestone_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:mossy_stone_brick_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:mud_brick_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:nether_brick_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:oak_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:prismarine_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:quartz_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:red_nether_brick_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:red_sandstone_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:sandstone_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:spruce_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:stone_brick_railing",
+   "required": false
+  },
+  {
+   "id": "mcwstairs:warped_railing",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:acacia_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:acacia_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:acacia_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:andesite_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:bamboo_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:birch_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:birch_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:birch_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:black_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:blue_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:brown_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:cherry_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:cherry_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:cherry_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:crimson_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:crimson_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:crimson_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:cyan_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:dark_oak_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:dark_oak_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:dark_oak_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:diorite_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:golden_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:granite_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:gray_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:green_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:iron_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:jungle_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:jungle_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:jungle_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:light_blue_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:light_gray_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:lime_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:magenta_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:mangrove_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:mangrove_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:mangrove_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:metal_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:oak_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:oak_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:oak_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:orange_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:pink_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:purple_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:red_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:spruce_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:spruce_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:spruce_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:warped_curtain_rod",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:warped_louvered_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:warped_shutter",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:white_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:yellow_curtain",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:bread_loaf_block",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:cold_striderloaf_block",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:ghasta_with_cream_block",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:magma_cake_block",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:striderloaf_block",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:stuffed_hoglin",
+   "required": false
+  },
+  {
+   "id": "naturalistfeast:grand_souffle",
+   "required": false
+  },
+  {
+   "id": "naturalistfeast:peking_duck",
+   "required": false
+  },
+  {
+   "id": "naturalistfeast:pirates_stew",
+   "required": false
+  },
+  {
+   "id": "naturalistfeast:pirates_stew_pot",
+   "required": false
+  },
+  {
+   "id": "naturalistfeast:roasted_mammoth",
+   "required": false
+  },
+  {
+   "id": "naturalistfeast:roasted_venison_shank",
+   "required": false
+  },
+  {
+   "id": "netherexp:skeleton_skull_candle",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_candle",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_skeleton_skull_candle",
+   "required": false
+  },
+  {
+   "id": "netherexp:treacherous_candle",
+   "required": false
+  },
+  {
+   "id": "netherexp:treacherous_lantern",
+   "required": false
+  },
+  {
+   "id": "netherexp:treacherous_skeleton_skull_candle",
+   "required": false
+  },
+  {
+   "id": "netherexp:treacherous_torch",
+   "required": false
+  },
+  {
+   "id": "netherexp:treacherous_wall_torch",
+   "required": false
+  },
+  {
+   "id": "oceansdelight:guardian_soup",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_medley",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cherry_blossom_cheesecake",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cherry_blossom_pancakes",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:chocolate_pancakes",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:coffee_cheesecake",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:coffee_pancakes",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:dark_bell_pepper_medley",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:honey_pancakes",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:pale_bell_pepper_medley",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:pancakes",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:pumpkin_pancakes",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:rice_roll_royale",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:syrup_cheesecake",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:vegetable_pancakes",
+   "required": false
+  },
+  {
+   "id": "suppsquared:brass_lantern",
+   "required": false
+  },
+  {
+   "id": "suppsquared:copper_lantern",
+   "required": false
+  },
+  {
+   "id": "suppsquared:copper_plaque",
+   "required": false
+  },
+  {
+   "id": "suppsquared:crimson_lantern",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_black",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_blue",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_brown",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_cupric",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_cyan",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_ender",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_gray",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_green",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_light_blue",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_light_gray",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_lime",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_magenta",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_orange",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_pink",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_purple",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_red",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_soul",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_spectacle",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_white",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_candle_holder_yellow",
+   "required": false
+  },
+  {
+   "id": "suppsquared:gold_plaque",
+   "required": false
+  },
+  {
+   "id": "suppsquared:iron_plaque",
+   "required": false
+  },
+  {
+   "id": "unusualend:citrine_candle",
+   "required": false
+  },
+  {
+   "id": "unusualend:crystal_torch",
+   "required": false
+  },
+  {
+   "id": "unusualend:healing_lantern",
+   "required": false
+  },
+  {
+   "id": "unusualend:warped_lantern",
+   "required": false
+  }
+ ]
+}

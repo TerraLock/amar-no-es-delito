@@ -1,8 +1,8 @@
 {
   "configVersion": 8,
   "perf": {
-    "particleAmount": 1500,
-    "particleStormDensity": 1.5,
+    "particleAmount": 6000,
+    "particleStormDensity": 1.2,
     "particleDistance": 16,
     "surfaceRange": 100
   },
@@ -24,7 +24,6 @@
     "waterTint": true,
     "tintMix": 0.6,
     "dontTintWithShaders": true,
-    "syncRegistries": true,
     "crossBiomeBorder": false,
     "useHeightmapTemp": true,
     "weatherIgnoreBlocks": {
@@ -39,9 +38,5 @@
     "spawnHeightLimit": 0,
     "rippleRes": 16,
     "rippleUsePackRes": true
-  },
-  "streak": {
-    "opacity": 0.9,
-    "size": 0.5
   }
 }

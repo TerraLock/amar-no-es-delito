@@ -1,0 +1,13 @@
+name = "EMF Compat: Gliders"
+filename = "emf_compat_gliders_neoforge_1.21.1_2.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PsGWhwc8/versions/ZzWy0h8A/emf_compat_gliders_neoforge_1.21.1_2.0.1.jar"
+hash-format = "sha512"
+hash = "01f33f58478e35b340e49de770954f5fb3d5a300ebfda11c7434722727d7b4d0172bc8d645f75bfdb0c2ab3d89bd689166c15914e585b4ffee49cb86a87792cc"
+
+[update]
+[update.modrinth]
+mod-id = "PsGWhwc8"
+version = "ZzWy0h8A"

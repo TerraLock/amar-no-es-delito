@@ -1,0 +1,13 @@
+name = "Starcatcher's Delight - Let's Do: Kaleidoscope edition"
+filename = "starcatcher_delight-4.0-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NCXwQVxD/versions/OZ6csWct/starcatcher_delight-4.0-NEOFORGE-1.21.1.jar"
+hash-format = "sha512"
+hash = "9e1b7100fba1fac7ecd0b41cc00578ef3d4ab22a8feb339c5cb9a94ef2b0943998ee03442d03720ec49f7aad2c4a489f1e9affc827e8ad22f1c16189dcce6b10"
+
+[update]
+[update.modrinth]
+mod-id = "NCXwQVxD"
+version = "OZ6csWct"

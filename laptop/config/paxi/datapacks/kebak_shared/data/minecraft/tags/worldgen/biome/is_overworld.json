@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "clifftree:cold_river",
+      "required": false
+    },
+    {
+      "id": "clifftree:coniferous_badlands",
+      "required": false
+    },
+    {
+      "id": "clifftree:dirt_caves",
+      "required": false
+    },
+    {
+      "id": "clifftree:gravelly_beach",
+      "required": false
+    },
+    {
+      "id": "clifftree:kelp_forest",
+      "required": false
+    },
+    {
+      "id": "clifftree:pale_grotto",
+      "required": false
+    },
+    {
+      "id": "clifftree:sparse_forest",
+      "required": false
+    },
+    {
+      "id": "clifftree:stone_ocean",
+      "required": false
+    },
+    {
+      "id": "clifftree:tropical_beach",
+      "required": false
+    },
+    {
+      "id": "clifftree:tropical_river",
+      "required": false
+    },
+    {
+      "id": "clifftree:warm_river",
+      "required": false
+    }
+  ]
+}

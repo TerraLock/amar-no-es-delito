@@ -1,0 +1,751 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-12-22_04-54-17",
+  "general": {
+    "disable_all_structures": false,
+    "prevent_structure_overlap": true,
+    "overlap_padding": 2,
+    "enable_global_spacing_and_separation_modifier": false,
+    "global_spacing_and_separation_modifier": 1.0
+  },
+  "structure_namespaces": [
+    {
+      "name": "terralith",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "wws_port",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "mtr",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "u_desert",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "extradelight",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "trek",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    }
+  ],
+  "structures": [
+    {
+      "name": "betterdungeons:skeleton_dungeon",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "betterdungeons:small_dungeon",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "betterdungeons:small_nether_dungeon",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "betterdungeons:spider_dungeon",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "betterdungeons:zombie_dungeon",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "caverns_and_chasms:tin_monolith",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "darkerdepths:petrified_mineshaft",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "integrated_stronghold:stronghold",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:abandoned_camp_bamboo_jungle",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_birch_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_cherry_grove",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_dappled_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_flower_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_meadow",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_old_growth_birch_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_old_growth_pine_taiga",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_old_growth_spruce_taiga",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_pale_garden",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_savanna",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_snowy_taiga",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_sparse_jungle",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_swamp",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_taiga",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_windswept_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:abandoned_camp_wooded_badlands",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:buried_treasure",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:igloo",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:igloo_dirt",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:mineshaft",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:mineshaft_mesa",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:nether_fossil",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:pillager_outpost",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:pillager_outpost_dark_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:pillager_outpost_forest",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:pillager_outpost_mangrove",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:pillager_outpost_swamp",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO"
+    },
+    {
+      "name": "minecraft:ruined_portal",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ruined_portal_desert",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ruined_portal_jungle",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ruined_portal_mountain",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ruined_portal_nether",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ruined_portal_ocean",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ruined_portal_swamp",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:stronghold",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:stronghold_big",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:village_desert",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "minecraft:village_plains",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "minecraft:village_savanna",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "minecraft:village_snowy",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "minecraft:village_taiga",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": true,
+      "flatness_check_mode": "AUTO",
+      "override_global_biome_check": true,
+      "enable_biome_check": true,
+      "biome_check_mode": "BLACKLIST",
+      "biome_check_blacklisted_biomes": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ]
+    },
+    {
+      "name": "mmr:dark_oak_mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mmr:deep_dark_mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mmr:desert_mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mmr:jungle_mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mmr:mesa_mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mmr:mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mmr:mushroom_mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mmr:snowy_mineshaft_underground",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "mtr:nether_temple",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "mtr:stronghold",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "netherexp:mega_fossil",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "netherexp:mega_fossil_campsite",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "netherexp:sanctum",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "supplementaries:road_sign",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "terralith:underground/frosted_dungeon",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "terralith:underground/giant_bee_hive",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "terralith:underground/mining_outpost",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "terralith:underground/oak_cabin",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "terralith:underground/old_refinery",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "terralith:underground/sunken_tower",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "terralith:underground/witch_hut",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "terralith:underground_cabin",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "trek:end/medium/end_city",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:monster_room/lower/deep_dark",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/lower/default",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/lower/dripstone",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/lower/lush",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/default",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/dripstone",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/lush",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:monster_room/upper/oak",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "trek:nether/common/nether_pillar",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:nether/medium/overworld_leak_1",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:nether/medium/overworld_leak_2",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/birch_trade",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/buried_village",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/cold_red_trade",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/dark_oak_trade",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/jungle_trade",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/offshore_platform_pillager",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/ship_pillager",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/small_red_trade",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/medium/underwater_sword",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/rare/cottage_island",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/rare/mushroom_island",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/rare/sleepy_island",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/rare/sunken_city",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/rare/tower_island",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/rare/villager_island",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/very_rare/coves",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/very_rare/farm_island",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "trek:overworld/very_rare/floating_farm_large",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "u_desert:badlands/ambient/skeleton/rib",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "u_desert:badlands/ambient/skeleton/spine",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "u_desert:badlands/ambient/termite_mound",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "u_desert:desert/ambient/cactus/fork",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "u_desert:desert/ambient/cactus/patch",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "u_desert:desert/archeology/fossil/croc",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "u_desert:desert/archeology/fossil/head",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "u_desert:desert/archeology/fossil/skull/triceratops",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "u_desert:desert/archeology/fossil/skull/tyrannosaurus",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "u_desert:desert/archeology/ruin/pit",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false,
+      "override_global_biome_check": true,
+      "enable_biome_check": false
+    },
+    {
+      "name": "unusualend:chorus_cane",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "unusualend:gloopy_nest",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "unusualend:small_gloopy_ruins",
+      "exclude_from_overlap_prevention": true
+    }
+  ],
+  "structure_sets": [],
+  "structure_template_pools": []
+}
