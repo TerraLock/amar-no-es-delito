@@ -1,0 +1,23 @@
+{
+  "clouds": {
+    "enabled": true,
+    "renderDistanceChunks": 48,
+    "detailedCloudRadiusChunks": 16,
+    "rainCloudCoverage": 0.75,
+    "thunderCloudCoverage": 0.95,
+    "lowerLayerStyle": "fancy",
+    "lowerLayerHeightOffset": 68.0,
+    "lowerLayerSpeed": 1.0,
+    "lowerLayerOpacity": 0.85,
+    "upperLayerEnabled": true,
+    "upperLayerStyle": "fast",
+    "upperLayerHeightOffset": 150.0,
+    "upperLayerSpeed": 0.8,
+    "upperLayerOpacity": 0.6,
+    "topLayerEnabled": true,
+    "topLayerStyle": "fast",
+    "topLayerHeightOffset": 230.0,
+    "topLayerSpeed": 1.6,
+    "topLayerOpacity": 0.4
+  }
+}

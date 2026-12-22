@@ -1,0 +1,20 @@
+#Easy to access switches to toggle side features on and off.
+#Most of them requires server restart or datapack reload. All of them, actually.
+[features]
+	#Spirit Orbs in chests and from mobs (needed for Stamina Vessels).
+	spiritOrbGens = true
+	#Amar no es delito: Heart Containers are removed (no extra hearts from statues, bosses or raids).
+	#Boss/raid rewards become Stamina Vessels instead.
+	heartContainers = false
+	#Stamina Vessels (more stamina for gliding).
+	staminaVessels = true
+	#Goddess statue structures in villages.
+	villageStructures = true
+
+[debug]
+	debugPlayerMovement = false
+	traceMovementPacket = false
+	traceVesselPacket = false
+	traceBargainPacket = false
+	traceWindPacket = false
+	verboseWindSourceLoading = false

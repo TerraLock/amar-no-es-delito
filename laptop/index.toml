@@ -998,6 +998,10 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
+file = "config/cirrus-client.json"
+hash = "745efd232e67018cb84cc1ce464ca9b045552436c32c9f319c3d60df979e2dfb"
+
+[[files]]
 file = "config/citadel-common.toml"
 hash = "95d2d649bb8fbc282b539ae01db3e2a37b3c68aa998a1e7ce60fa8732748e1f7"
 
@@ -1008,10 +1012,6 @@ hash = "0365625dc96236721e74d72f035fb01ec71ea2b0f925913dd82330d5017ade8c"
 [[files]]
 file = "config/climbable_ropes-server.toml"
 hash = "f72f094ea3c2af730edcadf11e4d883ec348acae5dfff66984ca3bc19a7d4bf2"
-
-[[files]]
-file = "config/cloud-layers.json"
-hash = "4ba7a1c89e10e0da7523f2327e10c5ce2f7b24dea9a8b95fc609e8014c723b90"
 
 [[files]]
 file = "config/coastersengineered-server.toml"
@@ -1479,7 +1479,7 @@ hash = "8a891efaf0175789e3fd27d33fc645608e2cb68b0264f016903a9af01c643f59"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "9a3c3fd84fddb479c382c1cdb2ae333dd1afec77d893e10f278364b714ed76fa"
+hash = "da152ed3499bbd294d0acb2e5deb701a2db1d0ff386cc3707b921a52932bd212"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
@@ -2325,6 +2325,10 @@ file = "config/packetfixer.properties"
 hash = "f8de6fd2bd1879149485fd7fb7e7b72e8e84149b7d4f8c1bdfb50b7c149fb3ef"
 
 [[files]]
+file = "config/paraglider-common.toml"
+hash = "74a09bfe56614454a7539943323d7893ee8e691dbc6f20fdbc26a32364a19987"
+
+[[files]]
 file = "config/particlerain/config.json"
 hash = "8372e055c54db6965e3f33fbe69c3b92aba31ee01ddc3c121d44c7d0e9a2465d"
 
@@ -2677,18 +2681,6 @@ hash = "48b143c5f2e1275f63440d10fb1388c12d26b1e0de75ba868c01f64426af3bd8"
 [[files]]
 file = "config/serilum/collective.json"
 hash = "cc532a44cfb6b888b151d6fe59856f63876f8d0d02a9bff7d0ea0af7ddfe8552"
-
-[[files]]
-file = "config/simpleclouds-client.toml"
-hash = "d062e49e3261c69190e9f3c3bc566b5ac76f93855b1c91581577dfad940c52b3"
-
-[[files]]
-file = "config/simpleclouds-common.toml"
-hash = "1a8f15342cdda674661e2e1883f56ae591b8daf580315baa3a99d2f200ad204b"
-
-[[files]]
-file = "config/simpleclouds-server.toml"
-hash = "a3679c2d577d1ec0a0017e2b1571b40032f895438eefb4feca1a105103d74348"
 
 [[files]]
 file = "config/simpleradio-client.toml"
@@ -3393,8 +3385,8 @@ hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
 metafile = true
 
 [[files]]
-file = "mods/amar_fixes-1.2.0.jar"
-hash = "4e4b20f908be023d7e795ba57770484774876cf71ad0a48bbe3cabb6db2aee6d"
+file = "mods/amar_fixes-1.3.0.jar"
+hash = "ff8151c398f43b84866c3850f9910b6a529f9947d176b67c4290756c2460626a"
 
 [[files]]
 file = "mods/amendments.pw.toml"
@@ -3557,6 +3549,11 @@ hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
+file = "mods/cirrus.pw.toml"
+hash = "832ae71a5875a04b060507c412fe31c7ad3af7d3d3ee1ec8f204d300fc7a4b71"
+metafile = true
+
+[[files]]
 file = "mods/citadel-1.21.1-port.pw.toml"
 hash = "80d7af83c244304212b8d95ab2e3525b3eeae02f31e41474c2cdec2f4d370723"
 metafile = true
@@ -3574,11 +3571,6 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
-metafile = true
-
-[[files]]
-file = "mods/cloud-layers.pw.toml"
-hash = "0dabb876e8f5253b8a19de57397159854d7e8b57f077fc4f9f4e8aa17d4dcb81"
 metafile = true
 
 [[files]]
@@ -4157,11 +4149,6 @@ hash = "02da0e08e5e62158b20f6c613562a273d5561d0e55340885049d4d09d701b94e"
 metafile = true
 
 [[files]]
-file = "mods/emf-compat-gliders.pw.toml"
-hash = "bb210e2aa811609462ac4e7c0a27323169dc4620442d174efef7615cab61d548"
-metafile = true
-
-[[files]]
 file = "mods/emf-compat-immersive-melodies.pw.toml"
 hash = "505834685c37f1c9e870ce4e1ab9a3f5a51d7e79421186dd965f15d154335580"
 metafile = true
@@ -4307,6 +4294,11 @@ hash = "d76e7afc78898db29f2f916875b6345ba0e76e1bc62cc5b4d049e01619a1a5a2"
 metafile = true
 
 [[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "250c92ca033d65acefaca57969cd6f7bf5afa2b6412792d7be0e49a244834f73"
+metafile = true
+
+[[files]]
 file = "mods/fwa.pw.toml"
 hash = "7c705495730318f2170881fad2d764b3f65d43625824b5a7db08d4a11bf1128d"
 metafile = true
@@ -4339,11 +4331,6 @@ metafile = true
 [[files]]
 file = "mods/glaidens-audio.pw.toml"
 hash = "ce0ebd1a9073aaf124dfb1fb976378ed5fb1ce9079d2230785c660b77c130675"
-metafile = true
-
-[[files]]
-file = "mods/gliders.pw.toml"
-hash = "d8f856eb2c5f3ca239896452c4bae65f17d3dd042b3fca15b6ba65fe47cfe555"
 metafile = true
 
 [[files]]
@@ -4868,6 +4855,11 @@ metafile = true
 [[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
+metafile = true
+
+[[files]]
+file = "mods/paragliders.pw.toml"
+hash = "c323e7a690fc87db51353a7106e275d89e3947826070c0b02c3a4717361dde63"
 metafile = true
 
 [[files]]
@@ -5456,42 +5448,6 @@ hash = "c7d8efc2740cde338d2396dd0e244a3faeaf92a14add72fa83453acedaa317d2"
 metafile = true
 
 [[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers.json"
-hash = "fc7bda57bbc33d2b565976d1bc1a074838834596b2cd75afb65afb561a7cc2f8"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers/aero_alto.json"
-hash = "5c90bf7c0f9b5a399eb437ef65d8a566a86cb7ca952ba214d6ea0c52764c9c79"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers/aero_cirrus.json"
-hash = "19713b84e1f4d7b802d676b617f71f39082293ae5a7db6b988eb1f045a680baf"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers/aero_cumulus.json"
-hash = "b5375bbb0edd35b38f27d416acbcbe195e4fafb99d34c4ce2299e891976e79d7"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers/aero_rain_deck.json"
-hash = "42ebc23bb8024f4e30277369eefec3f4219b4f962648b98a01f5f3056272531b"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers/aero_rain_high.json"
-hash = "bc9b35e44329e2434d50e95ef8979d2b410058e4b721f0ec83ac828f5a80b0d8"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers/aero_thunder_deck.json"
-hash = "3e65495416809abc1e69903d9bfe95dc398fa4422abdeb7c263c231f9a4e7671"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/assets/cloud_layers/layers/aero_thunder_high.json"
-hash = "19b550d6f86db6f6aa233ac5061c39c133ba73eb916efe18b2546e8b3337d0a8"
-
-[[files]]
-file = "resourcepacks/Aero Sky Layers/pack.mcmeta"
-hash = "25ca013f51fefe79a9749d329d21e2a0a22434b68a7c403bc859567fba917f4d"
-
-[[files]]
 file = "resourcepacks/Better-Leaves-9.6.pw.toml"
 hash = "ee4c1e4ca16f2e31a6e64cb323f3368e9261b44320d63814b484c8f7f94637f5"
 metafile = true
@@ -5504,6 +5460,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/Fluid-and-Foolish-1.0.1.pw.toml"
 hash = "373bdae39ac2c89d36aa083a234163ed5e55f4f7ef8b8f10fc2e34a6b88c77bc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Fusion-Connected-Glass-v1.0.1-for-Minecraft-1.20-1.21.8.pw.toml"
+hash = "139bdd3ace6d96863d0f0d32a0c9b8e63ec78ea26d565ec27725f1c8e8a651f6"
 metafile = true
 
 [[files]]
@@ -5524,6 +5485,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/crops-3d(2).pw.toml"
 hash = "4e28eb73e39b69758a470c576d645c960e709cc596c7b74a159b944b629dfbd1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/quarkconnectedfusion.pw.toml"
+hash = "8a0b706fd42b4adaf36b8edf4c299573501c98a36e8c7d69d310050773afffd3"
 metafile = true
 
 [[files]]
