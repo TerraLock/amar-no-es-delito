@@ -890,7 +890,7 @@ hash = "c3cbcb17ade590daf230373d51457732bc8d9dd1039f7947b6bf564e38df1d9c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "a4cb5c46d02832205ee59b9106936a2d001bed51d939c6e22afa8dcf9eb913e3"
+hash = "3e97b29a1b3eac3ffac69febf12ca14c11c8dffad79f5114b295f829d534af4e"
 
 [[files]]
 file = "config/caverns_and_chasms-client.toml"
@@ -1890,6 +1890,10 @@ hash = "cea2abeb3b4757022ef4872d19055c948a993e6dae4a2fff150b3600f5254f44"
 [[files]]
 file = "config/ntgl-server.toml"
 hash = "ac644e183e0869b4a2252b9774597245e194ef2f22dbe840ad2c2ac06ea1749d"
+
+[[files]]
+file = "config/numismatics-server.toml"
+hash = "2491f8dd691c494d6142a7cdeac87d2aaaeede99b6d6fc53d839c983c13eb834"
 
 [[files]]
 file = "config/offroad-server.toml"
@@ -2994,6 +2998,10 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "7fae64916c0c4509b48d0d6c709dbee2d6c3ae7726cbd2d1f34303654f4dcb20"
+
+[[files]]
+file = "kubejs/server_scripts/amar_shops.js"
+hash = "f3d3822fae476f666225176b9fe3ee67653201bf063bf90db1f1bf89718271ee"
 
 [[files]]
 file = "kubejs/server_scripts/kebak_lighthouse_lamps.js"
@@ -4351,6 +4359,11 @@ metafile = true
 [[files]]
 file = "mods/nullscape.pw.toml"
 hash = "dcfbfa39abeaba554c2c5323f9b9a3ec58dfc386aca2d237f73948abdbdc7125"
+metafile = true
+
+[[files]]
+file = "mods/numismatics.pw.toml"
+hash = "840eb517a83c586b9f543ab9781d4c8529b6fedf2d679f411577c7a583e50fe5"
 metafile = true
 
 [[files]]
