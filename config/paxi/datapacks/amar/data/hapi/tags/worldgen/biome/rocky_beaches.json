@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "clifftree:gravelly_beach",
+      "required": false
+    },
+    {
+      "id": "clifftree:diorite_shore",
+      "required": false
+    },
+    {
+      "id": "clifftree:granite_shore",
+      "required": false
+    }
+  ]
+}

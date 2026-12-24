@@ -110,7 +110,7 @@
 	#Whether seagulls should steal food out of players' hotbar slots.
 	seagullStealing = true
 	#List of items that seagulls cannot take from players.
-	seagullStealingBlacklist = []
+	seagullStealingBlacklist = ["hybrid_delights:bucket_of_chicken", "hybrid_delights:partially_eaten_bucket_of_chicken", "hybrid_delights:mostly_eaten_bucket_of_chicken", "mynethersdelight:hot_wings_bucket", "culturaldelights:popcorn_bucket", "artifacts:eternal_steak", "artifacts:everlasting_beef", "artifacts:onion_ring", "kaleidoscope_nether:everlasting_flame_steak", "galosphere:preserved_flesh", "kaleidoscope_cookery:transmutation_lunch_bag", "kaleidoscope_end:void_lunch_bag", "supplementaries:lunch_basket"]
 	#Whether the Clinging Potion effect should flip the screen. Warning: may cause nausea.
 	clingingFlipEffect = false
 	#Percent chance of getting Pigshoes from Piglin Bartering. Set to zero to disable.

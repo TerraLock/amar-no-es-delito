@@ -13,7 +13,14 @@
   "frequency": {
     "universal_multiplier": 1.0,
     "per_mod": {},
-    "per_structure": {}
+    "per_structure": {
+      "mmr:dark_oak_mineshaft": 0.1,
+      "mmr:desert_mineshaft": 0.08,
+      "mmr:jungle_mineshaft": 0.08,
+      "mmr:mesa_mineshaft": 0.2,
+      "mmr:mushroom_mineshaft": 0.08,
+      "mmr:snowy_mineshaft": 0.1
+    }
   },
   "disabled_structures": [
     "mtr:stronghold"
