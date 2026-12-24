@@ -31,7 +31,7 @@
       "atmospheric": {
         "distance_chunks": 0,
         "start_percent": 100,
-        "shape_mode": "VANILLA",
+        "shape_mode": "CYLINDRICAL",
         "cloud_fog_percent": 100
       },
       "dimension_overrides": {},
@@ -69,10 +69,10 @@
     "cloud_height": 192,
     "cloud_distance": 100,
     "toasts": true,
-    "advancement_toast": true,
-    "recipe_toast": true,
+    "advancement_toast": false,
+    "recipe_toast": false,
     "system_toast": true,
-    "tutorial_toast": true,
+    "tutorial_toast": false,
     "instant_sneak": false,
     "prevent_shaders": false,
     "panini_projection": false,

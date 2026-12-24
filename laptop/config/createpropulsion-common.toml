@@ -3,7 +3,7 @@
 	#Thrust (pN) at redstone 15 and no obstruction, before fuel multipliers.
 	# Default: 800.0
 	# Range: 1.0 ~ 1.0E7
-	baseThrust = 533.333333333
+	baseThrust = 800.0
 	#Internal fuel tank capacity in millibuckets.
 	# Default: 1000
 	# Range: 250 ~ 10000000

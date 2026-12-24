@@ -10,7 +10,7 @@
 
 ["Spring to Life"]
 	#enable falling leaves particles
-	falling_leaves = true
+	falling_leaves = false
 	#chance for falling leaf particles to appear
 	# Default: 0.01
 	# Range: 0.0 ~ 1.0
@@ -32,7 +32,7 @@
 	#display cardinal directions [N, S, E, W]
 	locator_display_cardinal_points = false
 	#extend cloud rendering to match your render distance
-	extended_cloud_reach = true
+	extended_cloud_reach = false
 
 ["Copper Age"]
 	#enable a brown palette to render for each dye

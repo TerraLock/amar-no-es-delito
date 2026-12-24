@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "sky_whale_ship"
+    }
+  ],
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": [
+    "sky_whale_ship:whale",
+    "sky_whale_ship:whaleship",
+    "sky_whale_ship:whalelight",
+    "sky_whale_ship:whalearena",
+    "sky_whale_ship:frozen_whale"
+  ],
+  "spawn_condition": {
+    "type": "lithostitched:grid",
+    "radius": 96,
+    "distance_between_points": 24,
+    "allowed_count": {
+      "min_inclusive": 81,
+      "max_inclusive": 81
+    },
+    "condition": {
+      "type": "lithostitched:height_filter",
+      "range_type": "heightmap_relative",
+      "heightmap": "WORLD_SURFACE_WG",
+      "permitted_range": {
+        "min_inclusive": 24,
+        "max_inclusive": 4096
+      }
+    }
+  }
+}

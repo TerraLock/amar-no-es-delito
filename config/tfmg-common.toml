@@ -166,7 +166,7 @@
 			#Toggle individual world generation features.
 			oil_deposits = true
 			oil_wells = true
-			lead_ore = true
+			lead_ore = false
 			nickel_ore = true
 			lithium_ore = true
 			bauxite = true

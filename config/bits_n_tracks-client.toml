@@ -3,7 +3,7 @@
 	disableFlywheelVisualization = false
 	#Draw Bits 'n' Tracks cogwheels and tracks through Flywheel instancing when Flywheel is active. Turn off to draw them with the block entity renderer instead. Has no effect while Disable Flywheel Rendering is on.
 	flywheelRendering = true
-	#How many times a second a track recomputes its shape within 32 blocks. Tracks within 64 blocks update at half this rate and farther ones at a third, and the scroll in between is carried on smoothly. 0 recomputes every frame.
+	#How many times a second a track drawn through Flywheel recomputes its shape within 32 blocks. Tracks within 64 blocks update at half this rate and farther ones at a third, and the scroll in between is carried on smoothly. 0 recomputes every frame.
 	# Default: 30
 	# Range: 0 ~ 240
 	trackUpdateRate = 30

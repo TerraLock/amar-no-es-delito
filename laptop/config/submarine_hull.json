@@ -2437,10 +2437,6 @@
     "maxWaterDepth": 29,
     "implosionChance": 0.4806853
   },
-  "bits_n_tracks:suspension_controller": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
   "bits_n_tracks:tiny_flanged_cogwheel": {
     "maxWaterDepth": 41,
     "implosionChance": 0.39013878
@@ -8472,6 +8468,54 @@
   "create_high_seas:yellow_sail": {
     "maxWaterDepth": 40,
     "implosionChance": 0.39013878
+  },
+  "create_horns:airship_tyfon": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "create_horns:bike_bell": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "create_horns:brass_bugle": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "create_horns:bulb_horn": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "create_horns:car_dual_horn": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "create_horns:diesel_train_horn": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "create_horns:klaxon_horn": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "create_horns:scooter_beep": {
+    "maxWaterDepth": 73,
+    "implosionChance": 0.330409
+  },
+  "create_horns:ship_foghorn": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "create_horns:steam_chime_whistle": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "create_horns:submarine_klaxon": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "create_horns:truck_airhorn": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
   },
   "create_hypertube:hypertube": {
     "maxWaterDepth": 76,
@@ -19865,10 +19909,6 @@
     "maxWaterDepth": 40,
     "implosionChance": 0.3997237
   },
-  "everycomp:mcf/kaleidoscope_grilling/pepper_hedge": {
-    "maxWaterDepth": 19,
-    "implosionChance": 0.56376356
-  },
   "everycomp:mcf/minecraft/orange_poplar_hedge": {
     "maxWaterDepth": 19,
     "implosionChance": 0.56376356
@@ -26228,10 +26268,6 @@
   "everycomp:q/hybrid_aquatic/vertical_driftwood_planks": {
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
-  },
-  "everycomp:q/kaleidoscope_grilling/pepper_leaf_carpet": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
   },
   "everycomp:q/minecraft/hollow_pale_oak_log": {
     "maxWaterDepth": 41,
@@ -38585,74 +38621,6 @@
     "maxWaterDepth": 20,
     "implosionChance": 0.6
   },
-  "kaleidoscope_grilling:advanced_rack": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "kaleidoscope_grilling:big_vat": {
-    "maxWaterDepth": 59,
-    "implosionChance": 0.39013878
-  },
-  "kaleidoscope_grilling:canola_crop": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "kaleidoscope_grilling:canola_oil": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
-  "kaleidoscope_grilling:grill": {
-    "maxWaterDepth": 50,
-    "implosionChance": 0.31137055
-  },
-  "kaleidoscope_grilling:houttuynia_crop": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "kaleidoscope_grilling:oil_press": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.3497237
-  },
-  "kaleidoscope_grilling:onion_crop": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "kaleidoscope_grilling:pepper_leaves": {
-    "maxWaterDepth": 18,
-    "implosionChance": 0.57176787
-  },
-  "kaleidoscope_grilling:pepper_log": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "kaleidoscope_grilling:pepper_sapling": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "kaleidoscope_grilling:premium_chili_oil": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
-  "kaleidoscope_grilling:seasoning_bottle": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "kaleidoscope_grilling:secret_chili_oil": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
-  "kaleidoscope_grilling:skewer_plate": {
-    "maxWaterDepth": 20,
-    "implosionChance": 0.6
-  },
-  "kaleidoscope_grilling:skewer_recipe": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "kaleidoscope_grilling:sweet_potato_crop": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
   "kaleidoscope_nether:braised_lion_head": {
     "maxWaterDepth": 20,
     "implosionChance": 0.6
@@ -39736,46 +39704,6 @@
   "let_it_walk:walker_core": {
     "maxWaterDepth": 81,
     "implosionChance": 0.28040898
-  },
-  "linearbearing:andesite_lamp": {
-    "maxWaterDepth": 24,
-    "implosionChance": 0.57546896
-  },
-  "linearbearing:bubble_gum_block": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "linearbearing:gyroscopic_gearbox": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
-  "linearbearing:linear_bearing": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
-  "linearbearing:linear_casing": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
-  "linearbearing:linear_moving": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
-  "linearbearing:magnetic_port": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
-  "linearbearing:redstone_converter": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
-  "linearbearing:slippery_copycat": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
-  },
-  "linearbearing:torsional_anchor": {
-    "maxWaterDepth": 72,
-    "implosionChance": 0.30540898
   },
   "livingwind:anemometer": {
     "maxWaterDepth": 25,
@@ -55776,6 +55704,26 @@
   "offroadstepup:lateral_wheel_mount": {
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
+  },
+  "paraglider:goddess_statue": {
+    "maxWaterDepth": 111,
+    "implosionChance": 0.06348795
+  },
+  "paraglider:goron_goddess_statue": {
+    "maxWaterDepth": 111,
+    "implosionChance": 0.06348795
+  },
+  "paraglider:horned_statue": {
+    "maxWaterDepth": 111,
+    "implosionChance": 0.06348795
+  },
+  "paraglider:kakariko_goddess_statue": {
+    "maxWaterDepth": 111,
+    "implosionChance": 0.06348795
+  },
+  "paraglider:rito_goddess_statue": {
+    "maxWaterDepth": 111,
+    "implosionChance": 0.06348795
   },
   "petrolpark:shared/harness": {
     "maxWaterDepth": 25,

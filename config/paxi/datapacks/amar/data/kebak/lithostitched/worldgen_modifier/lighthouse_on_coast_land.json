@@ -1,0 +1,64 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "u_sea"
+    }
+  ],
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": "u_sea:lighthouse",
+  "spawn_condition": {
+    "type": "lithostitched:all_of",
+    "conditions": [
+      {
+        "type": "lithostitched:grid",
+        "radius": 48,
+        "distance_between_points": 12,
+        "allowed_count": {
+          "min_inclusive": 1,
+          "max_inclusive": 81
+        },
+        "condition": {
+          "type": "lithostitched:in_biome",
+          "biomes": "#minecraft:is_ocean"
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 9,
+        "distance_between_points": 3,
+        "allowed_count": {
+          "min_inclusive": 44,
+          "max_inclusive": 49
+        },
+        "condition": {
+          "type": "lithostitched:height_filter",
+          "range_type": "absolute",
+          "heightmap": "OCEAN_FLOOR_WG",
+          "permitted_range": {
+            "min_inclusive": 64,
+            "max_inclusive": 4096
+          }
+        }
+      },
+      {
+        "type": "lithostitched:grid",
+        "radius": 9,
+        "distance_between_points": 3,
+        "allowed_count": {
+          "min_inclusive": 44,
+          "max_inclusive": 49
+        },
+        "condition": {
+          "type": "lithostitched:height_filter",
+          "range_type": "heightmap_relative",
+          "heightmap": "WORLD_SURFACE_WG",
+          "permitted_range": {
+            "min_inclusive": -6,
+            "max_inclusive": 14
+          }
+        }
+      }
+    ]
+  }
+}

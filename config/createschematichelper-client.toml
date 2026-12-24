@@ -1,7 +1,7 @@
 #Enable the schematic upload feature
 enabled = true
 #Upload schematics to createmod.com when saved (if false and local screenshot saving is enabled, only screenshots are generated)
-autoUpload = true
+autoUpload = false
 #Base URL for the createmod.com API
 baseUrl = "https://createmod.com"
 #Aspect ratio for rendered images (e.g. '16:9', '4:3', '1:1')

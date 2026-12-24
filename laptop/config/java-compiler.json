@@ -1,0 +1,11 @@
+[
+ {
+  "match": [
+   "dev/streamsreflowing/worldgen/RiverCarverFeature.place",
+   "dev/streamsreflowing/core/river/NoDecompilePermissionEver_001.proprietary1"
+  ],
+  "c2": {
+   "Exclude": true
+  }
+ }
+]

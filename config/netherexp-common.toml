@@ -194,7 +194,7 @@
 	#§eNOTE: Negative values will disable block destruction with slugs
 	# Default: 1.0
 	# Range: -1.0 ~ 1.7976931348623157E308
-	slugBlockDamageStrength = 1.0
+	slugBlockDamageStrength = -1.0
 	#When a counterforce shotgun is used it'll grant you immunity frames for the specified number of ticks
 	# Default: 20
 	# Range: > 0

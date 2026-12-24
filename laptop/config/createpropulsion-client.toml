@@ -6,7 +6,7 @@
 	#Shader 2.0 only: thrusters cast a dynamic Veil light.
 	veilLight = true
 	#Particle mode only: disable plume particle collisions.
-	disableParticlePhysics = false
+	disableParticlePhysics = true
 	#Particle mode only: disable plume particles curving with the thruster's motion.
 	disableParticlePlumeCurving = false
 	#Particle mode only: maximum particles per tick per active thruster.

@@ -1,7 +1,7 @@
 [vortex]
 	#Master switch of the Vortex Engine, read when the game starts.
 	#Turning it off removes the whole engine from the game after a restart.
-	enabled = true
+	enabled = false
 
 [lights]
 	#Coloured light around glowing blocks, and the moving lights of the Sonar,

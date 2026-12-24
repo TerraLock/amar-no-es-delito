@@ -18,7 +18,7 @@
   ],
   "tracingDistance": 128,
   "debugMode": false,
-  "sleepDelay": 10,
+  "sleepDelay": 50,
   "hitboxLimit": 50,
   "captureRate": 5,
   "tickCulling": true,
@@ -67,7 +67,13 @@
     "minecraft:pale_oak_chest_boat",
     "minecraft:bamboo_chest_raft",
     "minecraft:mangrove_chest_boat",
-    "voidscape:corrupted_pawn"
+    "voidscape:corrupted_pawn",
+    "aeronautics:propeller_bearing_contraption",
+    "offroad:borehead_contraption_entity",
+    "bits_n_bobs:cogwheel_chain_carriage_contraption",
+    "bits_n_bobs:inert_stationary_contraption",
+    "control_engineering:pan_tilt_bearing_contraption",
+    "synaxis:flap_contraption"
   ],
   "disableF3": false,
   "skipEntityCulling": false,

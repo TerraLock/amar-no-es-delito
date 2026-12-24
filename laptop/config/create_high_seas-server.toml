@@ -39,7 +39,7 @@
 	#0 = dead in the water, 1 = heading and rig no longer matter.
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
-	sailUpwindEfficiency = 0.6
+	sailUpwindEfficiency = 0.2
 	#How much canvas a ship needs for its size to reach full speed.
 	#Higher means big ships need more sails before they get going.
 	# Default: 0.2

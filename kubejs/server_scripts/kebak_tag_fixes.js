@@ -22,3 +22,9 @@ ServerEvents.tags('minecraft:trim_material', event => {
     'unusualend:pearlescent_ingot'
   ])
 })
+
+// Kaleidoscope Cookery lists furniture in Quark woods that only Every Compat registers (Every Compat was removed 2026-12-24).
+// Without this, Carry On's whole "can't be picked up" list is empty.
+const NO_EC_FURNITURE = ['chair_ancient', 'chair_azalea', 'chair_blossom', 'cook_stool_ancient', 'cook_stool_azalea', 'cook_stool_blossom', 'table_ancient', 'table_azalea', 'table_blossom'].map(n => 'kaleidoscope_cookery:kalc/quark/' + n)
+ServerEvents.tags('block', event => { event.remove('carryon:block_blacklist', NO_EC_FURNITURE) })
+ServerEvents.tags('item', event => { event.remove('kaleidoscope_cookery:cookery_mod_items', NO_EC_FURNITURE) })

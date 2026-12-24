@@ -1,6 +1,6 @@
 {
-  "animation_render_distance": "64",
-  "infinite_animation_render_distance": "48",
+  "animation_render_distance": "32",
+  "infinite_animation_render_distance": "16",
   "shadow_animation_render_distance": "0.5",
   "hanging_sign_state": "false",
   "swinging_weather_state": "true"

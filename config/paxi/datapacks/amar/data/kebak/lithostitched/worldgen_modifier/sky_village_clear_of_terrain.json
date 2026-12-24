@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_sky_village"
+    }
+  ],
+  "type": "lithostitched:set_structure_spawn_condition",
+  "structures": [
+    "create_sky_village:skyvillage"
+  ],
+  "spawn_condition": {
+    "type": "lithostitched:grid",
+    "radius": 72,
+    "distance_between_points": 24,
+    "allowed_count": {
+      "min_inclusive": 49,
+      "max_inclusive": 49
+    },
+    "condition": {
+      "type": "lithostitched:height_filter",
+      "range_type": "heightmap_relative",
+      "heightmap": "WORLD_SURFACE_WG",
+      "permitted_range": {
+        "min_inclusive": 40,
+        "max_inclusive": 4096
+      }
+    }
+  }
+}

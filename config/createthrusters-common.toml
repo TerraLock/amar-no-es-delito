@@ -99,7 +99,7 @@
 		#Invert gearbox gyro-derived face angles and redstone outputs when the gearbox is powered
 		gearboxReverseWithRedstone = true
 		#Allow Smart Gearboxes to generate SU in servo mode. False disables all servo SU output; bearings can still follow servo angles without SU.
-		enablePerpetualEngine = true
+		enablePerpetualEngine = false
 		#Constant SU provided per Smart Gearbox face while its target consistently loops between two angles.
 		# Default: 32768
 		# Range: > 0

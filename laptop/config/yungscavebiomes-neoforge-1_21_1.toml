@@ -4,7 +4,7 @@
 		"Max Sandstorm Duration (seconds)" = 600
 		"Min Time Between Sandstorms (seconds)" = 1200
 		"Max Time Between Sandstorms (seconds)" = 2400
-		"Render Extra Particles During Sandstorms" = true
+		"Render Extra Particles During Sandstorms" = false
 
 		["YUNG's Cave Biomes"."Lost Caves"."Biome Noise Parameters"]
 			# Default: 0.55

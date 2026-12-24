@@ -194,7 +194,7 @@
 	#§eNOTE: Negative values will disable block destruction with slugs
 	# Default: 1.0
 	# Range: -1.0 ~ 1.7976931348623157E308
-	slugBlockDamageStrength = 1.0
+	slugBlockDamageStrength = -1.0
 	#When a counterforce shotgun is used it'll grant you immunity frames for the specified number of ticks
 	# Default: 20
 	# Range: > 0
@@ -538,7 +538,7 @@
 	#Ectoplasm will whisper incomprehensible gibberish to players
 	ectoplasmSounds = true
 	#Periodically misty particles will form around the distance fog
-	netherMistParticles = true
+	netherMistParticles = false
 	#Controls the tick intervals of nether mist spawning
 	# Default: 6
 	# Range: > 0
@@ -615,7 +615,7 @@
 	#Toggle stampede screen shake
 	stampedeScreenshake = true
 	#Toggles all heat distortion effects in JNE; To disable individual heat distortion effects check the below configs
-	enableHeatDistortion = true
+	enableHeatDistortion = false
 	#Heat distortion is applied to far away objects when in certain biomes such as the nether
 	biomeHeatDistortion = true
 	#A much stronger heat distortion is applied when close to lava source blocks

@@ -3,12 +3,12 @@ ao:true
 biomeBlendRadius:1
 enableVsync:true
 entityDistanceScaling:1.0
-entityShadows:true
+entityShadows:false
 prioritizeChunkUpdates:0
 graphicsMode:1
 maxFps:60
 mipmapLevels:4
-particles:0
+particles:1
 renderClouds:"true"
 renderDistance:12
 simulationDistance:8

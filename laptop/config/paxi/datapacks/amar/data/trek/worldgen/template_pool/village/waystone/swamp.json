@@ -1,0 +1,10 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mr_trek"
+    }
+  ],
+  "fallback": "minecraft:empty",
+  "elements": []
+}

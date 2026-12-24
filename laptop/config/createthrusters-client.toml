@@ -36,9 +36,9 @@
 	# Range: 0.0 ~ 1.0
 	thrusterParticleScale = 1.0
 	#Use volumetric afterburner plumes for fuel thrusters and volumetric ion plumes for focused thrusters
-	useThrusterPlumeV2Renderer = true
+	useThrusterPlumeV2Renderer = false
 	#Use Plume metaball rendering for the active V2 exhaust, including focused ion haze; disabled uses a smooth plume
-	usePlumeMetaballRendering = true
+	usePlumeMetaballRendering = false
 	#Terrain distance in chunks for camera feeds. Remote feeds stream terrain already loaded around the camera. Higher values use more bandwidth and rendering time. Changes apply to active feeds.
 	# Default: 6
 	# Range: 2 ~ 8

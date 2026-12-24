@@ -9,13 +9,16 @@
     "galosphere",
     "createpropulsion",
     "createbigcannons",
-    "expandeddelight",
     "culturaldelights",
     "createaddition",
-    "createdeco",
-    "createmetalwork"
+    "createdeco"
   ],
-  "priority_overrides": {},
+  "priority_overrides": {
+    "c:ingots/lead": "cgs",
+    "c:nuggets/lead": "cgs",
+    "c:ores/lead": "cgs",
+    "c:raw_materials/lead": "cgs"
+  },
   "stone_variants": [
     "stone",
     "andesite",

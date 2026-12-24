@@ -515,7 +515,7 @@
 	# Range: 0.0 ~ 1.0
 	indoorAudioAttenuation = 0.1
 	#Reduce shelter block probes per tick; updates around particles may take a little longer.
-	shelterLowCost = false
+	shelterLowCost = true
 	#Account for moving Sable/Aeronautics roofs and walls when fading wind audio around the player. Only checks nearby sub-levels every five active client ticks; requires Sable.
 	sableSublevelShelter = true
 	#Point Living Wind and compatible Supplementaries vanes downwind. Redstone output stays unchanged.

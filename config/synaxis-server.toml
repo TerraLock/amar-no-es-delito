@@ -13,7 +13,7 @@
 		#Maximum main-thread wait for async game-tick Luacuit results, in microseconds.
 		# Default: 24000
 		# Range: 0 ~ 1000000
-		max_async_wait_game_tick_micros = 24000
+		max_async_wait_game_tick_micros = 8000
 		#Maximum main-thread wait for async physics Luacuit results, in microseconds.
 		# Default: 8000
 		# Range: 0 ~ 1000000

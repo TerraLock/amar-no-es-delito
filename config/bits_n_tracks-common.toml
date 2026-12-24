@@ -6,22 +6,3 @@
 	#Turn it off for a tidier modpack; heads already placed in a world stay where they are.
 	#The heads will not take it personally, they have no bodies to sulk with.
 	teamHeads = true
-
-#Debug lines in the game log, for tracking down a problem. Each line starts with its topic in brackets, such as [belts].
-[debug]
-	#Main switch for the debug lines.
-	#Only the topics switched on below are written, and nothing is written while this is off.
-	debugLogging = false
-	#Once a second for every vehicle: where it is, its mass, and the load, grip and drive of each wheel near the ground.
-	debugVehicles = true
-	#Every tick a track or wheel touches a wall or ceiling: each contact's push, grip and drive.
-	#Writes twenty lines a second per vehicle, so switch it on only while testing walls.
-	debugWalls = false
-	#Changes to how a track wraps its cogwheels: relatching, dropping a saved layout, losing its hold on a wheel and rebuilding its drive.
-	debugBelts = true
-	#Rotation repairs: loops of cogwheels driving each other stopped, and tracks spun too fast before they break.
-	debugKinetics = true
-	#Every five seconds for every player: the distance counted toward the driving advancements.
-	debugDriving = false
-	#Once a second on the client: frames per second, the mean, slowest 1% and worst frame time, and whether Flywheel is drawing.
-	debugFrames = false
