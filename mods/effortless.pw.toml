@@ -1,0 +1,13 @@
+name = "Effortless Structure"
+filename = "effortless-1.21.1-4.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EF68hjiy/versions/ienF5POL/effortless-1.21.1-4.2.2.jar"
+hash-format = "sha512"
+hash = "2f1115e0e598c710eeeb88daa21de1fc19690736efc5b7425f62860aa6a5a8abaf6b8ed947f30889df97d7c4d148b2828467092c066e94f90f3c196d5ab29bae"
+
+[update]
+[update.modrinth]
+mod-id = "EF68hjiy"
+version = "ienF5POL"

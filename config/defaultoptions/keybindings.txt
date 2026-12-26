@@ -379,3 +379,6 @@ key_key.punchy_moves.emote.hello:key.keyboard.unknown
 key_key.punchy_moves.emote.hello_b:key.keyboard.unknown
 key_key.punchy_moves.emote.cool_emote:key.keyboard.unknown
 key_key.punchy_moves.emote.shuuba_dance:key.keyboard.unknown
+key_key.effortless.build_mode_radial.desc:key.keyboard.right.alt
+key_key.effortless.undo.desc:key.keyboard.left.bracket
+key_key.effortless.redo.desc:key.keyboard.backslash

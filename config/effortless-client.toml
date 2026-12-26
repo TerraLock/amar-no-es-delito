@@ -1,0 +1,12 @@
+[general]
+	checkForUpdates = false
+[render]
+	showBlockPreview = true
+	showBuildTooltip = true
+	showOtherPlayersBuild = true
+	maxRenderVolume = 4096
+[clipboard]
+	collections = []
+[builder]
+	reservedToolDurability = 1
+	passiveMode = false

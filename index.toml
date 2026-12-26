@@ -1324,7 +1324,7 @@ hash = "0a3fc18ffe927e9b9c57c1d12dd9a2e0c43ace9a12f12b49c713e661d1c9f8a1"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "532cc71d99f034ac395b83c315dd2dd125ac721f4e7bb886187c4dbda58a3118"
+hash = "d0972235c29cc69a35ac47a4634112d0e126f69614f38b97392f340683303b97"
 
 [[files]]
 file = "config/distraction_free_recipes-client.toml"
@@ -1385,6 +1385,11 @@ hash = "851547a21def4c7664bd2ad259cca8ac7948f56d7e78894dd3238683aef91649"
 [[files]]
 file = "config/easyanvils-server.toml"
 hash = "61228450bef35c2871f9438b12f4dfba2f52aa740038a8a27ffbf2fc659592a2"
+
+[[files]]
+file = "config/effortless-client.toml"
+hash = "cadf4631dfdbacf59d17dbf096dbc95e70b28fd5105e5b40d396c8fda79348c1"
+preserve = true
 
 [[files]]
 file = "config/elysium_api-common.toml"
@@ -2965,6 +2970,18 @@ file = "defaultconfigs/biolith/general.json"
 hash = "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
 
 [[files]]
+file = "kubejs/assets/amar/textures/item/building_upgrade_1.png"
+hash = "77a84e358b711a26573033f0f0c74e3f760dbeceea903f96044c0e888b30e7d9"
+
+[[files]]
+file = "kubejs/assets/amar/textures/item/building_upgrade_2.png"
+hash = "439f801b38c037a81bf843595d0bba5be05d4d448301de0e4da2eab8cd888b29"
+
+[[files]]
+file = "kubejs/assets/amar/textures/item/building_upgrade_3.png"
+hash = "190a6b6a03d7611b697097b1d6a8e827fc9efe20ca650c539383624034c7dec3"
+
+[[files]]
 file = "kubejs/assets/kebak/recipe/filters/hide_tag_tab.json"
 hash = "38d4503029c62bed7c238de20255fd57192ef828f0721bc328547b9d61672bdc"
 
@@ -2993,6 +3010,10 @@ file = "kubejs/config/web_server.json"
 hash = "7fae64916c0c4509b48d0d6c709dbee2d6c3ae7726cbd2d1f34303654f4dcb20"
 
 [[files]]
+file = "kubejs/server_scripts/amar_building.js"
+hash = "b509f8fe39bdaa9ca9b2f9623eb3463a0899dfc1d8b6e98adc1e07a870de8e72"
+
+[[files]]
 file = "kubejs/server_scripts/amar_shops.js"
 hash = "f3d3822fae476f666225176b9fe3ee67653201bf063bf90db1f1bf89718271ee"
 
@@ -3011,6 +3032,10 @@ hash = "b4c46574245ab07d39ccac4cc5eeb5e4c619d5d91b3c38a577ba1bb27fd7e360"
 [[files]]
 file = "kubejs/server_scripts/kebak_tag_fixes.js"
 hash = "9ee8f1cc9323a4b8b1222afb9c44e44f0ccf50d0ad68890d61610b63ff0e74ed"
+
+[[files]]
+file = "kubejs/startup_scripts/amar_building.js"
+hash = "0eb326005261b4e7d1afe29e03eb8a2c9b55ed8fc9069db1e1d92f7c01a7341a"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -3758,6 +3783,11 @@ metafile = true
 [[files]]
 file = "mods/easy-wind-charges-for-aeronautics.pw.toml"
 hash = "07eaccf874857b064197f0f52537143a942b2272bd0d6a6a2354e777fbf62591"
+metafile = true
+
+[[files]]
+file = "mods/effortless.pw.toml"
+hash = "9cf70c0de4825b4810313ca311b9bae740f57618a102be7e76941cc74459e6e7"
 metafile = true
 
 [[files]]

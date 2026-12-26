@@ -375,3 +375,6 @@ key_create_lnl.keyinfo.raise_lift:key.keyboard.up
 key_create_lnl.keyinfo.lower_lift:key.keyboard.down
 key_create_lnl.keyinfo.c_lift:key.keyboard.right
 key_create_lnl.keyinfo.cc_lift:key.keyboard.left
+key_key.effortless.build_mode_radial.desc:key.keyboard.right.alt
+key_key.effortless.undo.desc:key.keyboard.left.bracket
+key_key.effortless.redo.desc:key.keyboard.backslash
