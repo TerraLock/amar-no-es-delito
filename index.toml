@@ -3011,11 +3011,11 @@ hash = "7fae64916c0c4509b48d0d6c709dbee2d6c3ae7726cbd2d1f34303654f4dcb20"
 
 [[files]]
 file = "kubejs/server_scripts/amar_building.js"
-hash = "b509f8fe39bdaa9ca9b2f9623eb3463a0899dfc1d8b6e98adc1e07a870de8e72"
+hash = "17b770484b0925533a2690b47a99a3def3a68fe6ea100457233d3c8994d67233"
 
 [[files]]
 file = "kubejs/server_scripts/amar_cinema.js"
-hash = "8fa37d6ae5810dae9fda902d39faa77b646126666d9b8b385df62266a02a102e"
+hash = "36f16c18cf8d2df94a33e4d974f94be598a00eb4aa994688c924cbeab95b7956"
 
 [[files]]
 file = "kubejs/server_scripts/amar_shops.js"
@@ -3096,8 +3096,8 @@ hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
 metafile = true
 
 [[files]]
-file = "mods/amar_fixes-1.5.0.jar"
-hash = "b784140aa0acb7bf053787c257acf15cb12ea41046f71d076f6f463d7e97fdc6"
+file = "mods/amar_fixes-1.5.1.jar"
+hash = "d53e919e3d8d05eebca8124b8c55b9c124d0d50c1078b3afa083426410fca0a9"
 
 [[files]]
 file = "mods/amendments.pw.toml"

@@ -27,6 +27,10 @@ function buildSet(player, level) {
 }
 
 PlayerEvents.loggedIn(event => buildApply(event.player))
+// Effortless Structure keeps the undo history of somebody who relogs or dies, but still tied to their old
+// inventory: a redo then placed blocks for free. It can only forget everybody's history at once.
+PlayerEvents.loggedOut(event => ES.getInstance().getStructureBuilder().resetAll())
+PlayerEvents.respawned(event => ES.getInstance().getStructureBuilder().resetAll())
 
 ;[1, 2, 3].forEach(n => ItemEvents.rightClicked('amar:building_upgrade_' + n, event => {
   var p = event.player, have = buildLevel(p)

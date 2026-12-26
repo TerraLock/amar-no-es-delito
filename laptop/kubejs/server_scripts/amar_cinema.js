@@ -3,7 +3,7 @@
 //   /cinema start [minutes]   nobody seated can get up; ends by itself (default 90 minutes); whoever starts it stays free
 //   /cinema stop              everybody can get up again
 // The hold is an attribute modifier (amar:cinema): speed and jump become 0, and amar_fixes keeps the sitting pose.
-var CIN_TICKS = 0, CIN_END = 0, CIN_HOST = '', CIN_HELD = {}
+var CIN_FRESH = true, CIN_END = 0, CIN_HOST = '', CIN_HELD = {}
 
 function cinRun(server, c) { server.runCommandSilent(c) }
 function cinRelease(server, name) {
@@ -30,6 +30,8 @@ function cinSeated(p) {
 }
 
 ServerEvents.tick(event => {
+  // /reload starts this script over and ends the movie: let go of whoever it was holding
+  if (CIN_FRESH) { CIN_FRESH = false; event.server.players.forEach(p => cinRelease(event.server, p.username)) }
   if (CIN_END == 0) return
   var server = event.server
   if (server.getTickCount() % 10 != 0) return
