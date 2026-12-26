@@ -1944,7 +1944,7 @@ hash = "d940f6de37c3f5828e7994bf18751d5d7e51f7b4f6fff14bdb71946385cb4b1e"
 
 [[files]]
 file = "config/particlerain/config.json"
-hash = "8372e055c54db6965e3f33fbe69c3b92aba31ee01ddc3c121d44c7d0e9a2465d"
+hash = "c98374ce3fa74067f97269de03ddd5185766bf84e72e4a5e91d3d070396cc9a5"
 
 [[files]]
 file = "config/particlerain/particles.json"

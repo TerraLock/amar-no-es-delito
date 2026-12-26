@@ -34,8 +34,8 @@
       ],
       "isWhitelist": true
     },
-    "doSpawnHeightLimit": false,
-    "spawnHeightLimit": 0,
+    "doSpawnHeightLimit": true,
+    "spawnHeightLimit": 640,
     "rippleRes": 16,
     "rippleUsePackRes": true
   }
