@@ -34,7 +34,7 @@ hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
 
 [[files]]
 file = "config/TakeASeatConfig.json"
-hash = "2e319d5901040bae5685c96ba341894115a64cdc8651d94dec267d1a212444cf"
+hash = "6f35dc29e21b7fb2b093a0e65e44c817607369f90f3ebe9fcad2b0eb3f98539a"
 
 [[files]]
 file = "config/aero_cam_sync-client.toml"
@@ -2227,7 +2227,7 @@ hash = "64be6cbcd8a9ae7358701c439faefece89935603a46886ad2eb955a24648a858"
 
 [[files]]
 file = "config/paxi/datapacks/amar/data/minecraft/worldgen/multi_noise_biome_source_parameter_list/overworld.json"
-hash = "ff9159f826fecfd053375dd01c749008ffc9fc5e4f297d9bfd2ed9ed6cd61861"
+hash = "987d813f8986df87bae900ef54608cb581c943c9bff635081d5387f63acadfc5"
 
 [[files]]
 file = "config/paxi/datapacks/amar/data/minecraft/worldgen/structure/stronghold_big.json"
@@ -3021,6 +3021,10 @@ file = "kubejs/server_scripts/amar_building.js"
 hash = "b509f8fe39bdaa9ca9b2f9623eb3463a0899dfc1d8b6e98adc1e07a870de8e72"
 
 [[files]]
+file = "kubejs/server_scripts/amar_cinema.js"
+hash = "8fa37d6ae5810dae9fda902d39faa77b646126666d9b8b385df62266a02a102e"
+
+[[files]]
 file = "kubejs/server_scripts/amar_shops.js"
 hash = "f3d3822fae476f666225176b9fe3ee67653201bf063bf90db1f1bf89718271ee"
 
@@ -3099,8 +3103,8 @@ hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
 metafile = true
 
 [[files]]
-file = "mods/amar_fixes-1.4.0.jar"
-hash = "848b444e3bcc680b586ac9233d2abee1603b439884fd6e6db1558449c0e5c65d"
+file = "mods/amar_fixes-1.5.0.jar"
+hash = "b784140aa0acb7bf053787c257acf15cb12ea41046f71d076f6f463d7e97fdc6"
 
 [[files]]
 file = "mods/amendments.pw.toml"
@@ -3199,7 +3203,7 @@ metafile = true
 
 [[files]]
 file = "mods/bits-n-tracks-ce.pw.toml"
-hash = "708b2f3c63849e62050b8d5eb3d26a1ece40cf67adcac9323facc5761c75a44f"
+hash = "68c42209594723d559f853e7919bac7766db658af05779e5920b33dfcb0c1932"
 metafile = true
 
 [[files]]

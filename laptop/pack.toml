@@ -1,12 +1,12 @@
 name = "Amar no es delito (laptop)"
 author = "TerraLock"
-version = "1.0.14"
+version = "1.0.15"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "162546f540eefb59a50a94c20d054aca5d91812967b40692e6bef2d3981cf69a"
+hash = "f231c889e3974256d298f5fa87acac14b4564085c10db69804456981dc743639"
 
 [versions]
 minecraft = "1.21.1"

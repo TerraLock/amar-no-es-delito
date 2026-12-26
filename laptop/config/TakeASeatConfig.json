@@ -1,6 +1,6 @@
 {
   "enableClickToSit": true,
-  "enableThirdPersonOnSit": true,
+  "enableThirdPersonOnSit": false,
   "sitView": "BACK",
   "enableSitCameraFocus": true,
   "cameraFocusOffset": 0.55,
